@@ -1,0 +1,954 @@
+[
+  {
+    "name": "0t-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/0t-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 2677861,
+    "sha256": "ab3d4ca6b3cc40128295f4236d0d7292edfffab4d83142ceaea96d4ffb24bda5"
+  },
+  {
+    "name": "0t.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/0t.dwg",
+    "kind": ".dwg",
+    "bytes": 95189,
+    "sha256": "424bb08d5d241290600057fc8df78d395545ec23967a8e44222e82c5a44074b3"
+  },
+  {
+    "name": "0t.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/0t.pcp",
+    "kind": ".pcp",
+    "bytes": 22730,
+    "sha256": "587f2da074ccd70807b4678258bcfa1f4044a65b29d1f173c1b0e5c5adca9435"
+  },
+  {
+    "name": "1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/1.dwg",
+    "kind": ".dwg",
+    "bytes": 103514,
+    "sha256": "4c0a5f7e867f27ebd742cdb5b872883e9a0b3d1877ef2de5e810472b125d528e"
+  },
+  {
+    "name": "1.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/1.pcp",
+    "kind": ".pcp",
+    "bytes": 22725,
+    "sha256": "a32605ceffeccc9f62aae85e59c746c51db3151c2eaaddf803e764bf77ef87a3"
+  },
+  {
+    "name": "10-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/10-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 466102,
+    "sha256": "b1f5fa5d754946ea0803b0353faaece356e6b589b1215a0e439e7e2c6ad35fcb"
+  },
+  {
+    "name": "10.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/10.dwg",
+    "kind": ".dwg",
+    "bytes": 102948,
+    "sha256": "7e34a0a3da72b56742681485b526fefcd02b2ec95a1f834dbc1d2b5d0805d9d0"
+  },
+  {
+    "name": "10.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/10.pcp",
+    "kind": ".pcp",
+    "bytes": 22692,
+    "sha256": "cb3de5de264d9210959653ade5a7f9966fd3db88a8e86ec52224fb6b820994eb"
+  },
+  {
+    "name": "11-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/11-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 562092,
+    "sha256": "f932921866bb0768057dd933b17e5fa5f5bf168b357b322c5544d706b40ead15"
+  },
+  {
+    "name": "11.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/11.dwg",
+    "kind": ".dwg",
+    "bytes": 102594,
+    "sha256": "3e44c8618d08536a65cc251d1ba48007a1b5e09ffa8f4952715ec0765ea8cdb3"
+  },
+  {
+    "name": "11.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/11.pcp",
+    "kind": ".pcp",
+    "bytes": 22696,
+    "sha256": "3a611c35da3b7a39e05407c9915ae9a3ef7ea447b16fe4fa49c5ad24add3375e"
+  },
+  {
+    "name": "12-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/12-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 11337672,
+    "sha256": "df23201bb354018058c29c8ebabbe87b322322a40ee945b85aa7c13fbd8d56a7"
+  },
+  {
+    "name": "12.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/12.dwg",
+    "kind": ".dwg",
+    "bytes": 104803,
+    "sha256": "085b1a513aac89cb96a8a4d41992b086318cd332bb650c5b8ef12892aaf7a71a"
+  },
+  {
+    "name": "12.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/12.pcp",
+    "kind": ".pcp",
+    "bytes": 22688,
+    "sha256": "81e6fc929bc2765c1cae8c44e316373f102e7292727148dc9f4dc365a88f8a00"
+  },
+  {
+    "name": "13-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/13-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 2531640,
+    "sha256": "d0e8862ffb9372b0e71edbf188c59d8c7f8b5a8c8c4285882eac18b26168beb9"
+  },
+  {
+    "name": "13.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/13.dwg",
+    "kind": ".dwg",
+    "bytes": 97148,
+    "sha256": "94d66354d84aff2d75893c1d02ec2a774105dfee41103185bac7673cf3312871"
+  },
+  {
+    "name": "13.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/13.pcp",
+    "kind": ".pcp",
+    "bytes": 22726,
+    "sha256": "91b5a199a7629ed54f83c58f9bd4a070c6ae501808e38b7b0ee29aa1fe1b41dc"
+  },
+  {
+    "name": "14-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/14-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 2118349,
+    "sha256": "5f20f8084e17d83cd737c3c2c165d0b493cecbf53172331e192a8e750cdec76d"
+  },
+  {
+    "name": "14.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/14.dwg",
+    "kind": ".dwg",
+    "bytes": 96604,
+    "sha256": "0e2fde6713a8cbe3166f340751c0816151dd2cdac9e30ee47ea399bbff9960ed"
+  },
+  {
+    "name": "14.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/14.pcp",
+    "kind": ".pcp",
+    "bytes": 22726,
+    "sha256": "911fea944701fff69272a4414b4c21b9768974ea4ae39db8a0ce36c29eab56c5"
+  },
+  {
+    "name": "15-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/15-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 1815539,
+    "sha256": "a70df0d68ccef6399b5efaadd2ff98f7ea750055a3f1e5a5ea1360cf62df07f9"
+  },
+  {
+    "name": "15.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/15.dwg",
+    "kind": ".dwg",
+    "bytes": 97198,
+    "sha256": "a32eac2d0571a593177603dfb0619c56e96def2addc7b73f2e320de271cabaf3"
+  },
+  {
+    "name": "15.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/15.pcp",
+    "kind": ".pcp",
+    "bytes": 22686,
+    "sha256": "1a173be313eb49fbf6835719302f56f5b00c9fd8f67ac2d352073697b0976031"
+  },
+  {
+    "name": "16-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/16-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 1711208,
+    "sha256": "1ef7249b204eba7e32def792068a906b841ae7369e504f5c4a0b716805ce2816"
+  },
+  {
+    "name": "16.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/16.dwg",
+    "kind": ".dwg",
+    "bytes": 97243,
+    "sha256": "40c0e20d9b27af75a40bfe8417c964a54e31be465dec25e9f9c2ea8dcd95a487"
+  },
+  {
+    "name": "16.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/16.pcp",
+    "kind": ".pcp",
+    "bytes": 22680,
+    "sha256": "5f99413015bde3d84b5d546d5a5ac8683e1e0cd5798bcd0c90dd6db8960e83df"
+  },
+  {
+    "name": "17-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/17-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 139857,
+    "sha256": "bcd8a8788f5bbf0014016b25b013b6d598b5956066c07d91d66fa6447f8e109d"
+  },
+  {
+    "name": "17.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/17.dwg",
+    "kind": ".dwg",
+    "bytes": 103811,
+    "sha256": "865016b6a3a9edf332e8e1ce92ca8f17c83120a93a07ffef9331634bc0c16192"
+  },
+  {
+    "name": "17.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/17.pcp",
+    "kind": ".pcp",
+    "bytes": 22706,
+    "sha256": "c00dd0bc45b676235ec3a53768205e3fa937df3d29de0e975b36bea3e486eb8c"
+  },
+  {
+    "name": "18-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/18-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 115136,
+    "sha256": "24e2117263dbf5fc31549b9e04df9dd726abe30cad1c1807f558622370c4002f"
+  },
+  {
+    "name": "18.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/18.dwg",
+    "kind": ".dwg",
+    "bytes": 103813,
+    "sha256": "8c6db5e39b87be77fb5cd1b55ded28494faee2dd46cce8e171b668d5cff96c72"
+  },
+  {
+    "name": "18.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/18.pcp",
+    "kind": ".pcp",
+    "bytes": 22704,
+    "sha256": "e625d894ab21ec1c2166332d0ca8934ee6fbcea9219f8405c3e68d7e75088850"
+  },
+  {
+    "name": "19-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/19-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 140657,
+    "sha256": "35befccdc4a5b87e9b3d6dbd52c7f8fc2823d2790cbdcfeaa29a5a2643f73019"
+  },
+  {
+    "name": "19-Вид-2.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/19-Вид-2.dwg",
+    "kind": ".dwg",
+    "bytes": 105919,
+    "sha256": "514d3db5475791960ee5d017edf48e8f2851ef6a182dadad8c86560920f801d4"
+  },
+  {
+    "name": "19-Вид-3.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/19-Вид-3.dwg",
+    "kind": ".dwg",
+    "bytes": 109051,
+    "sha256": "9c6adf984d13aa5a3c14810a4159533f3087d258f9728db779976a37c8d76f5c"
+  },
+  {
+    "name": "19-Вид-4.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/19-Вид-4.dwg",
+    "kind": ".dwg",
+    "bytes": 103320,
+    "sha256": "8d95f820a792ec53bb52fa2c1fdc29c767829c2c6b34f4f6bd0771d3b8125150"
+  },
+  {
+    "name": "19-Вид-5.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/19-Вид-5.dwg",
+    "kind": ".dwg",
+    "bytes": 94193,
+    "sha256": "33272e58751104ad9fef9699ceed2898bb447ec59209a60f5b292e8a66cce48e"
+  },
+  {
+    "name": "19.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/19.dwg",
+    "kind": ".dwg",
+    "bytes": 96661,
+    "sha256": "148cfd40b40126ef897da3d8b0b4b31b37f4702cedb54e345c9c157b2160b367"
+  },
+  {
+    "name": "19.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/19.pcp",
+    "kind": ".pcp",
+    "bytes": 22712,
+    "sha256": "4e6589fe14cd556fefa6d40205c6d0c96be59f90d43607b91f7de451cd93f021"
+  },
+  {
+    "name": "2.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/2.dwg",
+    "kind": ".dwg",
+    "bytes": 129052,
+    "sha256": "8623a1db1cfce599c74c353d28b08eb37c21120cab9c67608df5dfecd4c2d3e4"
+  },
+  {
+    "name": "2.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/2.pcp",
+    "kind": ".pcp",
+    "bytes": 22722,
+    "sha256": "e376c3a87a5ce921f62f178ac22247512d816cc11ef75fccd0f1d14a8b9da101"
+  },
+  {
+    "name": "20-181Nh-Вилея9-55х9-4-Эталон-2024-12-02_15-02-47-2594237.png",
+    "source": "/Users/user/Downloads/вилея.dwg/20-181Nh-Вилея9-55х9-4-Эталон-2024-12-02_15-02-47-2594237.png",
+    "kind": ".png",
+    "bytes": 586,
+    "sha256": "dce133ddb5370069f1b9ce0655b757db9ff54c265193716b9bfcdaaf3e7936b8"
+  },
+  {
+    "name": "20-181Nh-Вилея9-55х9-4-Эталон-QRкод(hbtech.ru)-2649561.JPG",
+    "source": "/Users/user/Downloads/вилея.dwg/20-181Nh-Вилея9-55х9-4-Эталон-QRкод(hbtech.ru)-2649561.JPG",
+    "kind": ".jpg",
+    "bytes": 16768,
+    "sha256": "16bb6d0dc1a125b117a648cad71f0d6440fb3f93c8549e397da5bf9cfe565c8c"
+  },
+  {
+    "name": "20-181Nh-Вилея9-55х9-4-Эталон-Логотип-2649559.jpg",
+    "source": "/Users/user/Downloads/вилея.dwg/20-181Nh-Вилея9-55х9-4-Эталон-Логотип-2649559.jpg",
+    "kind": ".jpg",
+    "bytes": 260892,
+    "sha256": "b0e2326a17d960a32deab8993709a1733e6c1362917c9e4c62d5bd512204d089"
+  },
+  {
+    "name": "20-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/20-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 144595,
+    "sha256": "63c54ee1c983d683c253478d2351c19b7f8e6da9e5a900d90e481c3fb7c9be2c"
+  },
+  {
+    "name": "20-Вид-2.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/20-Вид-2.dwg",
+    "kind": ".dwg",
+    "bytes": 103933,
+    "sha256": "b2ae39e5cd66fc70d0ff63b94bc3520f9697211839d1b1b9864338baeefe5425"
+  },
+  {
+    "name": "20-Вид-3.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/20-Вид-3.dwg",
+    "kind": ".dwg",
+    "bytes": 93585,
+    "sha256": "7252853efb77dd51b04ed27817a3042f80782ae08dd1c53c0b125bda4097d05d"
+  },
+  {
+    "name": "20-Вид-4.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/20-Вид-4.dwg",
+    "kind": ".dwg",
+    "bytes": 121929,
+    "sha256": "a29c03264b0500f57cd827e5481b9ae9ed280a126c9b056a23d7e894242fff62"
+  },
+  {
+    "name": "20.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/20.dwg",
+    "kind": ".dwg",
+    "bytes": 98710,
+    "sha256": "382b90ca10970c21e024ed9ccd58303a2323389297d7afb9b471e3ed87e0753a"
+  },
+  {
+    "name": "20.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/20.pcp",
+    "kind": ".pcp",
+    "bytes": 22706,
+    "sha256": "6eb7c7b06ed59f333e86fe6ed29795fb72632d5071858b067e3a2f1ad2ca508c"
+  },
+  {
+    "name": "21-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/21-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 163149,
+    "sha256": "5785ec6f006ffdb1f58a4689a20f9d0d73be9440ee44da4e5c1673ac521573b2"
+  },
+  {
+    "name": "21.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/21.dwg",
+    "kind": ".dwg",
+    "bytes": 99900,
+    "sha256": "97a8db037a83c4af7df436c316320065efadef2cfdf48601063b77d7eb8cb301"
+  },
+  {
+    "name": "21.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/21.pcp",
+    "kind": ".pcp",
+    "bytes": 22702,
+    "sha256": "9973d7417e61939c123ad918b26d30715a5032fbd3e840609ea9bf87d37eb380"
+  },
+  {
+    "name": "22-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/22-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 180340,
+    "sha256": "6c96820cf5121b1631400e623820aa783ea5d85cecc5cd9d956b76b62c2e4f6b"
+  },
+  {
+    "name": "22.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/22.dwg",
+    "kind": ".dwg",
+    "bytes": 99995,
+    "sha256": "c4819edf57b083d858ddd7e77e85b4b5d8460ebd53a23e310b17d472d4a6c013"
+  },
+  {
+    "name": "22.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/22.pcp",
+    "kind": ".pcp",
+    "bytes": 22698,
+    "sha256": "2161ea5574e97b92b88039538425a8052b8e7fde2aeb71688283707c7f797846"
+  },
+  {
+    "name": "23-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/23-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 157751,
+    "sha256": "bb3eecd5397dc77139169f165144ce95dcbeecc91372a5f8d755b25433d65ed3"
+  },
+  {
+    "name": "23.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/23.dwg",
+    "kind": ".dwg",
+    "bytes": 104929,
+    "sha256": "5e340437ffd5e88e5ede1723775449c1eb9dfa1886859e3badcf9c4c9b97e8d6"
+  },
+  {
+    "name": "23.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/23.pcp",
+    "kind": ".pcp",
+    "bytes": 22702,
+    "sha256": "f70defc5c7321828ad76f0f5209644dbae18c9fac144eeb830eddf82ffece2fc"
+  },
+  {
+    "name": "24-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/24-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 163283,
+    "sha256": "be6ab18e7eec4f757000d6b2769c8d7fdbbb8c49891f48d8898ad0bce21c0ada"
+  },
+  {
+    "name": "24.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/24.dwg",
+    "kind": ".dwg",
+    "bytes": 104612,
+    "sha256": "795d94cca23c1f512bb35d80d371eeeac559f0177b44598d939f716ce6780a9f"
+  },
+  {
+    "name": "24.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/24.pcp",
+    "kind": ".pcp",
+    "bytes": 22702,
+    "sha256": "44f55bd63c017238576a13ec8cb66bae3e479b51f9bc2224959984f14af1e7aa"
+  },
+  {
+    "name": "25-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/25-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 164124,
+    "sha256": "afd541ae842ddb4b3e8f4e4b42480880e02bea296db3fdec53d03b082b5eafa9"
+  },
+  {
+    "name": "25.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/25.dwg",
+    "kind": ".dwg",
+    "bytes": 104866,
+    "sha256": "0a7745e9d081e1b9d4858e241223817cdeae875369bf5529bf5704d691598c17"
+  },
+  {
+    "name": "25.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/25.pcp",
+    "kind": ".pcp",
+    "bytes": 22702,
+    "sha256": "293f57ce3907bda4c9dba2d84d8b17ed3d32e8214654e4b5b861981c98537542"
+  },
+  {
+    "name": "26-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/26-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 162044,
+    "sha256": "d1b9f55be87ae39d4096caec50fa33f0e64454d44b787f2e25a57c463321570b"
+  },
+  {
+    "name": "26.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/26.dwg",
+    "kind": ".dwg",
+    "bytes": 104959,
+    "sha256": "f09d653ce5c9a9eeaf1a559e0d604882de95f8c1e033acae3f0249ac191264a0"
+  },
+  {
+    "name": "26.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/26.pcp",
+    "kind": ".pcp",
+    "bytes": 22702,
+    "sha256": "08a73df8415d159a3a63c281c9de2dad2b47b9c64a28448adf76421cdb06e952"
+  },
+  {
+    "name": "27-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/27-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 106047,
+    "sha256": "55a963992536da5a20cc310628e4ec5943cc5b7b3d2084cefa0c6507504d06ca"
+  },
+  {
+    "name": "27-Вид-10.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/27-Вид-10.dwg",
+    "kind": ".dwg",
+    "bytes": 91920,
+    "sha256": "23bd7261a6864edd54f21570bf4153b5fdbaebb86c3a45fbe1e662a6fa3a0c31"
+  },
+  {
+    "name": "27-Вид-2.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/27-Вид-2.dwg",
+    "kind": ".dwg",
+    "bytes": 99515,
+    "sha256": "5a6707716693d3a0490c8f0e150258310f8c188834d4d4528179d3f1352b7a61"
+  },
+  {
+    "name": "27-Вид-3.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/27-Вид-3.dwg",
+    "kind": ".dwg",
+    "bytes": 99668,
+    "sha256": "dceed9a9f264f570c2dd482e0a2feb385a9074b2c5704152fb82376fbd0d1a76"
+  },
+  {
+    "name": "27-Вид-4.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/27-Вид-4.dwg",
+    "kind": ".dwg",
+    "bytes": 95504,
+    "sha256": "57062bfa725bff7203f05fc1edeea968e202d77077115a36442303a669602896"
+  },
+  {
+    "name": "27-Вид-5.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/27-Вид-5.dwg",
+    "kind": ".dwg",
+    "bytes": 100795,
+    "sha256": "2ed6ba5f143dffb775191d8d06e35990a15db6ab34cbfc2c534c15888f793ffb"
+  },
+  {
+    "name": "27-Вид-6.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/27-Вид-6.dwg",
+    "kind": ".dwg",
+    "bytes": 98256,
+    "sha256": "44e70475b2897893fab4764414acf8833f96803b114ae0956963fecec7cecf78"
+  },
+  {
+    "name": "27-Вид-7.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/27-Вид-7.dwg",
+    "kind": ".dwg",
+    "bytes": 102232,
+    "sha256": "d39de83e49ed84cea74dd035ea7d6c033b6f95115abebbefdf2ebd12b15ed2db"
+  },
+  {
+    "name": "27-Вид-8.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/27-Вид-8.dwg",
+    "kind": ".dwg",
+    "bytes": 98585,
+    "sha256": "66fb5931a2272978d3245f9b632a2ef76d4506ee6af2db2bcfdcb8ad708c9a29"
+  },
+  {
+    "name": "27-Вид-9.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/27-Вид-9.dwg",
+    "kind": ".dwg",
+    "bytes": 92114,
+    "sha256": "878fdbd36b491daf4ddd77d0f7e68bfa7b41de321677804444cabaa1e1fc00bd"
+  },
+  {
+    "name": "27.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/27.dwg",
+    "kind": ".dwg",
+    "bytes": 104032,
+    "sha256": "8e123844b14e95f572398f620bc6b33f1aa3f8c5008c48b48dca36373fcae026"
+  },
+  {
+    "name": "27.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/27.pcp",
+    "kind": ".pcp",
+    "bytes": 22714,
+    "sha256": "1e749f1a7300b4d2beed6b20858ceebfa2c941a3a01376985390f758afc19423"
+  },
+  {
+    "name": "28-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/28-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 369416,
+    "sha256": "303d98388e1a4e5531e80006c0e82b819b12d09c4a294ca982a46a055f3321fc"
+  },
+  {
+    "name": "28-Вид-2.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/28-Вид-2.dwg",
+    "kind": ".dwg",
+    "bytes": 94929,
+    "sha256": "9eea1b87e95a1a3b8b04d9c04074daca7e5337991a5234043f820543b47de9fc"
+  },
+  {
+    "name": "28-Вид-3.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/28-Вид-3.dwg",
+    "kind": ".dwg",
+    "bytes": 105183,
+    "sha256": "c28150a89869cd73352bec70c222c66efe1a03d88cfa9cff0b379e7faf572bd0"
+  },
+  {
+    "name": "28.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/28.dwg",
+    "kind": ".dwg",
+    "bytes": 100600,
+    "sha256": "cf3106a3e688c10e170aa9eca0b93cc11ac6d4ba1c61987fe75427cc2efef414"
+  },
+  {
+    "name": "28.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/28.pcp",
+    "kind": ".pcp",
+    "bytes": 22693,
+    "sha256": "0294b3d1dce706ae7b9aea83b58516d6dc7a79b829e3c51712c19d74618fd126"
+  },
+  {
+    "name": "29-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/29-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 284628,
+    "sha256": "effd5003f855e2882291a34ffdb6788870fae13fe636d8228793eeb92d69faba"
+  },
+  {
+    "name": "29.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/29.dwg",
+    "kind": ".dwg",
+    "bytes": 96343,
+    "sha256": "6419fc9c4bd0568afbb654b7c1e54a5b44173e34e65ceb9b9275d5068278f8e1"
+  },
+  {
+    "name": "29.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/29.pcp",
+    "kind": ".pcp",
+    "bytes": 22700,
+    "sha256": "ef9f5356967f862a4cda92c93c469978fd3c40973082aabd73bdd36d028d6dd7"
+  },
+  {
+    "name": "3-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/3-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 500422,
+    "sha256": "335428e578b0091fa85b826b5157620470b34f8dc766342b441f872742c14de4"
+  },
+  {
+    "name": "3.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/3.dwg",
+    "kind": ".dwg",
+    "bytes": 134072,
+    "sha256": "4dd5201b4be165e0a6ccce24d30717c77ff7cfa1b39bd20070abf1bc2f06dd1c"
+  },
+  {
+    "name": "3.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/3.pcp",
+    "kind": ".pcp",
+    "bytes": 22689,
+    "sha256": "25a648a539c0ca8be7ece9c72d21bbe501ec9f11bb8c521a50c902b7be9547c1"
+  },
+  {
+    "name": "30-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/30-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 2716665,
+    "sha256": "cfbe2acb5c5432c6bf9252a71cabc87e234392739f7a9aa6e267f1173a859ed6"
+  },
+  {
+    "name": "30.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/30.dwg",
+    "kind": ".dwg",
+    "bytes": 97239,
+    "sha256": "2535416164d304ce4d31452c5e7daa3779b5be4572e588e98456ef9dc40ef031"
+  },
+  {
+    "name": "30.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/30.pcp",
+    "kind": ".pcp",
+    "bytes": 22696,
+    "sha256": "931496e9bcd82aad7ff4046f02de7abc6d79ebe88d5e6796ed4dd4d17fa03e0d"
+  },
+  {
+    "name": "31-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/31-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 397248,
+    "sha256": "1a52d058a39da5bdfc63238e0dff93ab47f1e3c311351dd75b70dab7f1ede9bf"
+  },
+  {
+    "name": "31.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/31.dwg",
+    "kind": ".dwg",
+    "bytes": 103902,
+    "sha256": "5fb57c5f11f0b6007799feac28574dd2bbbd6c22ef8c304723a9586a5db75537"
+  },
+  {
+    "name": "31.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/31.pcp",
+    "kind": ".pcp",
+    "bytes": 22692,
+    "sha256": "da364b7180b3fab3217b5ffa6078773b4c7b52c5cddc2fb5216ac71173ccc6ea"
+  },
+  {
+    "name": "32-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/32-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 102329,
+    "sha256": "636f9bb7b3ec94317db151e574c5da3aed62a59d154430ff33a25bac46977469"
+  },
+  {
+    "name": "32-Вид-2.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/32-Вид-2.dwg",
+    "kind": ".dwg",
+    "bytes": 102745,
+    "sha256": "15920a0f0a1a9ac76c2fbac70d6bef59e73d822aafe74dab80dc03153433c10c"
+  },
+  {
+    "name": "32.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/32.dwg",
+    "kind": ".dwg",
+    "bytes": 99414,
+    "sha256": "3f4aa4fa2288d806a8b0db21f8197f2e0fcaee321816e9e2e91a04c103886566"
+  },
+  {
+    "name": "32.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/32.pcp",
+    "kind": ".pcp",
+    "bytes": 22700,
+    "sha256": "4947641f65e58ea8f7a0449b336923ecd7c41280f11e1f05df18b2e6f5b458ea"
+  },
+  {
+    "name": "33-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/33-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 478184,
+    "sha256": "0c2047dd5a6ec009813a2639248c093e928ff88009c243590f5a506c2a7654c8"
+  },
+  {
+    "name": "33.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/33.dwg",
+    "kind": ".dwg",
+    "bytes": 99670,
+    "sha256": "5321a1133376914dfc40ae537f87b47c9986ed4c2ca00c0bd19b6c4132ae186d"
+  },
+  {
+    "name": "33.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/33.pcp",
+    "kind": ".pcp",
+    "bytes": 22692,
+    "sha256": "4be92cbb70007be118c83bdcf832f551e7c5eee293f580f79f9fe7203c6eb054"
+  },
+  {
+    "name": "34-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/34-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 779470,
+    "sha256": "f7f3421d6464812484cd2e023a9fa2a4fa0d192158ce4ebcc1a2a291a1a338ae"
+  },
+  {
+    "name": "34.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/34.dwg",
+    "kind": ".dwg",
+    "bytes": 97372,
+    "sha256": "f63deea3b897113f7e6120d3f752a05f96b7ee49572eb349b8db3a2ae808ad24"
+  },
+  {
+    "name": "34.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/34.pcp",
+    "kind": ".pcp",
+    "bytes": 22692,
+    "sha256": "fb83a799bf50b5e172db975de7f2a7e76dab76af13782dae56e72aa7dbc24a4c"
+  },
+  {
+    "name": "35-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/35-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 545241,
+    "sha256": "bbda8af2a77040ac16c3aa1872b1e5c208435b8c966cf9d1527c9474636ecdc1"
+  },
+  {
+    "name": "35.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/35.dwg",
+    "kind": ".dwg",
+    "bytes": 108044,
+    "sha256": "55153d7fa994cb36cd114adad9c2a8558cbffae110e727b9ee311e8d6cc444a0"
+  },
+  {
+    "name": "35.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/35.pcp",
+    "kind": ".pcp",
+    "bytes": 22696,
+    "sha256": "297f45a8987fabad6af395522d6f8db7b242507b94c566fae592237530de1e21"
+  },
+  {
+    "name": "36-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/36-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 987126,
+    "sha256": "955afe311fdaa308bdd6218b7a907bfbe0a28457ec9547037bddac0e8dce28ac"
+  },
+  {
+    "name": "36.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/36.dwg",
+    "kind": ".dwg",
+    "bytes": 97212,
+    "sha256": "09de564b532c8eb265cc365b5c3ef6ddf74c5e0f4c88239944cecd217bf8b165"
+  },
+  {
+    "name": "36.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/36.pcp",
+    "kind": ".pcp",
+    "bytes": 22690,
+    "sha256": "ad16c53171cf3503a92cf54814b09fd72c5b6828273d8c51d7eafd127a32b84a"
+  },
+  {
+    "name": "37-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/37-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 134953,
+    "sha256": "83c9a7bd00814d2efe1b6729d1938c4871ae4f14f39657dd31518b623c2c1595"
+  },
+  {
+    "name": "37-Вид-2.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/37-Вид-2.dwg",
+    "kind": ".dwg",
+    "bytes": 107227,
+    "sha256": "52320e9ae891abb596ffdebc6ddf927e8fab02becd09aa99fdef344cacff63a9"
+  },
+  {
+    "name": "37-Вид-3.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/37-Вид-3.dwg",
+    "kind": ".dwg",
+    "bytes": 149173,
+    "sha256": "5e91f0cff3cbb111b1be476f0cbf1bdc8cf5ccb1e51211ddb3ffe7257bb50181"
+  },
+  {
+    "name": "37.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/37.dwg",
+    "kind": ".dwg",
+    "bytes": 96527,
+    "sha256": "fa76369dcd0c5d8ba2b54067ded48e8bf4021d4b580da11c1f557a7cd3f85c14"
+  },
+  {
+    "name": "37.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/37.pcp",
+    "kind": ".pcp",
+    "bytes": 22712,
+    "sha256": "4103ec575b30cc845830ee60bbb45245c8f538257f1cf49139594940c8079baa"
+  },
+  {
+    "name": "4-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/4-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 3482676,
+    "sha256": "619c0262cc4bd75623fd39a9e5bd072088b40e84a485facdeadc6345cfd4f32f"
+  },
+  {
+    "name": "4.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/4.dwg",
+    "kind": ".dwg",
+    "bytes": 112257,
+    "sha256": "38e292d3a8e69b6a5522fa282bd0b862c9199e3d11718895ff8e5246d5a178ca"
+  },
+  {
+    "name": "4.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/4.pcp",
+    "kind": ".pcp",
+    "bytes": 22687,
+    "sha256": "24714be5668441023c44c046ed14e8c1e98b1cb240f33e9897358226d6db2f76"
+  },
+  {
+    "name": "5-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/5-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 811869,
+    "sha256": "af48e97417f7c7be2bce4db7dca020364bcac09b73039602f7809f557286adb2"
+  },
+  {
+    "name": "5.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/5.dwg",
+    "kind": ".dwg",
+    "bytes": 110726,
+    "sha256": "e2b9928997b3325cbcd61cf5d04eee3e41b55315f23f1aa64ffac04ce3a06310"
+  },
+  {
+    "name": "5.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/5.pcp",
+    "kind": ".pcp",
+    "bytes": 22687,
+    "sha256": "24fdc7ab2f0508ab4f49aabb481d40a90ac0f90e103e1d49172cf988a51296fe"
+  },
+  {
+    "name": "6-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/6-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 467213,
+    "sha256": "94b2b8e71e454c4eaa120cdbe29c2889243ce85c17a9837b249b0fe3545dd2db"
+  },
+  {
+    "name": "6.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/6.dwg",
+    "kind": ".dwg",
+    "bytes": 105600,
+    "sha256": "8c7d6aac5e7193129b6c417160dec8320edfd18cf1746a3ea82c2063cd7da5ce"
+  },
+  {
+    "name": "6.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/6.pcp",
+    "kind": ".pcp",
+    "bytes": 22701,
+    "sha256": "a9f350d9fe99f5ec489eda7461552a8654b354b00f314825cdc88476487b188a"
+  },
+  {
+    "name": "7-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/7-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 552932,
+    "sha256": "64d8908ff97fb1f985c0f9b8cabfde0d99eed5ef7dc9ac24284197b0f93cd7d4"
+  },
+  {
+    "name": "7.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/7.dwg",
+    "kind": ".dwg",
+    "bytes": 105508,
+    "sha256": "f2babd1c30e57d734761483f2734647bb011246ec0d77800e322e622138cb945"
+  },
+  {
+    "name": "7.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/7.pcp",
+    "kind": ".pcp",
+    "bytes": 22699,
+    "sha256": "ae871885c732dc8e6e14e0fa13058bcc5d18cbf82ce18bd220aa1f91814e8608"
+  },
+  {
+    "name": "8-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/8-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 457218,
+    "sha256": "309a1b73cde34e9cdbf1c78157705c67ac45fe0f78a84211435eeebb343704c3"
+  },
+  {
+    "name": "8.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/8.dwg",
+    "kind": ".dwg",
+    "bytes": 105248,
+    "sha256": "c2e7448fe02cd2a73d1225ef608e50868fb5c6badc795998040fdd3197cefd36"
+  },
+  {
+    "name": "8.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/8.pcp",
+    "kind": ".pcp",
+    "bytes": 22699,
+    "sha256": "2526b0987b154d2a0b0e6a37b6e9951c5f9b71e8b6da6477051c317a82799a7c"
+  },
+  {
+    "name": "9-Вид-1.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/9-Вид-1.dwg",
+    "kind": ".dwg",
+    "bytes": 463008,
+    "sha256": "c9f271ea92a5b847f30cf26aa556f3e316062d970bf20b13debe0bcd4ce885e3"
+  },
+  {
+    "name": "9.dwg",
+    "source": "/Users/user/Downloads/вилея.dwg/9.dwg",
+    "kind": ".dwg",
+    "bytes": 105443,
+    "sha256": "fcbfdfaaca31a153e048d7fa7447335c3ed2d710ec64a9a472f2921a4918eb3e"
+  },
+  {
+    "name": "9.pcp",
+    "source": "/Users/user/Downloads/вилея.dwg/9.pcp",
+    "kind": ".pcp",
+    "bytes": 22699,
+    "sha256": "28ac1e37019c93a530bc844a751bdfe2f0a718d6b82273445f7ad465edc37ee2"
+  }
+]

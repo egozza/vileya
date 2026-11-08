@@ -1,0 +1,306 @@
+{
+  "source_inventory": {
+    "dwg_count": 95,
+    "original_sheets": 38,
+    "manifest_sheets": 38,
+    "match": true
+  },
+  "mesh": {
+    "elements": 146,
+    "triangles": 2296,
+    "finite": true,
+    "index_bounds": true,
+    "statuses": {
+      "original": 139,
+      "as_reported": 7
+    }
+  },
+  "dxf": {
+    "audit_errors": 0,
+    "audit_fixes": 0,
+    "layouts": {
+      "SHEET_0t": 35627,
+      "SHEET_1": 413,
+      "SHEET_2": 825,
+      "SHEET_3": 1427,
+      "SHEET_4": 379,
+      "SHEET_5": 367,
+      "SHEET_6": 241,
+      "SHEET_7": 241,
+      "SHEET_8": 248,
+      "SHEET_9": 248,
+      "SHEET_10": 169,
+      "SHEET_11": 169,
+      "SHEET_12": 183,
+      "SHEET_13": 54,
+      "SHEET_14": 54,
+      "SHEET_15": 53,
+      "SHEET_16": 53,
+      "SHEET_17": 230,
+      "SHEET_18": 261,
+      "SHEET_19": 64,
+      "SHEET_20": 114,
+      "SHEET_21": 139,
+      "SHEET_22": 139,
+      "SHEET_23": 249,
+      "SHEET_24": 249,
+      "SHEET_25": 256,
+      "SHEET_26": 256,
+      "SHEET_27": 238,
+      "SHEET_28": 118,
+      "SHEET_29": 49,
+      "SHEET_30": 53,
+      "SHEET_31": 190,
+      "SHEET_32": 138,
+      "SHEET_33": 124,
+      "SHEET_34": 54,
+      "SHEET_35": 297,
+      "SHEET_36": 52,
+      "SHEET_37": 92,
+      "PROPOSED": 730
+    },
+    "model_3dfaces": 2296,
+    "xref_blocks": 0,
+    "external_images": 0,
+    "decorative_vectorization": [
+      {
+        "asset": "20-181Nh-Вилея9-55х9-4-Эталон-Логотип-2649559.jpg",
+        "rectangles": 20933,
+        "resolution": [
+          500,
+          353
+        ]
+      },
+      {
+        "asset": "20-181Nh-Вилея9-55х9-4-Эталон-QRкод(hbtech.ru)-2649561.JPG",
+        "rectangles": 14623,
+        "resolution": [
+          278,
+          283
+        ]
+      },
+      {
+        "asset": "20-181Nh-Вилея9-55х9-4-Эталон-2024-12-02_15-02-47-2594237.png",
+        "rectangles": 472,
+        "resolution": [
+          113,
+          104
+        ]
+      }
+    ],
+    "layers": 1083
+  },
+  "html": {
+    "embedded_sheets": 39,
+    "embedded_elements": 146,
+    "external_resource_tags": [],
+    "all_assets_inline": true
+  },
+  "browser": {
+    "file_protocol": true,
+    "initial_visible": 139,
+    "rotate": true,
+    "floor_toggle": true,
+    "category_toggle": true,
+    "explode": true,
+    "view_buttons": {
+      "top": [
+        0,
+        1.5707963267948966
+      ],
+      "front": [
+        0,
+        0
+      ],
+      "side": [
+        1.5707963267948966,
+        0
+      ],
+      "iso": [
+        -0.65,
+        0.65
+      ]
+    },
+    "zoom": true,
+    "pan": true,
+    "element_pick": true,
+    "inspect_source": true,
+    "element_annotation": true,
+    "sheet_switch": true,
+    "sheet_loads": {
+      "0t": true,
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true,
+      "10": true,
+      "11": true,
+      "12": true,
+      "13": true,
+      "14": true,
+      "15": true,
+      "16": true,
+      "17": true,
+      "18": true,
+      "19": true,
+      "20": true,
+      "21": true,
+      "22": true,
+      "23": true,
+      "24": true,
+      "25": true,
+      "26": true,
+      "27": true,
+      "28": true,
+      "29": true,
+      "30": true,
+      "31": true,
+      "32": true,
+      "33": true,
+      "34": true,
+      "35": true,
+      "36": true,
+      "37": true
+    },
+    "sheet_zoom": true,
+    "sheet_pan": true,
+    "sheet_annotation": true,
+    "proposed_default_hidden": true,
+    "proposed_explicit": true,
+    "export_json": true,
+    "import_json_clean_context": true,
+    "import_deduplication": true,
+    "javascript_errors": [],
+    "network_requests": [],
+    "screenshots": [
+      "integration-screenshots/07-proposed-explicit.png",
+      "integration-screenshots/03-no-roof.png",
+      "integration-screenshots/01-overview.png",
+      "integration-screenshots/06-sheet-37.png",
+      "integration-screenshots/04-exploded.png",
+      "integration-screenshots/02-rotated.png",
+      "integration-screenshots/05-sheet-4.png",
+      "integration-screenshots/08-imported-notes.png"
+    ],
+    "passed": true
+  },
+  "originals_unchanged": {
+    "checked_files": 122,
+    "mismatches": []
+  },
+  "integration_readback": {
+    "preserved_viewports": 98,
+    "all_original_layout_handles_retained": true,
+    "source_model_blocks_preserved": true,
+    "3d_vertex_max_error_mm": 0,
+    "groups_checked": 146,
+    "column_centers_xy_mm": [
+      [
+        1025.0,
+        -2975.0
+      ],
+      [
+        3425.0,
+        -2975.0
+      ],
+      [
+        5775.0,
+        -2975.0
+      ],
+      [
+        8175.0,
+        -2975.0
+      ],
+      [
+        2575.0,
+        10575.0
+      ],
+      [
+        4600.0,
+        10575.0
+      ],
+      [
+        6625.0,
+        10575.0
+      ]
+    ],
+    "original_slab_z_mm": [
+      [
+        -200.0,
+        0.0
+      ],
+      [
+        3000.0,
+        3200.0
+      ]
+    ],
+    "status_layers": {
+      "foundation__strip__original": {
+        "off": false,
+        "frozen": false
+      },
+      "ground__slab__original": {
+        "off": false,
+        "frozen": false
+      },
+      "first__slab__original": {
+        "off": false,
+        "frozen": false
+      },
+      "ground__slab__as_reported": {
+        "off": true,
+        "frozen": false
+      },
+      "ground__insulation__as_reported": {
+        "off": true,
+        "frozen": false
+      },
+      "ground__fill__as_reported": {
+        "off": true,
+        "frozen": false
+      },
+      "first__walls__original": {
+        "off": false,
+        "frozen": false
+      },
+      "first__lintel_zone__original": {
+        "off": false,
+        "frozen": false
+      },
+      "second__walls__original": {
+        "off": false,
+        "frozen": false
+      },
+      "second__lintel_zone__original": {
+        "off": false,
+        "frozen": false
+      },
+      "external__columns__original": {
+        "off": false,
+        "frozen": false
+      },
+      "first__stairs__original": {
+        "off": false,
+        "frozen": false
+      },
+      "roof__roof__original": {
+        "off": false,
+        "frozen": false
+      },
+      "SHEETS_ATLAS__original": {
+        "off": false,
+        "frozen": false
+      }
+    },
+    "rendered_primary_dxf_layouts": [
+      "integration-screenshots/dxf-readback-sheet-0t.png",
+      "integration-screenshots/dxf-readback-sheet-4.png",
+      "integration-screenshots/dxf-readback-sheet-37.png"
+    ]
+  }
+}

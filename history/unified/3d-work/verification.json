@@ -1,0 +1,210 @@
+{
+  "views13_14": {
+    "13": {
+      "entity_types": {
+        "HATCH": 1493,
+        "INSERT": 557,
+        "LINE": 5357,
+        "POLYLINE": 1981
+      },
+      "extmin": [
+        13.37951963609129,
+        1745.757995209555,
+        0.0
+      ],
+      "extmax": [
+        35.70202834374915,
+        1758.033734480625,
+        0.0
+      ],
+      "z_range": [
+        0.0,
+        0.0
+      ],
+      "raw_dwg_coordinate_samples": 79455,
+      "raw_dwg_z_range": [
+        0.0,
+        0.0
+      ],
+      "raw_dwg_3d_solids": 0,
+      "conclusion": "2D projected export, not volumetric model"
+    },
+    "14": {
+      "entity_types": {
+        "HATCH": 1212,
+        "INSERT": 481,
+        "LINE": 4709,
+        "POLYLINE": 1786
+      },
+      "extmin": [
+        -76.78543796585001,
+        1746.059105483271,
+        0.0
+      ],
+      "extmax": [
+        -56.97216801768506,
+        1759.065702503522,
+        0.0
+      ],
+      "z_range": [
+        0.0,
+        0.0
+      ],
+      "raw_dwg_coordinate_samples": 66544,
+      "raw_dwg_z_range": [
+        0.0,
+        0.0
+      ],
+      "raw_dwg_3d_solids": 0,
+      "conclusion": "2D projected export, not volumetric model"
+    }
+  },
+  "upper_slab_holes": [
+    {
+      "bounds": [
+        1400.0,
+        5580.0,
+        2000.0,
+        5870.0
+      ],
+      "area_mm2": 174000.0
+    },
+    {
+      "bounds": [
+        250.0,
+        5440.0,
+        460.0,
+        5830.0
+      ],
+      "area_mm2": 81900.0
+    },
+    {
+      "bounds": [
+        2890.0,
+        5440.0,
+        3100.0,
+        5830.0
+      ],
+      "area_mm2": 81900.0
+    },
+    {
+      "bounds": [
+        250.0,
+        3520.0,
+        460.0,
+        3910.0
+      ],
+      "area_mm2": 81900.0
+    },
+    {
+      "bounds": [
+        1400.0,
+        3480.0,
+        2000.0,
+        3770.0
+      ],
+      "area_mm2": 174000.0
+    }
+  ],
+  "columns": [
+    {
+      "center": [
+        1025,
+        -2975
+      ],
+      "source": "596"
+    },
+    {
+      "center": [
+        3425,
+        -2975
+      ],
+      "source": "5B4"
+    },
+    {
+      "center": [
+        5775,
+        -2975
+      ],
+      "source": "5A5"
+    },
+    {
+      "center": [
+        8175,
+        -2975
+      ],
+      "source": "588"
+    },
+    {
+      "center": [
+        2575,
+        10575
+      ],
+      "source": "36F"
+    },
+    {
+      "center": [
+        4600,
+        10575
+      ],
+      "source": "LINE379/37A/37B/37C"
+    },
+    {
+      "center": [
+        6625,
+        10575
+      ],
+      "source": "522"
+    }
+  ],
+  "stair_treads": 21,
+  "opening_void_tests": 30,
+  "wall_plan_verification": "Independent delivered-mesh cross sections are measured in 3d-work/independent-verification.json",
+  "degenerate_triangles": 0,
+  "nonmanifold_elements": [],
+  "extents_mm": [
+    [
+      -750.0,
+      -3750.0,
+      -800.0
+    ],
+    [
+      9950.0,
+      11200.0,
+      8243.09853
+    ]
+  ],
+  "counts_by_floor": {
+    "foundation": 1,
+    "ground": 8,
+    "first": 69,
+    "second": 51,
+    "external": 7,
+    "roof": 10
+  },
+  "counts_by_status": {
+    "original": 139,
+    "as_reported": 7
+  },
+  "counts_by_category": {
+    "strip": 1,
+    "slab": 3,
+    "insulation": 3,
+    "fill": 3,
+    "walls": 70,
+    "lintel_zone": 28,
+    "columns": 7,
+    "stairs": 21,
+    "roof": 10
+  },
+  "elements": 146,
+  "triangles": 2296,
+  "dxf_audit": {
+    "errors": 0,
+    "fixes": 0,
+    "faces": 2296,
+    "layers": 15,
+    "groups": 146
+  },
+  "inputs_unchanged": true
+}

@@ -1,0 +1,17 @@
+{
+  "warning": "ПРЕДВАРИТЕЛЬНО — НЕ ДЛЯ МОНТАЖА",
+  "beam_hole_conflicts": [
+    {
+      "beam": "B-02",
+      "hole": "H3",
+      "overlap_mm2": 48300,
+      "status": "UNRESOLVED DESIGN ZONE, not an approved solid beam"
+    }
+  ],
+  "other_unresolved": [
+    "new foundations vs house strip and insulation",
+    "door changes and threshold waterproofing",
+    "beam depth/headroom",
+    "stair support and upper masonry line loads"
+  ]
+}

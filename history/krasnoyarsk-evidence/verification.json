@@ -1,0 +1,55 @@
+{
+  "tests": {
+    "passed": 17,
+    "tests": [
+      "areas union main15.93",
+      "areas union total21.51",
+      "independent ring+cross strips",
+      "tonne conversion",
+      "line equilibrium 0",
+      "line equilibrium 1",
+      "line equilibrium 2",
+      "line equilibrium 3",
+      "all section equilibrium",
+      "section strains",
+      "sign symmetry 12.0",
+      "sign symmetry 16.0",
+      "diameter capacity ordering",
+      "independent fibre concrete force",
+      "independent fibre concrete moment",
+      "Winkler integral reactions=P",
+      "Winkler point shear jump=P"
+    ],
+    "independent_concrete_force_kN": 136.76355599120913,
+    "Winkler_integrated_reaction_kN": 91.01362802411681,
+    "warning": "Тесты арифметики не равны экспертизе инженерной модели"
+  },
+  "sections": 48,
+  "report_present": true,
+  "files": {
+    "foundation-krasnoyarsk-check.md": {
+      "bytes": 68753,
+      "sha256": "07f5e99c2f36f5d9915b559c608857906765a87f6f047dd49bfbd572bed89bfc"
+    },
+    "foundation-krasnoyarsk-check.py": {
+      "bytes": 23379,
+      "sha256": "503325f44ea6d6a4469e71721e6e67ffa735d98ff87df6701b6773352d70ed25"
+    },
+    "foundation-krasnoyarsk-results.json": {
+      "bytes": 108193,
+      "sha256": "b79e3fab99656023a55b49950fd83ae9bb816046393468466d5195db495225ed"
+    },
+    "foundation-krasnoyarsk-loads.csv": {
+      "bytes": 4217,
+      "sha256": "7269741e358b68fad71c7f54a8f2633131517245dcee9449dcc40a62200d1e0f"
+    },
+    "foundation-independent-check.md": {
+      "bytes": 46756,
+      "sha256": "c3c44167b6155234f9c69a6bb9865a8c3817c3d34e873fac9eba3c88c3a55368"
+    },
+    "foundation-independent-check.py": {
+      "bytes": 8062,
+      "sha256": "bf4cf67d9bd1da515c95091812878ae37e1110b0315372c16d78c6d8b6efaf40"
+    }
+  }
+}

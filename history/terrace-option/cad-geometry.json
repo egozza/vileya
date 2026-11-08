@@ -1,0 +1,4312 @@
+{
+  "warning": "ПРЕДВАРИТЕЛЬНО — НЕ ДЛЯ МОНТАЖА",
+  "units": "mm",
+  "coordinate_system": {
+    "local": "x right,y down;0=upper left main concrete",
+    "world_transform": {
+      "X": "local_x + OX",
+      "Y": "OY - local_y",
+      "OX": -3911.62735669265,
+      "OY": 5434.679927429498
+    },
+    "orientation": "same as original plan; no rotation",
+    "axes": "auxiliary marked *, not original grid labels"
+  },
+  "lower_slab": "UNCHANGED monolith200 / XPS100 / sand-gravel400",
+  "panels": [
+    {
+      "id": "I-A1",
+      "rect": [
+        2205,
+        130,
+        3395,
+        3610
+      ],
+      "length": 3480,
+      "width": 1190,
+      "height": 220,
+      "direction": "Y",
+      "supports": [
+        {
+          "line": "external north belt",
+          "face": 300
+        },
+        {
+          "line": "upper inner wall/ B-01",
+          "face": 3500
+        }
+      ],
+      "bearing_mm": [
+        170,
+        110
+      ],
+      "bearing_status": "geometric assumption, manufacturer and structural approval REQUIRED",
+      "mark": "ПК35-12",
+      "mark_status": "catalogue dimensional family ONLY; load/end details not selected",
+      "zone": "inside"
+    },
+    {
+      "id": "I-A2",
+      "rect": [
+        3405,
+        130,
+        4595,
+        3610
+      ],
+      "length": 3480,
+      "width": 1190,
+      "height": 220,
+      "direction": "Y",
+      "supports": [
+        {
+          "line": "external north belt",
+          "face": 300
+        },
+        {
+          "line": "upper inner wall/ B-01",
+          "face": 3500
+        }
+      ],
+      "bearing_mm": [
+        170,
+        110
+      ],
+      "bearing_status": "geometric assumption, manufacturer and structural approval REQUIRED",
+      "mark": "ПК35-12",
+      "mark_status": "catalogue dimensional family ONLY; load/end details not selected",
+      "zone": "inside"
+    },
+    {
+      "id": "I-C2",
+      "rect": [
+        3405,
+        5740,
+        4595,
+        9220
+      ],
+      "length": 3480,
+      "width": 1190,
+      "height": 220,
+      "direction": "Y",
+      "supports": [
+        {
+          "line": "lower inner wall / B-02/B-03",
+          "face": 5850
+        },
+        {
+          "line": "external south belt",
+          "face": 9050
+        }
+      ],
+      "bearing_mm": [
+        110,
+        170
+      ],
+      "bearing_status": "geometric assumption, manufacturer and structural approval REQUIRED",
+      "mark": "ПК35-12",
+      "mark_status": "catalogue dimensional family ONLY; load/end details not selected",
+      "zone": "inside"
+    },
+    {
+      "id": "I-A3",
+      "rect": [
+        4605,
+        130,
+        5795,
+        3610
+      ],
+      "length": 3480,
+      "width": 1190,
+      "height": 220,
+      "direction": "Y",
+      "supports": [
+        {
+          "line": "external north belt",
+          "face": 300
+        },
+        {
+          "line": "upper inner wall/ B-01",
+          "face": 3500
+        }
+      ],
+      "bearing_mm": [
+        170,
+        110
+      ],
+      "bearing_status": "geometric assumption, manufacturer and structural approval REQUIRED",
+      "mark": "ПК35-12",
+      "mark_status": "catalogue dimensional family ONLY; load/end details not selected",
+      "zone": "inside"
+    },
+    {
+      "id": "I-C3",
+      "rect": [
+        4605,
+        5740,
+        5795,
+        9220
+      ],
+      "length": 3480,
+      "width": 1190,
+      "height": 220,
+      "direction": "Y",
+      "supports": [
+        {
+          "line": "lower inner wall / B-02/B-03",
+          "face": 5850
+        },
+        {
+          "line": "external south belt",
+          "face": 9050
+        }
+      ],
+      "bearing_mm": [
+        110,
+        170
+      ],
+      "bearing_status": "geometric assumption, manufacturer and structural approval REQUIRED",
+      "mark": "ПК35-12",
+      "mark_status": "catalogue dimensional family ONLY; load/end details not selected",
+      "zone": "inside"
+    },
+    {
+      "id": "I-A4",
+      "rect": [
+        5805,
+        130,
+        6995,
+        3610
+      ],
+      "length": 3480,
+      "width": 1190,
+      "height": 220,
+      "direction": "Y",
+      "supports": [
+        {
+          "line": "external north belt",
+          "face": 300
+        },
+        {
+          "line": "upper inner wall/ B-01",
+          "face": 3500
+        }
+      ],
+      "bearing_mm": [
+        170,
+        110
+      ],
+      "bearing_status": "geometric assumption, manufacturer and structural approval REQUIRED",
+      "mark": "ПК35-12",
+      "mark_status": "catalogue dimensional family ONLY; load/end details not selected",
+      "zone": "inside"
+    },
+    {
+      "id": "I-C4",
+      "rect": [
+        5805,
+        5740,
+        6995,
+        9220
+      ],
+      "length": 3480,
+      "width": 1190,
+      "height": 220,
+      "direction": "Y",
+      "supports": [
+        {
+          "line": "lower inner wall / B-02/B-03",
+          "face": 5850
+        },
+        {
+          "line": "external south belt",
+          "face": 9050
+        }
+      ],
+      "bearing_mm": [
+        110,
+        170
+      ],
+      "bearing_status": "geometric assumption, manufacturer and structural approval REQUIRED",
+      "mark": "ПК35-12",
+      "mark_status": "catalogue dimensional family ONLY; load/end details not selected",
+      "zone": "inside"
+    },
+    {
+      "id": "I-A5",
+      "rect": [
+        7005,
+        130,
+        8195,
+        3610
+      ],
+      "length": 3480,
+      "width": 1190,
+      "height": 220,
+      "direction": "Y",
+      "supports": [
+        {
+          "line": "external north belt",
+          "face": 300
+        },
+        {
+          "line": "upper inner wall/ B-01",
+          "face": 3500
+        }
+      ],
+      "bearing_mm": [
+        170,
+        110
+      ],
+      "bearing_status": "geometric assumption, manufacturer and structural approval REQUIRED",
+      "mark": "ПК35-12",
+      "mark_status": "catalogue dimensional family ONLY; load/end details not selected",
+      "zone": "inside"
+    },
+    {
+      "id": "I-C5",
+      "rect": [
+        7005,
+        5740,
+        8195,
+        9220
+      ],
+      "length": 3480,
+      "width": 1190,
+      "height": 220,
+      "direction": "Y",
+      "supports": [
+        {
+          "line": "lower inner wall / B-02/B-03",
+          "face": 5850
+        },
+        {
+          "line": "external south belt",
+          "face": 9050
+        }
+      ],
+      "bearing_mm": [
+        110,
+        170
+      ],
+      "bearing_status": "geometric assumption, manufacturer and structural approval REQUIRED",
+      "mark": "ПК35-12",
+      "mark_status": "catalogue dimensional family ONLY; load/end details not selected",
+      "zone": "inside"
+    },
+    {
+      "id": "I-B1",
+      "rect": [
+        3400,
+        3635,
+        4590,
+        5715
+      ],
+      "length": 2080,
+      "width": 1190,
+      "height": 220,
+      "direction": "Y",
+      "supports": [
+        {
+          "line": "upper wall / B-01",
+          "face": 3750
+        },
+        {
+          "line": "lower wall / B-02",
+          "face": 5600
+        }
+      ],
+      "bearing_mm": [
+        115,
+        115
+      ],
+      "bearing_status": "geometric assumption, manufacturer and structural approval REQUIRED",
+      "mark": "ПК21-12",
+      "mark_status": "catalogue dimensional family ONLY; load/end details not selected",
+      "zone": "inside"
+    },
+    {
+      "id": "T-P1",
+      "rect": [
+        1005,
+        -2990,
+        2195,
+        -210
+      ],
+      "length": 2780,
+      "width": 1190,
+      "height": 220,
+      "direction": "Y",
+      "supports": [
+        "T-BO",
+        "T-BI"
+      ],
+      "bearing_mm": [
+        140,
+        140
+      ],
+      "bearing_status": "geometric assumption, manufacturer and structural approval REQUIRED",
+      "mark": "ПК28-12",
+      "mark_status": "catalogue dimensional family ONLY; load/end details not selected",
+      "zone": "terrace"
+    },
+    {
+      "id": "T-P2",
+      "rect": [
+        2205,
+        -2990,
+        3395,
+        -210
+      ],
+      "length": 2780,
+      "width": 1190,
+      "height": 220,
+      "direction": "Y",
+      "supports": [
+        "T-BO",
+        "T-BI"
+      ],
+      "bearing_mm": [
+        140,
+        140
+      ],
+      "bearing_status": "geometric assumption, manufacturer and structural approval REQUIRED",
+      "mark": "ПК28-12",
+      "mark_status": "catalogue dimensional family ONLY; load/end details not selected",
+      "zone": "terrace"
+    },
+    {
+      "id": "T-P3",
+      "rect": [
+        3405,
+        -2990,
+        4595,
+        -210
+      ],
+      "length": 2780,
+      "width": 1190,
+      "height": 220,
+      "direction": "Y",
+      "supports": [
+        "T-BO",
+        "T-BI"
+      ],
+      "bearing_mm": [
+        140,
+        140
+      ],
+      "bearing_status": "geometric assumption, manufacturer and structural approval REQUIRED",
+      "mark": "ПК28-12",
+      "mark_status": "catalogue dimensional family ONLY; load/end details not selected",
+      "zone": "terrace"
+    },
+    {
+      "id": "T-P4",
+      "rect": [
+        4605,
+        -2990,
+        5795,
+        -210
+      ],
+      "length": 2780,
+      "width": 1190,
+      "height": 220,
+      "direction": "Y",
+      "supports": [
+        "T-BO",
+        "T-BI"
+      ],
+      "bearing_mm": [
+        140,
+        140
+      ],
+      "bearing_status": "geometric assumption, manufacturer and structural approval REQUIRED",
+      "mark": "ПК28-12",
+      "mark_status": "catalogue dimensional family ONLY; load/end details not selected",
+      "zone": "terrace"
+    },
+    {
+      "id": "T-P5",
+      "rect": [
+        5805,
+        -2990,
+        6995,
+        -210
+      ],
+      "length": 2780,
+      "width": 1190,
+      "height": 220,
+      "direction": "Y",
+      "supports": [
+        "T-BO",
+        "T-BI"
+      ],
+      "bearing_mm": [
+        140,
+        140
+      ],
+      "bearing_status": "geometric assumption, manufacturer and structural approval REQUIRED",
+      "mark": "ПК28-12",
+      "mark_status": "catalogue dimensional family ONLY; load/end details not selected",
+      "zone": "terrace"
+    },
+    {
+      "id": "T-P6",
+      "rect": [
+        7005,
+        -2990,
+        8195,
+        -210
+      ],
+      "length": 2780,
+      "width": 1190,
+      "height": 220,
+      "direction": "Y",
+      "supports": [
+        "T-BO",
+        "T-BI"
+      ],
+      "bearing_mm": [
+        140,
+        140
+      ],
+      "bearing_status": "geometric assumption, manufacturer and structural approval REQUIRED",
+      "mark": "ПК28-12",
+      "mark_status": "catalogue dimensional family ONLY; load/end details not selected",
+      "zone": "terrace"
+    },
+    {
+      "id": "K-P1",
+      "rect": [
+        2560,
+        9505,
+        6640,
+        10695
+      ],
+      "length": 4080,
+      "width": 1190,
+      "height": 220,
+      "direction": "X",
+      "supports": [
+        "K-BL",
+        "K-BR"
+      ],
+      "bearing_mm": [
+        140,
+        140
+      ],
+      "bearing_status": "geometric assumption, manufacturer and structural approval REQUIRED",
+      "mark": "ПК41-12",
+      "mark_status": "catalogue dimensional family ONLY; load/end details not selected",
+      "zone": "porch"
+    }
+  ],
+  "columns": [
+    {
+      "id": "K-O1",
+      "point": [
+        2575.0,
+        10575.0
+      ],
+      "rect": [
+        2450.0,
+        10450.0,
+        2700.0,
+        10700.0
+      ],
+      "status": "original",
+      "zone": "porch",
+      "source": "21-Вид-1.dxf HATCH 36F",
+      "material": "unknown",
+      "capacity": "unknown",
+      "foundation_status": "project strip nearby; eccentricity and actual execution unknown",
+      "replacement_proposed": true,
+      "replacement_note": "if original cannot qualify: new designed column at same axis, NOT approved strengthening"
+    },
+    {
+      "id": "K-O2",
+      "point": [
+        4600,
+        10575
+      ],
+      "rect": [
+        4475.0,
+        10450.0,
+        4725.0,
+        10700.0
+      ],
+      "status": "original",
+      "zone": "porch",
+      "source": "21-Вид-1.dxf LINE 379/37A/37B/37C",
+      "material": "unknown",
+      "capacity": "unknown",
+      "foundation_status": "strip outer face10600 vs column10700: eccentric, not checked",
+      "replacement_proposed": true,
+      "replacement_note": "if original cannot qualify: new designed column at same axis, NOT approved strengthening"
+    },
+    {
+      "id": "K-O3",
+      "point": [
+        6625.0,
+        10575.0
+      ],
+      "rect": [
+        6500.0,
+        10450.0,
+        6750.0,
+        10700.0
+      ],
+      "status": "original",
+      "zone": "porch",
+      "source": "21-Вид-1.dxf HATCH 522",
+      "material": "unknown",
+      "capacity": "unknown",
+      "foundation_status": "project strip nearby; eccentricity and actual execution unknown",
+      "replacement_proposed": true,
+      "replacement_note": "if original cannot qualify: new designed column at same axis, NOT approved strengthening"
+    },
+    {
+      "id": "T-O1",
+      "point": [
+        1025.0,
+        -2975.0
+      ],
+      "rect": [
+        900.0,
+        -3100.0,
+        1150.0,
+        -2850.0
+      ],
+      "status": "original",
+      "zone": "terrace",
+      "source": "21-Вид-1.dxf HATCH 596",
+      "material": "unknown",
+      "capacity": "unknown",
+      "foundation_status": "project strip nearby; eccentricity and actual execution unknown",
+      "replacement_proposed": true,
+      "replacement_note": "if original cannot qualify: new designed column at same axis, NOT approved strengthening"
+    },
+    {
+      "id": "T-O2",
+      "point": [
+        3425.0,
+        -2975.0
+      ],
+      "rect": [
+        3300.0,
+        -3100.0,
+        3550.0,
+        -2850.0
+      ],
+      "status": "original",
+      "zone": "terrace",
+      "source": "21-Вид-1.dxf HATCH 5B4",
+      "material": "unknown",
+      "capacity": "unknown",
+      "foundation_status": "project strip nearby; eccentricity and actual execution unknown",
+      "replacement_proposed": true,
+      "replacement_note": "if original cannot qualify: new designed column at same axis, NOT approved strengthening"
+    },
+    {
+      "id": "T-O3",
+      "point": [
+        5775.0,
+        -2975.0
+      ],
+      "rect": [
+        5650.0,
+        -3100.0,
+        5900.0,
+        -2850.0
+      ],
+      "status": "original",
+      "zone": "terrace",
+      "source": "21-Вид-1.dxf HATCH 5A5",
+      "material": "unknown",
+      "capacity": "unknown",
+      "foundation_status": "project strip nearby; eccentricity and actual execution unknown",
+      "replacement_proposed": true,
+      "replacement_note": "if original cannot qualify: new designed column at same axis, NOT approved strengthening"
+    },
+    {
+      "id": "T-O4",
+      "point": [
+        8175.0,
+        -2975.0
+      ],
+      "rect": [
+        8050.0,
+        -3100.0,
+        8300.0,
+        -2850.0
+      ],
+      "status": "original",
+      "zone": "terrace",
+      "source": "21-Вид-1.dxf HATCH 588",
+      "material": "unknown",
+      "capacity": "unknown",
+      "foundation_status": "project strip nearby; eccentricity and actual execution unknown",
+      "replacement_proposed": true,
+      "replacement_note": "if original cannot qualify: new designed column at same axis, NOT approved strengthening"
+    },
+    {
+      "id": "T-N1",
+      "point": [
+        1025,
+        -225
+      ],
+      "status": "proposed",
+      "zone": "terrace",
+      "rect": null,
+      "section": "not assigned",
+      "foundation_status": "NEW FOUNDATION REQUIRED; location/interference with house strip unresolved"
+    },
+    {
+      "id": "T-N2",
+      "point": [
+        3425,
+        -225
+      ],
+      "status": "proposed",
+      "zone": "terrace",
+      "rect": null,
+      "section": "not assigned",
+      "foundation_status": "NEW FOUNDATION REQUIRED; location/interference with house strip unresolved"
+    },
+    {
+      "id": "T-N3",
+      "point": [
+        5775,
+        -225
+      ],
+      "status": "proposed",
+      "zone": "terrace",
+      "rect": null,
+      "section": "not assigned",
+      "foundation_status": "NEW FOUNDATION REQUIRED; location/interference with house strip unresolved"
+    },
+    {
+      "id": "T-N4",
+      "point": [
+        8175,
+        -225
+      ],
+      "status": "proposed",
+      "zone": "terrace",
+      "rect": null,
+      "section": "not assigned",
+      "foundation_status": "NEW FOUNDATION REQUIRED; location/interference with house strip unresolved"
+    },
+    {
+      "id": "K-N1",
+      "point": [
+        2575,
+        9575
+      ],
+      "status": "proposed",
+      "zone": "porch",
+      "rect": null,
+      "section": "not assigned",
+      "foundation_status": "NEW FOUNDATION REQUIRED; location/interference with house strip unresolved"
+    },
+    {
+      "id": "K-N2",
+      "point": [
+        6625,
+        9575
+      ],
+      "status": "proposed",
+      "zone": "porch",
+      "rect": null,
+      "section": "not assigned",
+      "foundation_status": "NEW FOUNDATION REQUIRED; location/interference with house strip unresolved"
+    }
+  ],
+  "beams": [
+    {
+      "id": "T-BO",
+      "rect": [
+        900,
+        -3100,
+        8300,
+        -2850
+      ],
+      "axis": "X",
+      "supports": [
+        "T-O1",
+        "T-O2",
+        "T-O3",
+        "T-O4"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "T-BI",
+      "rect": [
+        900,
+        -350,
+        8300,
+        -125
+      ],
+      "axis": "X",
+      "supports": [
+        "T-N1",
+        "T-N2",
+        "T-N3",
+        "T-N4"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "K-BL",
+      "rect": [
+        2450,
+        9450,
+        2700,
+        10700
+      ],
+      "axis": "Y",
+      "supports": [
+        "K-N1",
+        "K-O1"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "K-BR",
+      "rect": [
+        6500,
+        9450,
+        6750,
+        10700
+      ],
+      "axis": "Y",
+      "supports": [
+        "K-N2",
+        "K-O3"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "B-01",
+      "rect": [
+        2750,
+        3500,
+        5800,
+        3750
+      ],
+      "axis": "X",
+      "supports": [
+        "masonry piers: end bearing length/capacity unresolved"
+      ],
+      "status": "proposed-design-zone"
+    },
+    {
+      "id": "B-02",
+      "rect": [
+        2750,
+        5600,
+        4500,
+        5850
+      ],
+      "axis": "X",
+      "supports": [
+        "masonry piers: end bearing length/capacity unresolved"
+      ],
+      "status": "proposed-design-zone"
+    },
+    {
+      "id": "B-03",
+      "rect": [
+        4400,
+        5600,
+        6200,
+        5850
+      ],
+      "axis": "X",
+      "supports": [
+        "masonry piers: end bearing length/capacity unresolved"
+      ],
+      "status": "proposed-design-zone"
+    }
+  ],
+  "holes": [
+    {
+      "id": "H1",
+      "rect": [
+        250,
+        3520,
+        460,
+        3910
+      ],
+      "status": "source28 envelope"
+    },
+    {
+      "id": "H2",
+      "rect": [
+        250,
+        5440,
+        460,
+        5830
+      ],
+      "status": "source28 envelope"
+    },
+    {
+      "id": "H3",
+      "rect": [
+        2890,
+        5440,
+        3100,
+        5830
+      ],
+      "status": "source28 envelope"
+    },
+    {
+      "id": "H4",
+      "rect": [
+        1400,
+        3480,
+        2000,
+        3770
+      ],
+      "status": "source28 envelope"
+    },
+    {
+      "id": "H5",
+      "rect": [
+        1400,
+        5580,
+        2000,
+        5870
+      ],
+      "status": "source28 envelope"
+    }
+  ],
+  "stair_polygon": [
+    [
+      6050,
+      3750
+    ],
+    [
+      8900,
+      3750
+    ],
+    [
+      8900,
+      5600
+    ],
+    [
+      5775,
+      5600
+    ],
+    [
+      5775,
+      4700
+    ],
+    [
+      6050,
+      4700
+    ]
+  ],
+  "infill": [
+    {
+      "zone": "inside",
+      "rect": [
+        0,
+        0,
+        250,
+        130
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        0,
+        130,
+        250,
+        3480
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        0,
+        3480,
+        250,
+        3520
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        0,
+        3520,
+        250,
+        3610
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        0,
+        3610,
+        250,
+        3635
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        0,
+        3635,
+        250,
+        3750
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        0,
+        3750,
+        250,
+        3770
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        0,
+        3770,
+        250,
+        3910
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        0,
+        3910,
+        250,
+        4700
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        0,
+        4700,
+        250,
+        5440
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        0,
+        5440,
+        250,
+        5580
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        0,
+        5580,
+        250,
+        5600
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        0,
+        5600,
+        250,
+        5715
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        0,
+        5715,
+        250,
+        5740
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        0,
+        5740,
+        250,
+        5830
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        0,
+        5830,
+        250,
+        5870
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        0,
+        5870,
+        250,
+        9220
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        0,
+        9220,
+        250,
+        9350
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        250,
+        0,
+        460,
+        130
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        250,
+        130,
+        460,
+        3480
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        250,
+        3480,
+        460,
+        3520
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        250,
+        3910,
+        460,
+        4700
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        250,
+        4700,
+        460,
+        5440
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        250,
+        5830,
+        460,
+        5870
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        250,
+        5870,
+        460,
+        9220
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        250,
+        9220,
+        460,
+        9350
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        460,
+        0,
+        1400,
+        130
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        460,
+        130,
+        1400,
+        3480
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        460,
+        3480,
+        1400,
+        3520
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        460,
+        3520,
+        1400,
+        3610
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        460,
+        3610,
+        1400,
+        3635
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        460,
+        3635,
+        1400,
+        3750
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        460,
+        3750,
+        1400,
+        3770
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        460,
+        3770,
+        1400,
+        3910
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        460,
+        3910,
+        1400,
+        4700
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        460,
+        4700,
+        1400,
+        5440
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        460,
+        5440,
+        1400,
+        5580
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        460,
+        5580,
+        1400,
+        5600
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        460,
+        5600,
+        1400,
+        5715
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        460,
+        5715,
+        1400,
+        5740
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        460,
+        5740,
+        1400,
+        5830
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        460,
+        5830,
+        1400,
+        5870
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        460,
+        5870,
+        1400,
+        9220
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        460,
+        9220,
+        1400,
+        9350
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        1400,
+        0,
+        2000,
+        130
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        1400,
+        130,
+        2000,
+        3480
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        1400,
+        3770,
+        2000,
+        3910
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        1400,
+        3910,
+        2000,
+        4700
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        1400,
+        4700,
+        2000,
+        5440
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        1400,
+        5440,
+        2000,
+        5580
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        1400,
+        5870,
+        2000,
+        9220
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        1400,
+        9220,
+        2000,
+        9350
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2000,
+        0,
+        2205,
+        130
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2000,
+        130,
+        2205,
+        3480
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2000,
+        3480,
+        2205,
+        3520
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2000,
+        3520,
+        2205,
+        3610
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2000,
+        3610,
+        2205,
+        3635
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2000,
+        3635,
+        2205,
+        3750
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2000,
+        3750,
+        2205,
+        3770
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2000,
+        3770,
+        2205,
+        3910
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2000,
+        3910,
+        2205,
+        4700
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2000,
+        4700,
+        2205,
+        5440
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2000,
+        5440,
+        2205,
+        5580
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2000,
+        5580,
+        2205,
+        5600
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2000,
+        5600,
+        2205,
+        5715
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2000,
+        5715,
+        2205,
+        5740
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2000,
+        5740,
+        2205,
+        5830
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2000,
+        5830,
+        2205,
+        5870
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2000,
+        5870,
+        2205,
+        9220
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2000,
+        9220,
+        2205,
+        9350
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2205,
+        0,
+        2890,
+        130
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2205,
+        3610,
+        2890,
+        3635
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2205,
+        3635,
+        2890,
+        3750
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2205,
+        3750,
+        2890,
+        3770
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2205,
+        3770,
+        2890,
+        3910
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2205,
+        3910,
+        2890,
+        4700
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2205,
+        4700,
+        2890,
+        5440
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2205,
+        5440,
+        2890,
+        5580
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2205,
+        5580,
+        2890,
+        5600
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2205,
+        5600,
+        2890,
+        5715
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2205,
+        5715,
+        2890,
+        5740
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2205,
+        5740,
+        2890,
+        5830
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2205,
+        5830,
+        2890,
+        5870
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2205,
+        5870,
+        2890,
+        9220
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2205,
+        9220,
+        2890,
+        9350
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2890,
+        0,
+        3100,
+        130
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2890,
+        3610,
+        3100,
+        3635
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2890,
+        3635,
+        3100,
+        3750
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2890,
+        3750,
+        3100,
+        3770
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2890,
+        3770,
+        3100,
+        3910
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2890,
+        3910,
+        3100,
+        4700
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2890,
+        4700,
+        3100,
+        5440
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2890,
+        5830,
+        3100,
+        5870
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2890,
+        5870,
+        3100,
+        9220
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        2890,
+        9220,
+        3100,
+        9350
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3100,
+        0,
+        3395,
+        130
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3100,
+        3610,
+        3395,
+        3635
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3100,
+        3635,
+        3395,
+        3750
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3100,
+        3750,
+        3395,
+        3770
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3100,
+        3770,
+        3395,
+        3910
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3100,
+        3910,
+        3395,
+        4700
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3100,
+        4700,
+        3395,
+        5440
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3100,
+        5440,
+        3395,
+        5580
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3100,
+        5580,
+        3395,
+        5600
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3100,
+        5600,
+        3395,
+        5715
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3100,
+        5715,
+        3395,
+        5740
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3100,
+        5740,
+        3395,
+        5830
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3100,
+        5830,
+        3395,
+        5870
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3100,
+        5870,
+        3395,
+        9220
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3100,
+        9220,
+        3395,
+        9350
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3395,
+        0,
+        3400,
+        130
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3395,
+        130,
+        3400,
+        3480
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3395,
+        3480,
+        3400,
+        3520
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3395,
+        3520,
+        3400,
+        3610
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3395,
+        3610,
+        3400,
+        3635
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3395,
+        3635,
+        3400,
+        3750
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3395,
+        3750,
+        3400,
+        3770
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3395,
+        3770,
+        3400,
+        3910
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3395,
+        3910,
+        3400,
+        4700
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3395,
+        4700,
+        3400,
+        5440
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3395,
+        5440,
+        3400,
+        5580
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3395,
+        5580,
+        3400,
+        5600
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3395,
+        5600,
+        3400,
+        5715
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3395,
+        5715,
+        3400,
+        5740
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3395,
+        5740,
+        3400,
+        5830
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3395,
+        5830,
+        3400,
+        5870
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3395,
+        5870,
+        3400,
+        9220
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3395,
+        9220,
+        3400,
+        9350
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3400,
+        0,
+        3405,
+        130
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3400,
+        130,
+        3405,
+        3480
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3400,
+        3480,
+        3405,
+        3520
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3400,
+        3520,
+        3405,
+        3610
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3400,
+        3610,
+        3405,
+        3635
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3400,
+        5715,
+        3405,
+        5740
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3400,
+        5740,
+        3405,
+        5830
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3400,
+        5830,
+        3405,
+        5870
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3400,
+        5870,
+        3405,
+        9220
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3400,
+        9220,
+        3405,
+        9350
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3405,
+        0,
+        4590,
+        130
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3405,
+        3610,
+        4590,
+        3635
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3405,
+        5715,
+        4590,
+        5740
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        3405,
+        9220,
+        4590,
+        9350
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4590,
+        0,
+        4595,
+        130
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4590,
+        3610,
+        4595,
+        3635
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4590,
+        3635,
+        4595,
+        3750
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4590,
+        3750,
+        4595,
+        3770
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4590,
+        3770,
+        4595,
+        3910
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4590,
+        3910,
+        4595,
+        4700
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4590,
+        4700,
+        4595,
+        5440
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4590,
+        5440,
+        4595,
+        5580
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4590,
+        5580,
+        4595,
+        5600
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4590,
+        5600,
+        4595,
+        5715
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4590,
+        5715,
+        4595,
+        5740
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4590,
+        9220,
+        4595,
+        9350
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4595,
+        0,
+        4605,
+        130
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4595,
+        130,
+        4605,
+        3480
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4595,
+        3480,
+        4605,
+        3520
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4595,
+        3520,
+        4605,
+        3610
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4595,
+        3610,
+        4605,
+        3635
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4595,
+        3635,
+        4605,
+        3750
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4595,
+        3750,
+        4605,
+        3770
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4595,
+        3770,
+        4605,
+        3910
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4595,
+        3910,
+        4605,
+        4700
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4595,
+        4700,
+        4605,
+        5440
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4595,
+        5440,
+        4605,
+        5580
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4595,
+        5580,
+        4605,
+        5600
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4595,
+        5600,
+        4605,
+        5715
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4595,
+        5715,
+        4605,
+        5740
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4595,
+        5740,
+        4605,
+        5830
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4595,
+        5830,
+        4605,
+        5870
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4595,
+        5870,
+        4605,
+        9220
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4595,
+        9220,
+        4605,
+        9350
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4605,
+        0,
+        5775,
+        130
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4605,
+        3610,
+        5775,
+        3635
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4605,
+        3635,
+        5775,
+        3750
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4605,
+        3750,
+        5775,
+        3770
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4605,
+        3770,
+        5775,
+        3910
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4605,
+        3910,
+        5775,
+        4700
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4605,
+        4700,
+        5775,
+        5440
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4605,
+        5440,
+        5775,
+        5580
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4605,
+        5580,
+        5775,
+        5600
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4605,
+        5600,
+        5775,
+        5715
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4605,
+        5715,
+        5775,
+        5740
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        4605,
+        9220,
+        5775,
+        9350
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5775,
+        0,
+        5795,
+        130
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5775,
+        3610,
+        5795,
+        3635
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5775,
+        3635,
+        5795,
+        3750
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5775,
+        3750,
+        5795,
+        3770
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5775,
+        3770,
+        5795,
+        3910
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5775,
+        3910,
+        5795,
+        4700
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5775,
+        5600,
+        5795,
+        5715
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5775,
+        5715,
+        5795,
+        5740
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5775,
+        9220,
+        5795,
+        9350
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5795,
+        0,
+        5805,
+        130
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5795,
+        130,
+        5805,
+        3480
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5795,
+        3480,
+        5805,
+        3520
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5795,
+        3520,
+        5805,
+        3610
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5795,
+        3610,
+        5805,
+        3635
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5795,
+        3635,
+        5805,
+        3750
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5795,
+        3750,
+        5805,
+        3770
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5795,
+        3770,
+        5805,
+        3910
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5795,
+        3910,
+        5805,
+        4700
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5795,
+        5600,
+        5805,
+        5715
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5795,
+        5715,
+        5805,
+        5740
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5795,
+        5740,
+        5805,
+        5830
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5795,
+        5830,
+        5805,
+        5870
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5795,
+        5870,
+        5805,
+        9220
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5795,
+        9220,
+        5805,
+        9350
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5805,
+        0,
+        6050,
+        130
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5805,
+        3610,
+        6050,
+        3635
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5805,
+        3635,
+        6050,
+        3750
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5805,
+        3750,
+        6050,
+        3770
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5805,
+        3770,
+        6050,
+        3910
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5805,
+        3910,
+        6050,
+        4700
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5805,
+        5600,
+        6050,
+        5715
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5805,
+        5715,
+        6050,
+        5740
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        5805,
+        9220,
+        6050,
+        9350
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        6050,
+        0,
+        6995,
+        130
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        6050,
+        3610,
+        6995,
+        3635
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        6050,
+        3635,
+        6995,
+        3750
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        6050,
+        5600,
+        6995,
+        5715
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        6050,
+        5715,
+        6995,
+        5740
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        6050,
+        9220,
+        6995,
+        9350
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        6995,
+        0,
+        7005,
+        130
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        6995,
+        130,
+        7005,
+        3480
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        6995,
+        3480,
+        7005,
+        3520
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        6995,
+        3520,
+        7005,
+        3610
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        6995,
+        3610,
+        7005,
+        3635
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        6995,
+        3635,
+        7005,
+        3750
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        6995,
+        5600,
+        7005,
+        5715
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        6995,
+        5715,
+        7005,
+        5740
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        6995,
+        5740,
+        7005,
+        5830
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        6995,
+        5830,
+        7005,
+        5870
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        6995,
+        5870,
+        7005,
+        9220
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        6995,
+        9220,
+        7005,
+        9350
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        7005,
+        0,
+        8195,
+        130
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        7005,
+        3610,
+        8195,
+        3635
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        7005,
+        3635,
+        8195,
+        3750
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        7005,
+        5600,
+        8195,
+        5715
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        7005,
+        5715,
+        8195,
+        5740
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        7005,
+        9220,
+        8195,
+        9350
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8195,
+        0,
+        8900,
+        130
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8195,
+        130,
+        8900,
+        3480
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8195,
+        3480,
+        8900,
+        3520
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8195,
+        3520,
+        8900,
+        3610
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8195,
+        3610,
+        8900,
+        3635
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8195,
+        3635,
+        8900,
+        3750
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8195,
+        5600,
+        8900,
+        5715
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8195,
+        5715,
+        8900,
+        5740
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8195,
+        5740,
+        8900,
+        5830
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8195,
+        5830,
+        8900,
+        5870
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8195,
+        5870,
+        8900,
+        9220
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8195,
+        9220,
+        8900,
+        9350
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8900,
+        0,
+        9200,
+        130
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8900,
+        130,
+        9200,
+        3480
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8900,
+        3480,
+        9200,
+        3520
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8900,
+        3520,
+        9200,
+        3610
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8900,
+        3610,
+        9200,
+        3635
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8900,
+        3635,
+        9200,
+        3750
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8900,
+        3750,
+        9200,
+        3770
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8900,
+        3770,
+        9200,
+        3910
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8900,
+        3910,
+        9200,
+        4700
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8900,
+        4700,
+        9200,
+        5440
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8900,
+        5440,
+        9200,
+        5580
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8900,
+        5580,
+        9200,
+        5600
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8900,
+        5600,
+        9200,
+        5715
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8900,
+        5715,
+        9200,
+        5740
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8900,
+        5740,
+        9200,
+        5830
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8900,
+        5830,
+        9200,
+        5870
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8900,
+        5870,
+        9200,
+        9220
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "inside",
+      "rect": [
+        8900,
+        9220,
+        9200,
+        9350
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        900,
+        -3100,
+        1005,
+        -2990
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        900,
+        -2990,
+        1005,
+        -210
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        900,
+        -210,
+        1005,
+        -125
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        1005,
+        -3100,
+        2195,
+        -2990
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        1005,
+        -210,
+        2195,
+        -125
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        2195,
+        -3100,
+        2205,
+        -2990
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        2195,
+        -2990,
+        2205,
+        -210
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        2195,
+        -210,
+        2205,
+        -125
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        2205,
+        -3100,
+        3395,
+        -2990
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        2205,
+        -210,
+        3395,
+        -125
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        3395,
+        -3100,
+        3405,
+        -2990
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        3395,
+        -2990,
+        3405,
+        -210
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        3395,
+        -210,
+        3405,
+        -125
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        3405,
+        -3100,
+        4595,
+        -2990
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        3405,
+        -210,
+        4595,
+        -125
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        4595,
+        -3100,
+        4605,
+        -2990
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        4595,
+        -2990,
+        4605,
+        -210
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        4595,
+        -210,
+        4605,
+        -125
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        4605,
+        -3100,
+        5795,
+        -2990
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        4605,
+        -210,
+        5795,
+        -125
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        5795,
+        -3100,
+        5805,
+        -2990
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        5795,
+        -2990,
+        5805,
+        -210
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        5795,
+        -210,
+        5805,
+        -125
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        5805,
+        -3100,
+        6995,
+        -2990
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        5805,
+        -210,
+        6995,
+        -125
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        6995,
+        -3100,
+        7005,
+        -2990
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        6995,
+        -2990,
+        7005,
+        -210
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        6995,
+        -210,
+        7005,
+        -125
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        7005,
+        -3100,
+        8195,
+        -2990
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        7005,
+        -210,
+        8195,
+        -125
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        8195,
+        -3100,
+        8300,
+        -2990
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        8195,
+        -2990,
+        8300,
+        -210
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "terrace",
+      "rect": [
+        8195,
+        -210,
+        8300,
+        -125
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "porch",
+      "rect": [
+        2450,
+        9450,
+        2560,
+        9505
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "porch",
+      "rect": [
+        2450,
+        9505,
+        2560,
+        10695
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "porch",
+      "rect": [
+        2450,
+        10695,
+        2560,
+        10700
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "porch",
+      "rect": [
+        2560,
+        9450,
+        6640,
+        9505
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "porch",
+      "rect": [
+        2560,
+        10695,
+        6640,
+        10700
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "porch",
+      "rect": [
+        6640,
+        9450,
+        6750,
+        9505
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "porch",
+      "rect": [
+        6640,
+        9505,
+        6750,
+        10695
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    },
+    {
+      "zone": "porch",
+      "rect": [
+        6640,
+        10695,
+        6750,
+        10700
+      ],
+      "status": "designed infill/belt/joint; thickness/reinforcement NOT assigned"
+    }
+  ],
+  "doors": [
+    {
+      "id": "D-T",
+      "rect": [
+        1600,
+        -100,
+        2600,
+        300
+      ],
+      "status": "proposed: replace part of existing north window1300..2800; access via bedroom",
+      "width": 1000
+    },
+    {
+      "id": "D-K",
+      "rect": [
+        5500,
+        9050,
+        6500,
+        9450
+      ],
+      "status": "proposed: move/enlarge south window6100..7600 into solid wall; access via bedroom",
+      "width": 1000
+    }
+  ],
+  "regions": {
+    "inside": [
+      0,
+      0,
+      9200,
+      9350
+    ],
+    "terrace": [
+      900,
+      -3100,
+      8300,
+      -125
+    ],
+    "porch": [
+      2450,
+      9450,
+      6750,
+      10700
+    ]
+  },
+  "existing_foundation_rects": [
+    [
+      0,
+      0,
+      9200,
+      300
+    ],
+    [
+      0,
+      9050,
+      9200,
+      9350
+    ],
+    [
+      0,
+      300,
+      300,
+      9050
+    ],
+    [
+      8900,
+      300,
+      9200,
+      9050
+    ],
+    [
+      300,
+      3450,
+      8900,
+      3750
+    ],
+    [
+      300,
+      5600,
+      8900,
+      5900
+    ],
+    [
+      1000,
+      -3000,
+      1300,
+      0
+    ],
+    [
+      7900,
+      -3000,
+      8200,
+      0
+    ],
+    [
+      1300,
+      -3000,
+      7900,
+      -2700
+    ],
+    [
+      2550,
+      9350,
+      2850,
+      10600
+    ],
+    [
+      6350,
+      9350,
+      6650,
+      10600
+    ],
+    [
+      2850,
+      10300,
+      6350,
+      10600
+    ]
+  ],
+  "areas": {
+    "inside": {
+      "panels": 10,
+      "area_total_m2": 86.02,
+      "panels_m2": 39.746,
+      "residual_belts_beams_joints_infill_m2": 40.1603,
+      "openings_m2": 6.1137
+    },
+    "terrace": {
+      "panels": 6,
+      "area_total_m2": 22.015,
+      "panels_m2": 19.8492,
+      "residual_belts_beams_joints_infill_m2": 2.1658,
+      "openings_m2": 0.0
+    },
+    "porch": {
+      "panels": 1,
+      "area_total_m2": 5.375,
+      "panels_m2": 4.8552,
+      "residual_belts_beams_joints_infill_m2": 0.5198,
+      "openings_m2": 0.0
+    }
+  },
+  "reactions": {
+    "warning": "UNIT SENSITIVITY, not code loads, no section capacity approval. Beam selfweight, guard loads, wind, drifting snow, differential settlement excluded.",
+    "terrace_outer": {
+      "nodes_m": [
+        1.025,
+        3.425,
+        5.775,
+        8.175
+      ],
+      "reactions_kN_per_kPa": [
+        1.9937412553267042,
+        3.5600428355823874,
+        3.5600428355823857,
+        1.9937412553267047
+      ],
+      "spans": [
+        {
+          "span_m": 2.4,
+          "Ra_kN": 1.9937412553267042,
+          "Rb_kN": 1.796341131036932,
+          "Mpositive_kNm": 1.0748809463125286,
+          "Medge_left_kNm": -0.01172674005681816,
+          "Medge_right_kNm": -0.0
+        },
+        {
+          "span_m": 2.3500000000000005,
+          "Ra_kN": 1.7637017045454557,
+          "Rb_kN": 1.763701704545454,
+          "Mpositive_kNm": 1.0361747514204558,
+          "Medge_left_kNm": -0.0,
+          "Medge_right_kNm": -0.0
+        },
+        {
+          "span_m": 2.4000000000000004,
+          "Ra_kN": 1.796341131036932,
+          "Rb_kN": 1.9937412553267047,
+          "Mpositive_kNm": 1.074880946312529,
+          "Medge_left_kNm": -0.0,
+          "Medge_right_kNm": -0.011726740056818181
+        }
+      ],
+      "sum_kN_per_kPa": 11.107568181818182
+    },
+    "terrace_inner": {
+      "nodes_m": [
+        1.025,
+        3.425,
+        5.775,
+        8.175
+      ],
+      "reactions_kN_per_kPa": [
+        1.9578179894649617,
+        3.495897919625949,
+        3.495897919625947,
+        1.9578179894649625
+      ],
+      "spans": [
+        {
+          "span_m": 2.4,
+          "Ra_kN": 1.9578179894649617,
+          "Rb_kN": 1.763974624171402,
+          "Mpositive_kNm": 1.0555137220546449,
+          "Medge_left_kNm": -0.011515447443181798,
+          "Medge_right_kNm": -0.0
+        },
+        {
+          "span_m": 2.3500000000000005,
+          "Ra_kN": 1.7319232954545467,
+          "Rb_kN": 1.7319232954545454,
+          "Mpositive_kNm": 1.0175049360795465,
+          "Medge_left_kNm": -0.0,
+          "Medge_right_kNm": -0.0
+        },
+        {
+          "span_m": 2.4000000000000004,
+          "Ra_kN": 1.763974624171402,
+          "Rb_kN": 1.9578179894649625,
+          "Mpositive_kNm": 1.0555137220546458,
+          "Medge_left_kNm": -0.0,
+          "Medge_right_kNm": -0.01151544744318182
+        }
+      ],
+      "sum_kN_per_kPa": 10.90743181818182
+    },
+    "porch_each_side_beam": {
+      "nodes_m": [
+        9.575,
+        10.575
+      ],
+      "reactions_kN_per_kPa": [
+        1.34375,
+        1.34375
+      ],
+      "spans": [
+        {
+          "span_m": 1.0,
+          "Ra_kN": 1.34375,
+          "Rb_kN": 1.34375,
+          "Mpositive_kNm": 0.25195312499999994,
+          "Medge_left_kNm": -0.016796875,
+          "Medge_right_kNm": -0.016796875
+        }
+      ],
+      "sum_kN_per_kPa": 2.6875
+    },
+    "illustrative_q10": {
+      "terrace_outer": [
+        19.9374,
+        35.6004,
+        35.6004,
+        19.9374
+      ],
+      "terrace_inner": [
+        19.5782,
+        34.959,
+        34.959,
+        19.5782
+      ],
+      "porch_each_side_beam": [
+        13.4375,
+        13.4375
+      ]
+    }
+  },
+  "levels": {
+    "status": "ALL NEW LEVELS ASSUMPTIONS, not approved",
+    "inside_finished": 3200,
+    "inside_panel_top": 3100,
+    "inside_panel_bottom": 2880,
+    "outside_panel_top": 2850,
+    "outside_panel_bottom": 2630,
+    "roof_surface_wall": 3050,
+    "roof_surface_edge": 2990,
+    "roof_slope": 0.02,
+    "threshold_step": 150,
+    "terrace_floor_source_scenario": 250,
+    "beam_height_demo_only": 400,
+    "clearance_if400": 1980
+  }
+}

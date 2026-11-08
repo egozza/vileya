@@ -1,0 +1,13 @@
+{
+  "id": "rejected-mixed-pk",
+  "status": "rejected",
+  "recorded_on": "2026-11-08",
+  "reason": "Большие остаточные монолитные зоны сохраняют мокрые работы и ожидание прочности; не соответствует цели быстрого монтажа.",
+  "panel_count_inside": 10,
+  "panel_count_terrace": 6,
+  "panel_count_porch": 1,
+  "panel_area_inside_m2": 39.746,
+  "infill_zone_area_inside_m2": 40.1603,
+  "approved_for_construction": false,
+  "active_design": false
+}

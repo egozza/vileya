@@ -1,0 +1,20 @@
+{
+  "default_pk": true,
+  "visible_panels": 17,
+  "source_monolith_hidden": true,
+  "lower_monolith_preserved": true,
+  "small_roofs_hidden": true,
+  "orbit": true,
+  "panel_inspector": true,
+  "annotation_panel_id": true,
+  "original_toggle_restores_monolith": true,
+  "original_toggle_hides_pk": true,
+  "original_small_roofs_restored": true,
+  "focus_restores_17_panels": true,
+  "checkbox_syncs_original": true,
+  "matching_2d_layout": true,
+  "source_sheets": 38,
+  "annotation_portable": true,
+  "errors": [],
+  "http_requests": []
+}

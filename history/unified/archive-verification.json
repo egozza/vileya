@@ -1,0 +1,30 @@
+{
+  "zip": "/Users/user/personal/house-vileya/unified/vileya-project.zip",
+  "entries": 75,
+  "unzip_t_exit_code": 0,
+  "zipfile_testzip": null,
+  "bytes": 108735106,
+  "sha256": "0235a0be7f6eebb79b800bfef7986068845aae9770be0669e555dac57f546843",
+  "deliverables": {
+    "vileya-project.html": {
+      "bytes": 36671371,
+      "path": "/Users/user/personal/house-vileya/unified/vileya-project.html"
+    },
+    "vileya-project.dxf": {
+      "bytes": 274279018,
+      "path": "/Users/user/personal/house-vileya/unified/vileya-project.dxf"
+    },
+    "vileya-project.zip": {
+      "bytes": 108735106,
+      "path": "/Users/user/personal/house-vileya/unified/vileya-project.zip"
+    },
+    "README.md": {
+      "bytes": 12355,
+      "path": "/Users/user/personal/house-vileya/unified/README.md"
+    },
+    "integration-tests.json": {
+      "bytes": 6492,
+      "path": "/Users/user/personal/house-vileya/unified/integration-tests.json"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "warning": "ПРЕДВАРИТЕЛЬНО — НЕ ДЛЯ МОНТАЖА",
+  "passed": 38,
+  "checks": [
+    "saved panel vertices I-A1",
+    "saved panel vertices I-A2",
+    "saved panel vertices I-C2",
+    "saved panel vertices I-A3",
+    "saved panel vertices I-C3",
+    "saved panel vertices I-A4",
+    "saved panel vertices I-C4",
+    "saved panel vertices I-A5",
+    "saved panel vertices I-C5",
+    "saved panel vertices I-B1",
+    "saved panel vertices T-P1",
+    "saved panel vertices T-P2",
+    "saved panel vertices T-P3",
+    "saved panel vertices T-P4",
+    "saved panel vertices T-P5",
+    "saved panel vertices T-P6",
+    "saved panel vertices K-P1",
+    "unique element ids",
+    "no embedded pictures",
+    "no missing xrefs",
+    "dimensions are real",
+    "units mm",
+    "version2010",
+    "audit clean",
+    "source4terraceaxes",
+    "source3porchaxes",
+    "terrace global F",
+    "terrace global moment y",
+    "terrace global moment x",
+    "porch global F",
+    "headroom arithmetic",
+    "unresolved structural geometry disclosed",
+    "one real PDF page",
+    "PDF A2 landscape",
+    "PNG nonempty cad-layout.png",
+    "PNG nonempty cad-plan-detail.png",
+    "PNG nonempty cad-sections-detail.png",
+    "all originals preserved"
+  ],
+  "files": {
+    "cad-report.md": {
+      "bytes": 32638,
+      "sha256": "57d19ce7ac71033a690e87f4a81439912cad4f8ec39dbe7373ca2ab8978ee1a8"
+    },
+    "cad-layout.dxf": {
+      "bytes": 208219,
+      "sha256": "c19f74dfd56e7eb280d67ef20cf767623b7ce9c72691ee1514d60f224fa4d0e9"
+    },
+    "cad-layout.pdf": {
+      "bytes": 687364,
+      "sha256": "31a113fd203d7216cde4fb9cfd6dd00d6e332c80395444c2fa4f26468964f5fd"
+    },
+    "cad-plan-detail.png": {
+      "bytes": 292276,
+      "sha256": "b02bbe29a914155fb62219c06274563c828fd49900fcf71af25b86fe55c8abb8"
+    },
+    "cad-layout.png": {
+      "bytes": 530822,
+      "sha256": "f9d58bdc7c0cf3143c8a81c07c17a92b54ad4d194947cf3bcd4c5df3987aa3d5"
+    },
+    "cad-sections-detail.png": {
+      "bytes": 492009,
+      "sha256": "c420875548571768a2229bfa1d1c12a8a748a4b86799ae733af99168b3e3ee68"
+    }
+  },
+  "not_checked": [
+    "structural strength",
+    "settlement/frost",
+    "manufacturer bearing approval",
+    "new footing interference"
+  ]
+}

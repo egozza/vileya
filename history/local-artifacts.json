@@ -1,0 +1,44 @@
+[
+  {
+    "path": "/Users/user/personal/house-vileya/Вилея-обзор-чертежей.pdf",
+    "bytes": 4060666,
+    "sha256": "bc423595b9cd9c245c8a93625d74cbe602e64c4f5ca3a6bf3b492b8e133b9661",
+    "status": "historical_local_export_not_git_source"
+  },
+  {
+    "path": "/Users/user/personal/house-vileya/unified/vileya-project.dxf",
+    "bytes": 274279018,
+    "sha256": "53446e0fa2f437db3c1cbb8557c58d6d0426eeb84570316a17be2938e81adfa3",
+    "status": "historical_local_export_not_git_source"
+  },
+  {
+    "path": "/Users/user/personal/house-vileya/unified/vileya-project.html",
+    "bytes": 36671371,
+    "sha256": "4100cd4c861a7b62d70af7f5703a298b4bcb20f91de19418ca0523e90c0941d0",
+    "status": "historical_local_export_not_git_source"
+  },
+  {
+    "path": "/Users/user/personal/house-vileya/unified/vileya-project.zip",
+    "bytes": 108735106,
+    "sha256": "0235a0be7f6eebb79b800bfef7986068845aae9770be0669e555dac57f546843",
+    "status": "historical_local_export_not_git_source"
+  },
+  {
+    "path": "/Users/user/personal/house-vileya/unified/pk-option/vileya-project-pk.dxf",
+    "bytes": 275734596,
+    "sha256": "a95a97d0bedee0793bad53f9cd0af89b456bd2752a3d4da60036c8ecc7133dd1",
+    "status": "historical_local_export_not_git_source"
+  },
+  {
+    "path": "/Users/user/personal/house-vileya/unified/pk-option/vileya-project-pk.html",
+    "bytes": 36822297,
+    "sha256": "5d58a77fb1a43bdae6426769277cc3b8d3918fc7871ab36fe89a9b0bbcb46dda",
+    "status": "historical_local_export_not_git_source"
+  },
+  {
+    "path": "/Users/user/personal/house-vileya/unified/pk-option/vileya-project-pk.zip",
+    "bytes": 54195773,
+    "sha256": "ae36014d827bd6017e507117c3e481b42ecd4505ba98210ab4094b23e75297bf",
+    "status": "historical_local_export_not_git_source"
+  }
+]

@@ -1,0 +1,1278 @@
+{
+  "warning": "ПРЕДВАРИТЕЛЬНО — НЕ ДЛЯ МОНТАЖА",
+  "units": "mm geometry; kN forces; kPa loads; kNm moments",
+  "coordinate_system": {
+    "origin": "верхний левый угол основного бетонного контура",
+    "x": "вправо",
+    "y": "вниз",
+    "DXF_origin": [
+      -3911.62735669265,
+      5434.6799274295
+    ],
+    "to_original_DXF": "X=OX+x, Y=OY-y"
+  },
+  "unchanged_lower_slab": "Монолит200 над ПГС400+ЭППС100; не заменяется",
+  "porch_assumption": "Наружное существующее крыльцо, НЕ отапливаемая прихожая; новых выходов второго этажа в оригинале нет",
+  "panels": [
+    {
+      "id": "М-А1",
+      "region": "interfloor",
+      "rect_mm": [
+        2205,
+        130,
+        3395,
+        3610
+      ],
+      "span_axis": "y",
+      "catalogue_family": "ПК35",
+      "thickness_mm": 220,
+      "source": "previous candidate rechecked for intersections; not approved"
+    },
+    {
+      "id": "М-А2",
+      "region": "interfloor",
+      "rect_mm": [
+        3405,
+        130,
+        4595,
+        3610
+      ],
+      "span_axis": "y",
+      "catalogue_family": "ПК35",
+      "thickness_mm": 220,
+      "source": "previous candidate rechecked for intersections; not approved"
+    },
+    {
+      "id": "М-В2",
+      "region": "interfloor",
+      "rect_mm": [
+        3405,
+        5740,
+        4595,
+        9220
+      ],
+      "span_axis": "y",
+      "catalogue_family": "ПК35",
+      "thickness_mm": 220,
+      "source": "previous candidate rechecked for intersections; not approved"
+    },
+    {
+      "id": "М-А3",
+      "region": "interfloor",
+      "rect_mm": [
+        4605,
+        130,
+        5795,
+        3610
+      ],
+      "span_axis": "y",
+      "catalogue_family": "ПК35",
+      "thickness_mm": 220,
+      "source": "previous candidate rechecked for intersections; not approved"
+    },
+    {
+      "id": "М-В3",
+      "region": "interfloor",
+      "rect_mm": [
+        4605,
+        5740,
+        5795,
+        9220
+      ],
+      "span_axis": "y",
+      "catalogue_family": "ПК35",
+      "thickness_mm": 220,
+      "source": "previous candidate rechecked for intersections; not approved"
+    },
+    {
+      "id": "М-А4",
+      "region": "interfloor",
+      "rect_mm": [
+        5805,
+        130,
+        6995,
+        3610
+      ],
+      "span_axis": "y",
+      "catalogue_family": "ПК35",
+      "thickness_mm": 220,
+      "source": "previous candidate rechecked for intersections; not approved"
+    },
+    {
+      "id": "М-В4",
+      "region": "interfloor",
+      "rect_mm": [
+        5805,
+        5740,
+        6995,
+        9220
+      ],
+      "span_axis": "y",
+      "catalogue_family": "ПК35",
+      "thickness_mm": 220,
+      "source": "previous candidate rechecked for intersections; not approved"
+    },
+    {
+      "id": "М-А5",
+      "region": "interfloor",
+      "rect_mm": [
+        7005,
+        130,
+        8195,
+        3610
+      ],
+      "span_axis": "y",
+      "catalogue_family": "ПК35",
+      "thickness_mm": 220,
+      "source": "previous candidate rechecked for intersections; not approved"
+    },
+    {
+      "id": "М-В5",
+      "region": "interfloor",
+      "rect_mm": [
+        7005,
+        5740,
+        8195,
+        9220
+      ],
+      "span_axis": "y",
+      "catalogue_family": "ПК35",
+      "thickness_mm": 220,
+      "source": "previous candidate rechecked for intersections; not approved"
+    },
+    {
+      "id": "М-Б1",
+      "region": "interfloor",
+      "rect_mm": [
+        3400,
+        3635,
+        4590,
+        5715
+      ],
+      "span_axis": "y",
+      "catalogue_family": "ПК21",
+      "thickness_mm": 220,
+      "source": "previous candidate rechecked for intersections; not approved"
+    },
+    {
+      "id": "T-1",
+      "region": "terrace",
+      "rect_mm": [
+        1005,
+        -3030,
+        2195,
+        -150
+      ],
+      "span_axis": "y",
+      "catalogue_family": "ПК29",
+      "thickness_mm": 220,
+      "source": "Галактика: 2880×1190×220; нагрузочная марка НЕ выбрана"
+    },
+    {
+      "id": "T-2",
+      "region": "terrace",
+      "rect_mm": [
+        2205,
+        -3030,
+        3395,
+        -150
+      ],
+      "span_axis": "y",
+      "catalogue_family": "ПК29",
+      "thickness_mm": 220,
+      "source": "Галактика: 2880×1190×220; нагрузочная марка НЕ выбрана"
+    },
+    {
+      "id": "T-3",
+      "region": "terrace",
+      "rect_mm": [
+        3405,
+        -3030,
+        4595,
+        -150
+      ],
+      "span_axis": "y",
+      "catalogue_family": "ПК29",
+      "thickness_mm": 220,
+      "source": "Галактика: 2880×1190×220; нагрузочная марка НЕ выбрана"
+    },
+    {
+      "id": "T-4",
+      "region": "terrace",
+      "rect_mm": [
+        4605,
+        -3030,
+        5795,
+        -150
+      ],
+      "span_axis": "y",
+      "catalogue_family": "ПК29",
+      "thickness_mm": 220,
+      "source": "Галактика: 2880×1190×220; нагрузочная марка НЕ выбрана"
+    },
+    {
+      "id": "T-5",
+      "region": "terrace",
+      "rect_mm": [
+        5805,
+        -3030,
+        6995,
+        -150
+      ],
+      "span_axis": "y",
+      "catalogue_family": "ПК29",
+      "thickness_mm": 220,
+      "source": "Галактика: 2880×1190×220; нагрузочная марка НЕ выбрана"
+    },
+    {
+      "id": "T-6",
+      "region": "terrace",
+      "rect_mm": [
+        7005,
+        -3030,
+        8195,
+        -150
+      ],
+      "span_axis": "y",
+      "catalogue_family": "ПК29",
+      "thickness_mm": 220,
+      "source": "Галактика: 2880×1190×220; нагрузочная марка НЕ выбрана"
+    },
+    {
+      "id": "K-1",
+      "region": "porch",
+      "rect_mm": [
+        2520,
+        9500,
+        6700,
+        10690
+      ],
+      "span_axis": "x",
+      "catalogue_family": "ПК42",
+      "thickness_mm": 220,
+      "source": "Галактика: 4180×1190×220; нагрузочная марка НЕ выбрана"
+    }
+  ],
+  "original_project_columns": [
+    {
+      "id": "terrace-original-1",
+      "region": "terrace",
+      "center_mm": [
+        1025,
+        -2975
+      ],
+      "size_mm": [
+        250,
+        250
+      ],
+      "status": "СТОЛБ ПО ПРОЕКТУ 21; материал/армирование/пригодность к новой нагрузке НЕ установлены",
+      "layer": "REVIEW_ORIGINAL_COLUMNS"
+    },
+    {
+      "id": "terrace-original-2",
+      "region": "terrace",
+      "center_mm": [
+        3425,
+        -2975
+      ],
+      "size_mm": [
+        250,
+        250
+      ],
+      "status": "СТОЛБ ПО ПРОЕКТУ 21; материал/армирование/пригодность к новой нагрузке НЕ установлены",
+      "layer": "REVIEW_ORIGINAL_COLUMNS"
+    },
+    {
+      "id": "terrace-original-3",
+      "region": "terrace",
+      "center_mm": [
+        5775,
+        -2975
+      ],
+      "size_mm": [
+        250,
+        250
+      ],
+      "status": "СТОЛБ ПО ПРОЕКТУ 21; материал/армирование/пригодность к новой нагрузке НЕ установлены",
+      "layer": "REVIEW_ORIGINAL_COLUMNS"
+    },
+    {
+      "id": "terrace-original-4",
+      "region": "terrace",
+      "center_mm": [
+        8175,
+        -2975
+      ],
+      "size_mm": [
+        250,
+        250
+      ],
+      "status": "СТОЛБ ПО ПРОЕКТУ 21; материал/армирование/пригодность к новой нагрузке НЕ установлены",
+      "layer": "REVIEW_ORIGINAL_COLUMNS"
+    },
+    {
+      "id": "porch-original-1",
+      "region": "porch",
+      "center_mm": [
+        2575,
+        10575
+      ],
+      "size_mm": [
+        250,
+        250
+      ],
+      "status": "СТОЛБ ПО ПРОЕКТУ 21; материал/армирование/пригодность к новой нагрузке НЕ установлены",
+      "layer": "REVIEW_ORIGINAL_COLUMNS"
+    },
+    {
+      "id": "porch-original-2",
+      "region": "porch",
+      "center_mm": [
+        4600,
+        10575
+      ],
+      "size_mm": [
+        250,
+        250
+      ],
+      "status": "СТОЛБ ПО ПРОЕКТУ 21; материал/армирование/пригодность к новой нагрузке НЕ установлены",
+      "layer": "REVIEW_ORIGINAL_COLUMNS"
+    },
+    {
+      "id": "porch-original-3",
+      "region": "porch",
+      "center_mm": [
+        6625,
+        10575
+      ],
+      "size_mm": [
+        250,
+        250
+      ],
+      "status": "СТОЛБ ПО ПРОЕКТУ 21; материал/армирование/пригодность к новой нагрузке НЕ установлены",
+      "layer": "REVIEW_ORIGINAL_COLUMNS"
+    }
+  ],
+  "proposed_columns": [
+    {
+      "id": "new-terrace-1",
+      "region": "terrace",
+      "center_mm": [
+        1025,
+        -275
+      ],
+      "size_mm": [
+        250,
+        250
+      ],
+      "status": "ПРЕДЛАГАЕТСЯ; габарит-маркер, не назначение сечения; новое основание НЕ существует по умолчанию",
+      "layer": "ПРЕДЛАГАЕТСЯ"
+    },
+    {
+      "id": "new-terrace-2",
+      "region": "terrace",
+      "center_mm": [
+        8175,
+        -275
+      ],
+      "size_mm": [
+        250,
+        250
+      ],
+      "status": "ПРЕДЛАГАЕТСЯ; габарит-маркер, не назначение сечения; новое основание НЕ существует по умолчанию",
+      "layer": "ПРЕДЛАГАЕТСЯ"
+    },
+    {
+      "id": "new-porch-1",
+      "region": "porch",
+      "center_mm": [
+        2575,
+        9625
+      ],
+      "size_mm": [
+        250,
+        250
+      ],
+      "status": "ПРЕДЛАГАЕТСЯ; габарит-маркер, не назначение сечения; новое основание НЕ существует по умолчанию",
+      "layer": "ПРЕДЛАГАЕТСЯ"
+    },
+    {
+      "id": "new-porch-2",
+      "region": "porch",
+      "center_mm": [
+        6625,
+        9625
+      ],
+      "size_mm": [
+        250,
+        250
+      ],
+      "status": "ПРЕДЛАГАЕТСЯ; габарит-маркер, не назначение сечения; новое основание НЕ существует по умолчанию",
+      "layer": "ПРЕДЛАГАЕТСЯ"
+    }
+  ],
+  "external_beams": [
+    {
+      "id": "T-outer",
+      "rect_mm": [
+        900,
+        -3100,
+        8300,
+        -2850
+      ],
+      "support_centers_mm": [
+        [
+          1025,
+          -2975
+        ],
+        [
+          3425,
+          -2975
+        ],
+        [
+          5775,
+          -2975
+        ],
+        [
+          8175,
+          -2975
+        ]
+      ],
+      "status": "НОВАЯ БАЛКА; три разрезных пролёта 2400/2350/2400 в модели спроса"
+    },
+    {
+      "id": "T-inner",
+      "rect_mm": [
+        900,
+        -400,
+        8300,
+        -150
+      ],
+      "support_centers_mm": [
+        [
+          1025,
+          -275
+        ],
+        [
+          8175,
+          -275
+        ]
+      ],
+      "status": "НОВАЯ БАЛКА; пролёт7150; две НОВЫЕ колонны/основания"
+    },
+    {
+      "id": "K-left",
+      "rect_mm": [
+        2450,
+        9500,
+        2700,
+        10700
+      ],
+      "support_centers_mm": [
+        [
+          2575,
+          9625
+        ],
+        [
+          2575,
+          10575
+        ]
+      ],
+      "status": "НОВАЯ боковая балка; внутренняя колонна ПРЕДЛАГАЕТСЯ"
+    },
+    {
+      "id": "K-right",
+      "rect_mm": [
+        6500,
+        9500,
+        6750,
+        10700
+      ],
+      "support_centers_mm": [
+        [
+          6625,
+          9625
+        ],
+        [
+          6625,
+          10575
+        ]
+      ],
+      "status": "НОВАЯ боковая балка; внутренняя колонна ПРЕДЛАГАЕТСЯ"
+    }
+  ],
+  "bearings_mm": {
+    "interfloor_outer_inner": [
+      170,
+      110
+    ],
+    "interfloor_short": [
+      115,
+      115
+    ],
+    "terrace_outer_inner": [
+      180,
+      250
+    ],
+    "porch_left_right": [
+      180,
+      200
+    ]
+  },
+  "bearing_status": "ГЕОМЕТРИЯ, НЕ разрешённые заводом длины. Максимум250 также требует согласования/проверки защемления; изменить узел если не разрешён.",
+  "counts": {
+    "interfloor": 10,
+    "terrace": 6,
+    "porch": 1
+  },
+  "areas_m2": {
+    "interfloor": 39.746,
+    "terrace": 20.563200000000002,
+    "porch": 4.9742
+  },
+  "catalogue_reference_mass_t": {
+    "ПК29": 1.05,
+    "ПК42": 1.49,
+    "ПК35": 1.24,
+    "ПК21": 0.785
+  },
+  "mass_status": "Сиана, НЕ паспорта местного производителя; массы Галактики НЕ подтверждены",
+  "load_inputs": {
+    "panel_T_kPa": 3.0044883578431376,
+    "panel_K_kPa": 2.937539403321137,
+    "roof_system_reference_kg_m2": 275.9,
+    "extra_slope_kPa": 0.5,
+    "roof_total_scenario_kPa": 3.2056547349999995,
+    "reference": "https://nav.tn.ru/systems/ploskaya-krysha/tn-krovlya-standart-trotuar/",
+    "variable_source_rule": "rest and snow NOT simultaneous: СП20 таб8.3 прим2 поз9; mu4 is sensitivity not normative drift calculation"
+  },
+  "reaction_scenarios": {
+    "rest": {
+      "SLS": {
+        "q_terrace_kPa": 7.710143092843137,
+        "q_porch_kPa": 7.643194138321137,
+        "terrace_inner_beam": {
+          "R_left_kN": 40.15685544148503,
+          "R_right_kN": 40.15685544148503,
+          "M_positive_kNm": 71.27841840863596,
+          "M_negative_kNm": -0.0022496837782988166,
+          "load_kN": 80.31371088297006
+        },
+        "terrace_outer_spans": [
+          {
+            "R_left_kN": 13.31113415855036,
+            "R_right_kN": 12.98516956036794,
+            "M_positive_kNm": 7.822184874225341,
+            "M_negative_kNm": -0.0021913586432431957,
+            "load_kN": 26.2963037189183
+          },
+          {
+            "R_left_kN": 12.819448062972672,
+            "R_right_kN": 12.819448062972668,
+            "M_positive_kNm": 7.499377116839016,
+            "M_negative_kNm": 0.0,
+            "load_kN": 25.63889612594534
+          },
+          {
+            "R_left_kN": 12.985169560367943,
+            "R_right_kN": 13.31113415855036,
+            "M_positive_kNm": 7.822184874225351,
+            "M_negative_kNm": -0.002191358643240271,
+            "load_kN": 26.296303718918303
+          }
+        ],
+        "terrace_original_column_reactions_kN": [
+          13.31113415855036,
+          25.80461762334061,
+          25.80461762334061,
+          13.31113415855036
+        ],
+        "porch_side_beams": [
+          {
+            "R_left_kN": 9.580671443177927,
+            "R_right_kN": 9.381074121445021,
+            "M_positive_kNm": 1.6826684509880092,
+            "M_negative_kNm": -0.12448624976774525,
+            "load_kN": 18.961745564622948
+          },
+          {
+            "R_left_kN": 9.628815520781842,
+            "R_right_kN": 9.428215197432191,
+            "M_positive_kNm": 1.691124071344734,
+            "M_negative_kNm": -0.12511180881180436,
+            "load_kN": 19.057030718214033
+          }
+        ],
+        "porch_original_center_column_added_reaction_kN": 0,
+        "notes": "Panel+roof-layer+one variable source ONLY; excludes beam/column/self-weight of parapets, edge infill, wind, point loads and foundations. Not final sizing."
+      },
+      "ULS": {
+        "q_terrace_kPa": 9.422288349127452,
+        "q_porch_kPa": 9.348644499153252,
+        "terrace_inner_beam": {
+          "R_left_kN": 49.07424759925886,
+          "R_right_kN": 49.074247599258875,
+          "M_positive_kNm": 87.1067894886845,
+          "M_negative_kNm": -0.0027492575686949294,
+          "load_kN": 98.14849519851774
+        },
+        "terrace_outer_spans": [
+          {
+            "R_left_kN": 16.26705792428193,
+            "R_right_kN": 15.868708321855847,
+            "M_positive_kNm": 9.559210577239273,
+            "M_negative_kNm": -0.0026779805205114863,
+            "load_kN": 32.13576624613778
+          },
+          {
+            "R_left_kN": 15.666186044992166,
+            "R_right_kN": 15.666186044992166,
+            "M_positive_kNm": 9.16471883632042,
+            "M_negative_kNm": 0.0,
+            "load_kN": 31.332372089984332
+          },
+          {
+            "R_left_kN": 15.868708321855859,
+            "R_right_kN": 16.267057924281925,
+            "M_positive_kNm": 9.559210577239286,
+            "M_negative_kNm": -0.0026779805205006113,
+            "load_kN": 32.135766246137784
+          }
+        ],
+        "terrace_original_column_reactions_kN": [
+          16.26705792428193,
+          31.534894366848015,
+          31.534894366848025,
+          16.267057924281925
+        ],
+        "porch_side_beams": [
+          {
+            "R_left_kN": 11.718437313582827,
+            "R_right_kN": 11.474303202883148,
+            "M_positive_kNm": 2.058127645791173,
+            "M_negative_kNm": -0.15226326494528614,
+            "load_kN": 23.192740516465975
+          },
+          {
+            "R_left_kN": 11.777323933249082,
+            "R_right_kN": 11.531963017973023,
+            "M_positive_kNm": 2.0684699957700245,
+            "M_negative_kNm": -0.15302840698018721,
+            "load_kN": 23.309286951222106
+          }
+        ],
+        "porch_original_center_column_added_reaction_kN": 0,
+        "notes": "Panel+roof-layer+one variable source ONLY; excludes beam/column/self-weight of parapets, edge infill, wind, point loads and foundations. Not final sizing."
+      }
+    },
+    "snow_city": {
+      "SLS": {
+        "q_terrace_kPa": 7.560143092843138,
+        "q_porch_kPa": 7.493194138321137,
+        "terrace_inner_beam": {
+          "R_left_kN": 39.375608161935304,
+          "R_right_kN": 39.375608161935304,
+          "M_positive_kNm": 69.89170448743518,
+          "M_negative_kNm": -0.002205916423683618,
+          "load_kN": 78.75121632387061
+        },
+        "terrace_outer_spans": [
+          {
+            "R_left_kN": 13.052167483128223,
+            "R_right_kN": 12.732544490949554,
+            "M_positive_kNm": 7.67000511348615,
+            "M_negative_kNm": -0.002148725997839819,
+            "load_kN": 25.784711974077776
+          },
+          {
+            "R_left_kN": 12.570047087362918,
+            "R_right_kN": 12.570047087362918,
+            "M_positive_kNm": 7.3534775461073085,
+            "M_negative_kNm": -2.6645352591003757e-15,
+            "load_kN": 25.140094174725835
+          },
+          {
+            "R_left_kN": 12.732544490949559,
+            "R_right_kN": 13.052167483128224,
+            "M_positive_kNm": 7.67000511348616,
+            "M_negative_kNm": -0.002148725997837886,
+            "load_kN": 25.784711974077783
+          }
+        ],
+        "terrace_original_column_reactions_kN": [
+          13.052167483128223,
+          25.302591578312473,
+          25.302591578312477,
+          13.052167483128224
+        ],
+        "porch_side_beams": [
+          {
+            "R_left_kN": 9.392647864230558,
+            "R_right_kN": 9.196967700392392,
+            "M_positive_kNm": 1.6496455729764818,
+            "M_negative_kNm": -0.12204316941060239,
+            "load_kN": 18.58961556462295
+          },
+          {
+            "R_left_kN": 9.43984709972921,
+            "R_right_kN": 9.24318361848482,
+            "M_positive_kNm": 1.657935249222596,
+            "M_negative_kNm": -0.1226564516689472,
+            "load_kN": 18.68303071821403
+          }
+        ],
+        "porch_original_center_column_added_reaction_kN": 0,
+        "notes": "Panel+roof-layer+one variable source ONLY; excludes beam/column/self-weight of parapets, edge infill, wind, point loads and foundations. Not final sizing."
+      },
+      "ULS": {
+        "q_terrace_kPa": 9.362288349127452,
+        "q_porch_kPa": 9.288644499153252,
+        "terrace_inner_beam": {
+          "R_left_kN": 48.761748687438974,
+          "R_right_kN": 48.76174868743899,
+          "M_positive_kNm": 86.55210392020419,
+          "M_negative_kNm": -0.002731750626880469,
+          "load_kN": 97.52349737487796
+        },
+        "terrace_outer_spans": [
+          {
+            "R_left_kN": 16.163471254113073,
+            "R_right_kN": 15.767658294088491,
+            "M_positive_kNm": 9.498338672943598,
+            "M_negative_kNm": -0.002660927462350135,
+            "load_kN": 31.931129548201564
+          },
+          {
+            "R_left_kN": 15.566425654748262,
+            "R_right_kN": 15.566425654748262,
+            "M_positive_kNm": 9.106359008027734,
+            "M_negative_kNm": 0.0,
+            "load_kN": 31.132851309496523
+          },
+          {
+            "R_left_kN": 15.767658294088498,
+            "R_right_kN": 16.16347125411307,
+            "M_positive_kNm": 9.498338672943607,
+            "M_negative_kNm": -0.0026609274623528023,
+            "load_kN": 31.931129548201568
+          }
+        ],
+        "terrace_original_column_reactions_kN": [
+          16.163471254113073,
+          31.334083948836753,
+          31.33408394883676,
+          16.16347125411307
+        ],
+        "porch_side_beams": [
+          {
+            "R_left_kN": 11.643227882003883,
+            "R_right_kN": 11.400660634462097,
+            "M_positive_kNm": 2.0449184945865624,
+            "M_negative_kNm": -0.15128603280242903,
+            "load_kN": 23.04388851646598
+          },
+          {
+            "R_left_kN": 11.701736564828032,
+            "R_right_kN": 11.457950386394078,
+            "M_positive_kNm": 2.0551944669211704,
+            "M_negative_kNm": -0.15204626412304437,
+            "load_kN": 23.15968695122211
+          }
+        ],
+        "porch_original_center_column_added_reaction_kN": 0,
+        "notes": "Panel+roof-layer+one variable source ONLY; excludes beam/column/self-weight of parapets, edge infill, wind, point loads and foundations. Not final sizing."
+      }
+    },
+    "snow_suburb": {
+      "SLS": {
+        "q_terrace_kPa": 7.710143092843137,
+        "q_porch_kPa": 7.643194138321137,
+        "terrace_inner_beam": {
+          "R_left_kN": 40.15685544148503,
+          "R_right_kN": 40.15685544148503,
+          "M_positive_kNm": 71.27841840863596,
+          "M_negative_kNm": -0.0022496837782988166,
+          "load_kN": 80.31371088297006
+        },
+        "terrace_outer_spans": [
+          {
+            "R_left_kN": 13.31113415855036,
+            "R_right_kN": 12.98516956036794,
+            "M_positive_kNm": 7.822184874225341,
+            "M_negative_kNm": -0.0021913586432431957,
+            "load_kN": 26.2963037189183
+          },
+          {
+            "R_left_kN": 12.819448062972672,
+            "R_right_kN": 12.819448062972668,
+            "M_positive_kNm": 7.499377116839016,
+            "M_negative_kNm": 0.0,
+            "load_kN": 25.63889612594534
+          },
+          {
+            "R_left_kN": 12.985169560367943,
+            "R_right_kN": 13.31113415855036,
+            "M_positive_kNm": 7.822184874225351,
+            "M_negative_kNm": -0.002191358643240271,
+            "load_kN": 26.296303718918303
+          }
+        ],
+        "terrace_original_column_reactions_kN": [
+          13.31113415855036,
+          25.80461762334061,
+          25.80461762334061,
+          13.31113415855036
+        ],
+        "porch_side_beams": [
+          {
+            "R_left_kN": 9.580671443177927,
+            "R_right_kN": 9.381074121445021,
+            "M_positive_kNm": 1.6826684509880092,
+            "M_negative_kNm": -0.12448624976774525,
+            "load_kN": 18.961745564622948
+          },
+          {
+            "R_left_kN": 9.628815520781842,
+            "R_right_kN": 9.428215197432191,
+            "M_positive_kNm": 1.691124071344734,
+            "M_negative_kNm": -0.12511180881180436,
+            "load_kN": 19.057030718214033
+          }
+        ],
+        "porch_original_center_column_added_reaction_kN": 0,
+        "notes": "Panel+roof-layer+one variable source ONLY; excludes beam/column/self-weight of parapets, edge infill, wind, point loads and foundations. Not final sizing."
+      },
+      "ULS": {
+        "q_terrace_kPa": 9.57228834912745,
+        "q_porch_kPa": 9.49864449915325,
+        "terrace_inner_beam": {
+          "R_left_kN": 49.85549487880858,
+          "R_right_kN": 49.85549487880858,
+          "M_positive_kNm": 88.49350340988526,
+          "M_negative_kNm": -0.002793024923251508,
+          "load_kN": 99.71098975761716
+        },
+        "terrace_outer_spans": [
+          {
+            "R_left_kN": 16.526024599704062,
+            "R_right_kN": 16.12133339127423,
+            "M_positive_kNm": 9.711390337978461,
+            "M_negative_kNm": -0.002720613165914863,
+            "load_kN": 32.64735799097829
+          },
+          {
+            "R_left_kN": 15.915587020601919,
+            "R_right_kN": 15.915587020601919,
+            "M_positive_kNm": 9.310618407052125,
+            "M_negative_kNm": -7.105427357601002e-15,
+            "load_kN": 31.831174041203838
+          },
+          {
+            "R_left_kN": 16.12133339127424,
+            "R_right_kN": 16.526024599704066,
+            "M_positive_kNm": 9.711390337978473,
+            "M_negative_kNm": -0.00272061316591099,
+            "load_kN": 32.64735799097831
+          }
+        ],
+        "terrace_original_column_reactions_kN": [
+          16.526024599704062,
+          32.03692041187615,
+          32.03692041187616,
+          16.526024599704066
+        ],
+        "porch_side_beams": [
+          {
+            "R_left_kN": 11.906460892530195,
+            "R_right_kN": 11.658409623935778,
+            "M_positive_kNm": 2.0911505238027,
+            "M_negative_kNm": -0.154706345302429,
+            "load_kN": 23.564870516465973
+          },
+          {
+            "R_left_kN": 11.966292354301713,
+            "R_right_kN": 11.716994596920388,
+            "M_positive_kNm": 2.101658817892163,
+            "M_negative_kNm": -0.15548376412304432,
+            "load_kN": 23.6832869512221
+          }
+        ],
+        "porch_original_center_column_added_reaction_kN": 0,
+        "notes": "Panel+roof-layer+one variable source ONLY; excludes beam/column/self-weight of parapets, edge infill, wind, point loads and foundations. Not final sizing."
+      }
+    },
+    "drift_mu4_sensitivity_NOT_bound": {
+      "SLS": {
+        "q_terrace_kPa": 12.210143092843136,
+        "q_porch_kPa": 12.143194138321137,
+        "terrace_inner_beam": {
+          "R_left_kN": 63.59427382797657,
+          "R_right_kN": 63.59427382797657,
+          "M_positive_kNm": 112.87983604465845,
+          "M_negative_kNm": -0.0035627044162520605,
+          "load_kN": 127.18854765595314
+        },
+        "terrace_outer_spans": [
+          {
+            "R_left_kN": 21.08013442121452,
+            "R_right_kN": 20.563921642919528,
+            "M_positive_kNm": 12.387577696401097,
+            "M_negative_kNm": -0.0034703380053445108,
+            "load_kN": 41.64405606413405
+          },
+          {
+            "R_left_kN": 20.30147733126535,
+            "R_right_kN": 20.30147733126535,
+            "M_positive_kNm": 11.87636423879023,
+            "M_negative_kNm": -5.329070518200751e-15,
+            "load_kN": 40.6029546625307
+          },
+          {
+            "R_left_kN": 20.563921642919535,
+            "R_right_kN": 21.08013442121452,
+            "M_positive_kNm": 12.387577696401102,
+            "M_negative_kNm": -0.003470338005353568,
+            "load_kN": 41.644056064134055
+          }
+        ],
+        "terrace_original_column_reactions_kN": [
+          21.08013442121452,
+          40.86539897418488,
+          40.865398974184885,
+          21.08013442121452
+        ],
+        "porch_side_beams": [
+          {
+            "R_left_kN": 15.221378811598983,
+            "R_right_kN": 14.904266753023956,
+            "M_positive_kNm": 2.6733547913338365,
+            "M_negative_kNm": -0.19777866048203094,
+            "load_kN": 30.12564556462294
+          },
+          {
+            "R_left_kN": 15.297868152360799,
+            "R_right_kN": 14.979162565853233,
+            "M_positive_kNm": 2.686788735008883,
+            "M_negative_kNm": -0.19877252309751867,
+            "load_kN": 30.277030718214032
+          }
+        ],
+        "porch_original_center_column_added_reaction_kN": 0,
+        "notes": "Panel+roof-layer+one variable source ONLY; excludes beam/column/self-weight of parapets, edge infill, wind, point loads and foundations. Not final sizing."
+      },
+      "ULS": {
+        "q_terrace_kPa": 15.87228834912745,
+        "q_porch_kPa": 15.79864449915325,
+        "terrace_inner_beam": {
+          "R_left_kN": 82.66788061989674,
+          "R_right_kN": 82.66788061989676,
+          "M_positive_kNm": 146.73548810031673,
+          "M_negative_kNm": -0.0046312538165640404,
+          "load_kN": 165.3357612397935
+        },
+        "terrace_outer_spans": [
+          {
+            "R_left_kN": 27.402624967433894,
+            "R_right_kN": 26.73158630684646,
+            "M_positive_kNm": 16.102940289024524,
+            "M_negative_kNm": -0.004511184272856705,
+            "load_kN": 54.134211274280354
+          },
+          {
+            "R_left_kN": 26.39042799621167,
+            "R_right_kN": 26.39042799621167,
+            "M_positive_kNm": 15.438400377783829,
+            "M_negative_kNm": -5.329070518200751e-15,
+            "load_kN": 52.78085599242334
+          },
+          {
+            "R_left_kN": 26.73158630684647,
+            "R_right_kN": 27.40262496743389,
+            "M_positive_kNm": 16.10294028902453,
+            "M_negative_kNm": -0.004511184272859126,
+            "load_kN": 54.13421127428036
+          }
+        ],
+        "terrace_original_column_reactions_kN": [
+          27.402624967433894,
+          53.12201430305813,
+          53.12201430305814,
+          27.40262496743389
+        ],
+        "porch_side_beams": [
+          {
+            "R_left_kN": 19.80345120831967,
+            "R_right_kN": 19.390879308146282,
+            "M_positive_kNm": 3.478111400286857,
+            "M_negative_kNm": -0.2573157203024289,
+            "load_kN": 39.19433051646595
+          },
+          {
+            "R_left_kN": 19.90296603851225,
+            "R_right_kN": 19.48832091270985,
+            "M_positive_kNm": 3.495589347021971,
+            "M_negative_kNm": -0.25860876412304434,
+            "load_kN": 39.3912869512221
+          }
+        ],
+        "porch_original_center_column_added_reaction_kN": 0,
+        "notes": "Panel+roof-layer+one variable source ONLY; excludes beam/column/self-weight of parapets, edge infill, wind, point loads and foundations. Not final sizing."
+      }
+    }
+  },
+  "restrictions": [
+    "Ни одна плита не пересекает наружную стену",
+    "Плиты опираются торцами по ширине на балки, не отдельными точками",
+    "Терраса: новая внутренняя балка7150мм — существенный новый элемент; не доказана её прочность/прогиб",
+    "250×250 на чертеже — столбы, не доказанные железобетонные колонны",
+    "Новые основания четырёх предлагаемых опор отсутствуют в исходнике; не опирать их просто на плиту пола",
+    "Не использовать середину крыльца как третью/боковую опору одной ПК42 без отдельного типа/расчёта",
+    "Кромки, швы, парапеты, анкеры, шахты и балки внутри дома требуют расчёта",
+    "Не заказывать по этим координатам"
+  ],
+  "geometry_checks": [
+    "four original edges terrace0",
+    "four original edges terrace1",
+    "four original edges terrace2",
+    "four original edges terrace3",
+    "four original edges porch0",
+    "four original edges porch1",
+    "four original edges porch2",
+    "panel disjoint М-А1/М-А2",
+    "panel disjoint М-А1/М-В2",
+    "panel disjoint М-А1/М-А3",
+    "panel disjoint М-А1/М-В3",
+    "panel disjoint М-А1/М-А4",
+    "panel disjoint М-А1/М-В4",
+    "panel disjoint М-А1/М-А5",
+    "panel disjoint М-А1/М-В5",
+    "panel disjoint М-А1/М-Б1",
+    "panel disjoint М-А1/T-1",
+    "panel disjoint М-А1/T-2",
+    "panel disjoint М-А1/T-3",
+    "panel disjoint М-А1/T-4",
+    "panel disjoint М-А1/T-5",
+    "panel disjoint М-А1/T-6",
+    "panel disjoint М-А1/K-1",
+    "panel disjoint М-А2/М-В2",
+    "panel disjoint М-А2/М-А3",
+    "panel disjoint М-А2/М-В3",
+    "panel disjoint М-А2/М-А4",
+    "panel disjoint М-А2/М-В4",
+    "panel disjoint М-А2/М-А5",
+    "panel disjoint М-А2/М-В5",
+    "panel disjoint М-А2/М-Б1",
+    "panel disjoint М-А2/T-1",
+    "panel disjoint М-А2/T-2",
+    "panel disjoint М-А2/T-3",
+    "panel disjoint М-А2/T-4",
+    "panel disjoint М-А2/T-5",
+    "panel disjoint М-А2/T-6",
+    "panel disjoint М-А2/K-1",
+    "panel disjoint М-В2/М-А3",
+    "panel disjoint М-В2/М-В3",
+    "panel disjoint М-В2/М-А4",
+    "panel disjoint М-В2/М-В4",
+    "panel disjoint М-В2/М-А5",
+    "panel disjoint М-В2/М-В5",
+    "panel disjoint М-В2/М-Б1",
+    "panel disjoint М-В2/T-1",
+    "panel disjoint М-В2/T-2",
+    "panel disjoint М-В2/T-3",
+    "panel disjoint М-В2/T-4",
+    "panel disjoint М-В2/T-5",
+    "panel disjoint М-В2/T-6",
+    "panel disjoint М-В2/K-1",
+    "panel disjoint М-А3/М-В3",
+    "panel disjoint М-А3/М-А4",
+    "panel disjoint М-А3/М-В4",
+    "panel disjoint М-А3/М-А5",
+    "panel disjoint М-А3/М-В5",
+    "panel disjoint М-А3/М-Б1",
+    "panel disjoint М-А3/T-1",
+    "panel disjoint М-А3/T-2",
+    "panel disjoint М-А3/T-3",
+    "panel disjoint М-А3/T-4",
+    "panel disjoint М-А3/T-5",
+    "panel disjoint М-А3/T-6",
+    "panel disjoint М-А3/K-1",
+    "panel disjoint М-В3/М-А4",
+    "panel disjoint М-В3/М-В4",
+    "panel disjoint М-В3/М-А5",
+    "panel disjoint М-В3/М-В5",
+    "panel disjoint М-В3/М-Б1",
+    "panel disjoint М-В3/T-1",
+    "panel disjoint М-В3/T-2",
+    "panel disjoint М-В3/T-3",
+    "panel disjoint М-В3/T-4",
+    "panel disjoint М-В3/T-5",
+    "panel disjoint М-В3/T-6",
+    "panel disjoint М-В3/K-1",
+    "panel disjoint М-А4/М-В4",
+    "panel disjoint М-А4/М-А5",
+    "panel disjoint М-А4/М-В5",
+    "panel disjoint М-А4/М-Б1",
+    "panel disjoint М-А4/T-1",
+    "panel disjoint М-А4/T-2",
+    "panel disjoint М-А4/T-3",
+    "panel disjoint М-А4/T-4",
+    "panel disjoint М-А4/T-5",
+    "panel disjoint М-А4/T-6",
+    "panel disjoint М-А4/K-1",
+    "panel disjoint М-В4/М-А5",
+    "panel disjoint М-В4/М-В5",
+    "panel disjoint М-В4/М-Б1",
+    "panel disjoint М-В4/T-1",
+    "panel disjoint М-В4/T-2",
+    "panel disjoint М-В4/T-3",
+    "panel disjoint М-В4/T-4",
+    "panel disjoint М-В4/T-5",
+    "panel disjoint М-В4/T-6",
+    "panel disjoint М-В4/K-1",
+    "panel disjoint М-А5/М-В5",
+    "panel disjoint М-А5/М-Б1",
+    "panel disjoint М-А5/T-1",
+    "panel disjoint М-А5/T-2",
+    "panel disjoint М-А5/T-3",
+    "panel disjoint М-А5/T-4",
+    "panel disjoint М-А5/T-5",
+    "panel disjoint М-А5/T-6",
+    "panel disjoint М-А5/K-1",
+    "panel disjoint М-В5/М-Б1",
+    "panel disjoint М-В5/T-1",
+    "panel disjoint М-В5/T-2",
+    "panel disjoint М-В5/T-3",
+    "panel disjoint М-В5/T-4",
+    "panel disjoint М-В5/T-5",
+    "panel disjoint М-В5/T-6",
+    "panel disjoint М-В5/K-1",
+    "panel disjoint М-Б1/T-1",
+    "panel disjoint М-Б1/T-2",
+    "panel disjoint М-Б1/T-3",
+    "panel disjoint М-Б1/T-4",
+    "panel disjoint М-Б1/T-5",
+    "panel disjoint М-Б1/T-6",
+    "panel disjoint М-Б1/K-1",
+    "panel disjoint T-1/T-2",
+    "panel disjoint T-1/T-3",
+    "panel disjoint T-1/T-4",
+    "panel disjoint T-1/T-5",
+    "panel disjoint T-1/T-6",
+    "panel disjoint T-1/K-1",
+    "panel disjoint T-2/T-3",
+    "panel disjoint T-2/T-4",
+    "panel disjoint T-2/T-5",
+    "panel disjoint T-2/T-6",
+    "panel disjoint T-2/K-1",
+    "panel disjoint T-3/T-4",
+    "panel disjoint T-3/T-5",
+    "panel disjoint T-3/T-6",
+    "panel disjoint T-3/K-1",
+    "panel disjoint T-4/T-5",
+    "panel disjoint T-4/T-6",
+    "panel disjoint T-4/K-1",
+    "panel disjoint T-5/T-6",
+    "panel disjoint T-5/K-1",
+    "panel disjoint T-6/K-1",
+    "interfloor holes М-А1",
+    "interfloor holes М-А2",
+    "interfloor holes М-В2",
+    "interfloor holes М-А3",
+    "interfloor holes М-В3",
+    "interfloor holes М-А4",
+    "interfloor holes М-В4",
+    "interfloor holes М-А5",
+    "interfloor holes М-В5",
+    "interfloor holes М-Б1",
+    "terrace width",
+    "porch long slab bearings",
+    "terrace slab bearings",
+    "thermal facade gap terrace",
+    "thermal facade gap porch",
+    "beam equilibrium 158",
+    "beam equilibrium 159",
+    "beam equilibrium 160",
+    "beam equilibrium 161",
+    "beam equilibrium 162",
+    "beam equilibrium 163",
+    "terrace reactions global restSLS",
+    "porch reactions global restSLS",
+    "beam equilibrium 166",
+    "beam equilibrium 167",
+    "beam equilibrium 168",
+    "beam equilibrium 169",
+    "beam equilibrium 170",
+    "beam equilibrium 171",
+    "terrace reactions global restULS",
+    "porch reactions global restULS",
+    "beam equilibrium 174",
+    "beam equilibrium 175",
+    "beam equilibrium 176",
+    "beam equilibrium 177",
+    "beam equilibrium 178",
+    "beam equilibrium 179",
+    "terrace reactions global snow_citySLS",
+    "porch reactions global snow_citySLS",
+    "beam equilibrium 182",
+    "beam equilibrium 183",
+    "beam equilibrium 184",
+    "beam equilibrium 185",
+    "beam equilibrium 186",
+    "beam equilibrium 187",
+    "terrace reactions global snow_cityULS",
+    "porch reactions global snow_cityULS",
+    "beam equilibrium 190",
+    "beam equilibrium 191",
+    "beam equilibrium 192",
+    "beam equilibrium 193",
+    "beam equilibrium 194",
+    "beam equilibrium 195",
+    "terrace reactions global snow_suburbSLS",
+    "porch reactions global snow_suburbSLS",
+    "beam equilibrium 198",
+    "beam equilibrium 199",
+    "beam equilibrium 200",
+    "beam equilibrium 201",
+    "beam equilibrium 202",
+    "beam equilibrium 203",
+    "terrace reactions global snow_suburbULS",
+    "porch reactions global snow_suburbULS",
+    "beam equilibrium 206",
+    "beam equilibrium 207",
+    "beam equilibrium 208",
+    "beam equilibrium 209",
+    "beam equilibrium 210",
+    "beam equilibrium 211",
+    "terrace reactions global drift_mu4_sensitivity_NOT_boundSLS",
+    "porch reactions global drift_mu4_sensitivity_NOT_boundSLS",
+    "beam equilibrium 214",
+    "beam equilibrium 215",
+    "beam equilibrium 216",
+    "beam equilibrium 217",
+    "beam equilibrium 218",
+    "beam equilibrium 219",
+    "terrace reactions global drift_mu4_sensitivity_NOT_boundULS",
+    "porch reactions global drift_mu4_sensitivity_NOT_boundULS"
+  ],
+  "interior_required_beam_zones_mm": [
+    [
+      3050,
+      3500,
+      5500,
+      3750
+    ],
+    [
+      3050,
+      5600,
+      4200,
+      5850
+    ],
+    [
+      4700,
+      5600,
+      5900,
+      5850
+    ]
+  ],
+  "interior_required_beam_zones_status": "ПРЕДЛАГАЕТСЯ: балки над проходами и обрамление лестницы; изготовительные длины и сечения не назначены"
+}

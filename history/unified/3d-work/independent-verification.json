@@ -1,0 +1,474 @@
+{
+  "tests": [
+    {
+      "name": "unique_ids",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "schema",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "source_wall_cross_section_21",
+      "passed": true,
+      "value": 0.0
+    },
+    {
+      "name": "source_wall_cross_section_22",
+      "passed": true,
+      "value": 0.0
+    },
+    {
+      "name": "void_4",
+      "passed": true,
+      "value": {
+        "floor": "first",
+        "kind": "window",
+        "point": [
+          7150.0,
+          100.0,
+          1875.0
+        ]
+      }
+    },
+    {
+      "name": "void_5",
+      "passed": true,
+      "value": {
+        "floor": "first",
+        "kind": "door",
+        "point": [
+          4600.0,
+          100.0,
+          1125.0
+        ]
+      }
+    },
+    {
+      "name": "void_6",
+      "passed": true,
+      "value": {
+        "floor": "first",
+        "kind": "window",
+        "point": [
+          2050.0,
+          100.0,
+          1875.0
+        ]
+      }
+    },
+    {
+      "name": "void_7",
+      "passed": true,
+      "value": {
+        "floor": "first",
+        "kind": "window",
+        "point": [
+          5800.0,
+          9250.0,
+          1875.0
+        ]
+      }
+    },
+    {
+      "name": "void_8",
+      "passed": true,
+      "value": {
+        "floor": "first",
+        "kind": "door",
+        "point": [
+          3400.0,
+          9250.0,
+          1125.0
+        ]
+      }
+    },
+    {
+      "name": "void_9",
+      "passed": true,
+      "value": {
+        "floor": "first",
+        "kind": "window",
+        "point": [
+          100.0,
+          2100.0,
+          1875.0
+        ]
+      }
+    },
+    {
+      "name": "void_10",
+      "passed": true,
+      "value": {
+        "floor": "first",
+        "kind": "window",
+        "point": [
+          100.0,
+          4675.0,
+          1875.0
+        ]
+      }
+    },
+    {
+      "name": "void_11",
+      "passed": true,
+      "value": {
+        "floor": "first",
+        "kind": "window",
+        "point": [
+          100.0,
+          7250.0,
+          1875.0
+        ]
+      }
+    },
+    {
+      "name": "void_12",
+      "passed": true,
+      "value": {
+        "floor": "first",
+        "kind": "window",
+        "point": [
+          9100.0,
+          1850.0,
+          1875.0
+        ]
+      }
+    },
+    {
+      "name": "void_13",
+      "passed": true,
+      "value": {
+        "floor": "first",
+        "kind": "window",
+        "point": [
+          9100.0,
+          7500.0,
+          1875.0
+        ]
+      }
+    },
+    {
+      "name": "void_14",
+      "passed": true,
+      "value": {
+        "floor": "first",
+        "kind": "door",
+        "point": [
+          3125.0,
+          4450.0,
+          1125.0
+        ]
+      }
+    },
+    {
+      "name": "void_15",
+      "passed": true,
+      "value": {
+        "floor": "first",
+        "kind": "door",
+        "point": [
+          2225.0,
+          8450.0,
+          1125.0
+        ]
+      }
+    },
+    {
+      "name": "void_16",
+      "passed": true,
+      "value": {
+        "floor": "first",
+        "kind": "door",
+        "point": [
+          5450.0,
+          5725.0,
+          1125.0
+        ]
+      }
+    },
+    {
+      "name": "void_17",
+      "passed": true,
+      "value": {
+        "floor": "second",
+        "kind": "window",
+        "point": [
+          7150.0,
+          100.0,
+          4825.0
+        ]
+      }
+    },
+    {
+      "name": "void_18",
+      "passed": true,
+      "value": {
+        "floor": "second",
+        "kind": "window",
+        "point": [
+          2050.0,
+          100.0,
+          4825.0
+        ]
+      }
+    },
+    {
+      "name": "void_19",
+      "passed": true,
+      "value": {
+        "floor": "second",
+        "kind": "window",
+        "point": [
+          6850.0,
+          9250.0,
+          4825.0
+        ]
+      }
+    },
+    {
+      "name": "void_20",
+      "passed": true,
+      "value": {
+        "floor": "second",
+        "kind": "window",
+        "point": [
+          2350.0,
+          9250.0,
+          4825.0
+        ]
+      }
+    },
+    {
+      "name": "void_21",
+      "passed": true,
+      "value": {
+        "floor": "second",
+        "kind": "window",
+        "point": [
+          100.0,
+          2100.0,
+          4825.0
+        ]
+      }
+    },
+    {
+      "name": "void_22",
+      "passed": true,
+      "value": {
+        "floor": "second",
+        "kind": "window",
+        "point": [
+          100.0,
+          4675.0,
+          4825.0
+        ]
+      }
+    },
+    {
+      "name": "void_23",
+      "passed": true,
+      "value": {
+        "floor": "second",
+        "kind": "window",
+        "point": [
+          100.0,
+          7250.0,
+          4825.0
+        ]
+      }
+    },
+    {
+      "name": "void_24",
+      "passed": true,
+      "value": {
+        "floor": "second",
+        "kind": "window",
+        "point": [
+          9100.0,
+          1850.0,
+          4825.0
+        ]
+      }
+    },
+    {
+      "name": "void_25",
+      "passed": true,
+      "value": {
+        "floor": "second",
+        "kind": "window",
+        "point": [
+          9100.0,
+          4675.0,
+          4825.0
+        ]
+      }
+    },
+    {
+      "name": "void_26",
+      "passed": true,
+      "value": {
+        "floor": "second",
+        "kind": "window",
+        "point": [
+          9100.0,
+          7500.0,
+          4825.0
+        ]
+      }
+    },
+    {
+      "name": "void_27",
+      "passed": true,
+      "value": {
+        "floor": "second",
+        "kind": "door",
+        "point": [
+          3125.0,
+          4450.0,
+          4325.0
+        ]
+      }
+    },
+    {
+      "name": "void_28",
+      "passed": true,
+      "value": {
+        "floor": "second",
+        "kind": "door",
+        "point": [
+          5275.0,
+          3625.0,
+          4325.0
+        ]
+      }
+    },
+    {
+      "name": "void_29",
+      "passed": true,
+      "value": {
+        "floor": "second",
+        "kind": "door",
+        "point": [
+          3925.0,
+          3625.0,
+          4325.0
+        ]
+      }
+    },
+    {
+      "name": "void_30",
+      "passed": true,
+      "value": {
+        "floor": "second",
+        "kind": "shaft",
+        "point": [
+          1700.0,
+          3625.0,
+          4575.0
+        ]
+      }
+    },
+    {
+      "name": "void_31",
+      "passed": true,
+      "value": {
+        "floor": "second",
+        "kind": "door",
+        "point": [
+          5275.0,
+          5725.0,
+          4325.0
+        ]
+      }
+    },
+    {
+      "name": "void_32",
+      "passed": true,
+      "value": {
+        "floor": "second",
+        "kind": "door",
+        "point": [
+          3925.0,
+          5725.0,
+          4325.0
+        ]
+      }
+    },
+    {
+      "name": "void_33",
+      "passed": true,
+      "value": {
+        "floor": "second",
+        "kind": "shaft",
+        "point": [
+          1700.0,
+          5725.0,
+          4575.0
+        ]
+      }
+    },
+    {
+      "name": "upper_slab_topology",
+      "passed": true,
+      "value": 0.0
+    },
+    {
+      "name": "stairwell_not_filled",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "upper_slab_5_service_voids",
+      "passed": true,
+      "value": 5
+    },
+    {
+      "name": "seven_columns",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "middle_porch_column",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "stair_tread_count",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "stair_slab_no_solid_collision",
+      "passed": true,
+      "value": 0.0
+    },
+    {
+      "name": "preserved_inputs",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "DXF_audit",
+      "passed": true,
+      "value": {
+        "errors": 0,
+        "fixes": 0
+      }
+    },
+    {
+      "name": "DXF_faces_match_JSON",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "DXF_original_on_reported_off",
+      "passed": true,
+      "value": null
+    }
+  ],
+  "total": 45,
+  "passed": 45
+}

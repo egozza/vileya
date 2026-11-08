@@ -1,0 +1,5964 @@
+[
+  {
+    "kind": "layer_linetype",
+    "old": "Штрих",
+    "new": "S0t$0$Штрих",
+    "layer": "S0t$0$0t__G-ANNO-REFR"
+  },
+  {
+    "kind": "layer_linetype",
+    "old": "Воздушная",
+    "new": "S3$0$3__3-Вид-1$0$Воздушная",
+    "layer": "S3$0$3__3-Вид-1$0$3-Вид-1__S-STRS-MBND"
+  },
+  {
+    "kind": "layer_linetype",
+    "old": "Штрих",
+    "new": "S3$0$Штрих",
+    "layer": "S3$0$3__G-ANNO-REFR"
+  },
+  {
+    "kind": "layer_linetype",
+    "old": "Min_Штриховая",
+    "new": "S3$0$Min_Штриховая",
+    "layer": "S3$0$3__A-DETL-HDLN"
+  },
+  {
+    "kind": "layer_linetype",
+    "old": "Воздушная",
+    "new": "S4$0$4__4-Вид-1$0$Воздушная",
+    "layer": "S4$0$4__4-Вид-1$0$4-Вид-1__S-STRS-MBND"
+  },
+  {
+    "kind": "layer_linetype",
+    "old": "Воздушная",
+    "new": "S17$0$17__17-Вид-1$0$Воздушная",
+    "layer": "S17$0$17__17-Вид-1$0$17-Вид-1__S-STRS-MBND"
+  },
+  {
+    "kind": "layer_linetype",
+    "old": "Воздушная",
+    "new": "S18$0$18__18-Вид-1$0$Воздушная",
+    "layer": "S18$0$18__18-Вид-1$0$18-Вид-1__S-STRS-MBND"
+  },
+  {
+    "kind": "layer_linetype",
+    "old": "Скрытая",
+    "new": "S19$0$19__19-Вид-1$0$Скрытая",
+    "layer": "S19$0$19__19-Вид-1$0$19-Вид-1__A-DETL-HDLN"
+  },
+  {
+    "kind": "layer_linetype",
+    "old": "Скрытая",
+    "new": "S19$0$19__19-Вид-1$0$Скрытая",
+    "layer": "S19$0$19__19-Вид-2$0$19-Вид-2__A-DETL-HDLN"
+  },
+  {
+    "kind": "layer_linetype",
+    "old": "Скрытая",
+    "new": "S19$0$19__19-Вид-1$0$Скрытая",
+    "layer": "S19$0$19__A-DETL-HDLN"
+  },
+  {
+    "kind": "layer_linetype",
+    "old": "Скрытая",
+    "new": "S19$0$19__19-Вид-1$0$Скрытая",
+    "layer": "S19$0$19__19-Вид-5$0$19-Вид-5__A-DETL-HDLN"
+  },
+  {
+    "kind": "layer_linetype",
+    "old": "Min_Штриховая",
+    "new": "S20$0$Min_Штриховая",
+    "layer": "S20$0$20__A-DETL-HDLN"
+  },
+  {
+    "kind": "layer_linetype",
+    "old": "Min_Штриховая",
+    "new": "S20$0$Min_Штриховая",
+    "layer": "S20$0$20__20-Вид-2$0$20-Вид-2__A-DETL-HDLN"
+  },
+  {
+    "kind": "layer_linetype",
+    "old": "Воздушная",
+    "new": "S21$0$21__21-Вид-1$0$Воздушная",
+    "layer": "S21$0$21__21-Вид-1$0$21-Вид-1__S-STRS-MBND"
+  },
+  {
+    "kind": "layer_linetype",
+    "old": "Скрытая",
+    "new": "S19$0$19__19-Вид-1$0$Скрытая",
+    "layer": "S23$0$23__23-Вид-1$0$23-Вид-1__A-DETL-HDLN"
+  },
+  {
+    "kind": "layer_linetype",
+    "old": "Скрытая",
+    "new": "S19$0$19__19-Вид-1$0$Скрытая",
+    "layer": "S24$0$24__24-Вид-1$0$24-Вид-1__A-DETL-HDLN"
+  },
+  {
+    "kind": "layer_linetype",
+    "old": "Скрытая",
+    "new": "S19$0$19__19-Вид-1$0$Скрытая",
+    "layer": "S25$0$25__25-Вид-1$0$25-Вид-1__A-DETL-HDLN"
+  },
+  {
+    "kind": "layer_linetype",
+    "old": "Скрытая",
+    "new": "S19$0$19__19-Вид-1$0$Скрытая",
+    "layer": "S26$0$26__26-Вид-1$0$26-Вид-1__A-DETL-HDLN"
+  },
+  {
+    "kind": "layer_linetype",
+    "old": "Min_Штриховая",
+    "new": "S20$0$Min_Штриховая",
+    "layer": "S27$0$27__27-Вид-1$0$27-Вид-1__A-DETL-HDLN"
+  },
+  {
+    "kind": "layer_linetype",
+    "old": "Скрытая",
+    "new": "S19$0$19__19-Вид-1$0$Скрытая",
+    "layer": "S27$0$27__27-Вид-4$0$27-Вид-4__A-DETL-HDLN"
+  },
+  {
+    "kind": "layer_linetype",
+    "old": "Скрытая",
+    "new": "S19$0$19__19-Вид-1$0$Скрытая",
+    "layer": "S27$0$27__27-Вид-8$0$27-Вид-8__A-DETL-HDLN"
+  },
+  {
+    "kind": "layer_linetype",
+    "old": "Min_Штриховая",
+    "new": "S28$0$Min_Штриховая",
+    "layer": "S28$0$28__A-DETL-HDLN"
+  },
+  {
+    "kind": "layer_linetype",
+    "old": "Min_Штриховая",
+    "new": "S28$0$Min_Штриховая",
+    "layer": "S28$0$28__28-Вид-3$0$28-Вид-3__A-DETL-HDLN"
+  },
+  {
+    "kind": "layer_linetype",
+    "old": "Min_Штриховая",
+    "new": "S32$0$Min_Штриховая",
+    "layer": "S32$0$32__32-Вид-1$0$32-Вид-1__A-DETL-HDLN"
+  },
+  {
+    "kind": "layer_linetype",
+    "old": "Min_Штриховая",
+    "new": "S32$0$Min_Штриховая",
+    "layer": "S32$0$32__32-Вид-2$0$32-Вид-2__A-DETL-HDLN"
+  },
+  {
+    "kind": "layer_linetype",
+    "old": "Min_Штриховая",
+    "new": "S3$0$Min_Штриховая",
+    "layer": "S37$0$37__37-Вид-3$0$37-Вид-3__A-DETL-HDLN"
+  },
+  {
+    "kind": "text_style",
+    "handle": "10EC5",
+    "old": "4__4-Вид-1$0$GOST Common_2",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "10ED3",
+    "old": "4__4-Вид-1$0$GOST Common_2",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "10EE1",
+    "old": "4__4-Вид-1$0$GOST Common_2",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "10EEF",
+    "old": "4__4-Вид-1$0$GOST Common_2",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "10EFD",
+    "old": "4__4-Вид-1$0$GOST Common_3",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "10F0B",
+    "old": "4__4-Вид-1$0$GOST Common_3",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "10F19",
+    "old": "4__4-Вид-1$0$GOST Common_3",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "10F27",
+    "old": "4__4-Вид-1$0$GOST Common_3",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "10F35",
+    "old": "4__4-Вид-1$0$GOST Common_3",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "10F43",
+    "old": "4__4-Вид-1$0$GOST Common_3",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "10F51",
+    "old": "4__4-Вид-1$0$GOST Common_3",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "10F5F",
+    "old": "4__4-Вид-1$0$GOST Common_3",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "10F6D",
+    "old": "4__4-Вид-1$0$GOST Common_3",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "10F7B",
+    "old": "4__4-Вид-1$0$GOST Common_3",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "10F89",
+    "old": "4__4-Вид-1$0$GOST Common_3",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "10F97",
+    "old": "4__4-Вид-1$0$GOST Common_3",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "10FA5",
+    "old": "4__4-Вид-1$0$GOST Common_3",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "10FB3",
+    "old": "4__4-Вид-1$0$GOST Common_3",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "10FC1",
+    "old": "4__4-Вид-1$0$GOST Common_3",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "10FCF",
+    "old": "4__4-Вид-1$0$GOST Common_3",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "10FDD",
+    "old": "4__4-Вид-1$0$GOST Common_3",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "10FEB",
+    "old": "4__4-Вид-1$0$GOST Common_3",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "10FF9",
+    "old": "4__4-Вид-1$0$GOST Common_3",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "11007",
+    "old": "4__4-Вид-1$0$GOST Common_3",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "11015",
+    "old": "4__4-Вид-1$0$GOST Common_3",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "11023",
+    "old": "4__4-Вид-1$0$GOST Common_3",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "11031",
+    "old": "4__4-Вид-1$0$GOST Common_3",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1103F",
+    "old": "4__4-Вид-1$0$GOST Common_3",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1104D",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1105B",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "11069",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "11077",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "11085",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "11093",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "110A1",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "110AF",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "110BD",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "110CB",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "110D9",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "110E7",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "110F5",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "11103",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "11111",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1111F",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1112D",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1113B",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "11149",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "11157",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "11165",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "11173",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "11181",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1118F",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1119D",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "111AB",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "111B9",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "111C7",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "111D5",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "111E3",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "111F1",
+    "old": "4__4-Вид-1$0$GOST Common_4",
+    "new": "S4$0$4__4-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DB30",
+    "old": "5__5-Вид-1$0$GOST Common_2",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DB3E",
+    "old": "5__5-Вид-1$0$GOST Common_2",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DB4C",
+    "old": "5__5-Вид-1$0$GOST Common_2",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DB5A",
+    "old": "5__5-Вид-1$0$GOST Common_2",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DB68",
+    "old": "5__5-Вид-1$0$GOST Common_3",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DB76",
+    "old": "5__5-Вид-1$0$GOST Common_3",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DB84",
+    "old": "5__5-Вид-1$0$GOST Common_3",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DB92",
+    "old": "5__5-Вид-1$0$GOST Common_3",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DBA0",
+    "old": "5__5-Вид-1$0$GOST Common_3",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DBAE",
+    "old": "5__5-Вид-1$0$GOST Common_3",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DBBC",
+    "old": "5__5-Вид-1$0$GOST Common_3",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DBCA",
+    "old": "5__5-Вид-1$0$GOST Common_3",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DBD8",
+    "old": "5__5-Вид-1$0$GOST Common_3",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DBE6",
+    "old": "5__5-Вид-1$0$GOST Common_3",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DBF4",
+    "old": "5__5-Вид-1$0$GOST Common_3",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DC02",
+    "old": "5__5-Вид-1$0$GOST Common_3",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DC10",
+    "old": "5__5-Вид-1$0$GOST Common_3",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DC1E",
+    "old": "5__5-Вид-1$0$GOST Common_3",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DC2C",
+    "old": "5__5-Вид-1$0$GOST Common_3",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DC3A",
+    "old": "5__5-Вид-1$0$GOST Common_3",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DC48",
+    "old": "5__5-Вид-1$0$GOST Common_3",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DC56",
+    "old": "5__5-Вид-1$0$GOST Common_3",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DC64",
+    "old": "5__5-Вид-1$0$GOST Common_3",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DC72",
+    "old": "5__5-Вид-1$0$GOST Common_3",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DC80",
+    "old": "5__5-Вид-1$0$GOST Common_3",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DC8E",
+    "old": "5__5-Вид-1$0$GOST Common_3",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DC9C",
+    "old": "5__5-Вид-1$0$GOST Common_3",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DCAA",
+    "old": "5__5-Вид-1$0$GOST Common_3",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DCB8",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DCC6",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DCD4",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DCE2",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DCF0",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DCFE",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DD0C",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DD1A",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DD28",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DD36",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DD44",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DD52",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DD60",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DD6E",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DD7C",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DD8A",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DD98",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DDA6",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DDB4",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DDC2",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DDD0",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DDDE",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DDEC",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DDFA",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DE08",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DE16",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DE24",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DE32",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DE40",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "1DE4E",
+    "old": "5__5-Вид-1$0$GOST Common_4",
+    "new": "S5$0$5__5-Вид-1$0$GOST Common_4"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27CE7",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27CF5",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27D03",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27D11",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27D1F",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27D2D",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27D3B",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27D49",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27D57",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27D65",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27D73",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27D81",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27D8F",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27D9D",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27DAB",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27DB9",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27DC7",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27DD5",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27DE3",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27DF1",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27DFF",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27E0D",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27E1B",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27E29",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27E37",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27E45",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27E53",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27E61",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27E6F",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27E7D",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27E8B",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27E99",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27EA7",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27EB5",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27EC3",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "27ED1",
+    "old": "10__10-Вид-1$0$GOST Common_2",
+    "new": "S10$0$10__10-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29CE6",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29CF4",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29D02",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29D10",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29D1E",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29D2C",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29D3A",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29D48",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29D56",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29D64",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29D72",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29D80",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29D8E",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29D9C",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29DAA",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29DB8",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29DC6",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29DD4",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29DE2",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29DF0",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29DFE",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29E0C",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29E1A",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29E28",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29E36",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29E44",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29E52",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29E60",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29E6E",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29E7C",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29E8A",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29E98",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29EA6",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29EB4",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29EC2",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29ED0",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29EDE",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29EEC",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29EFA",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29F08",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29F16",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29F24",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29F32",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29F40",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29F4E",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29F5C",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29F6A",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29F78",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29F86",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29F94",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29FA2",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29FB0",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29FBE",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29FCC",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "29FDA",
+    "old": "11__11-Вид-1$0$GOST Common_2",
+    "new": "S11$0$11__11-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "37F5E",
+    "old": "12__12-Вид-1$0$GOST Common",
+    "new": "S12$0$12__12-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "37F6C",
+    "old": "12__12-Вид-1$0$GOST Common",
+    "new": "S12$0$12__12-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "37F7A",
+    "old": "12__12-Вид-1$0$GOST Common",
+    "new": "S12$0$12__12-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "37F88",
+    "old": "12__12-Вид-1$0$GOST Common",
+    "new": "S12$0$12__12-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "37F96",
+    "old": "12__12-Вид-1$0$GOST Common",
+    "new": "S12$0$12__12-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "37FA4",
+    "old": "12__12-Вид-1$0$GOST Common",
+    "new": "S12$0$12__12-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "37FB2",
+    "old": "12__12-Вид-1$0$GOST Common",
+    "new": "S12$0$12__12-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "37FC0",
+    "old": "12__12-Вид-1$0$GOST Common",
+    "new": "S12$0$12__12-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "37FCE",
+    "old": "12__12-Вид-1$0$GOST Common",
+    "new": "S12$0$12__12-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "37FDC",
+    "old": "12__12-Вид-1$0$GOST Common",
+    "new": "S12$0$12__12-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "37FEA",
+    "old": "12__12-Вид-1$0$GOST Common",
+    "new": "S12$0$12__12-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "37FF8",
+    "old": "12__12-Вид-1$0$GOST Common",
+    "new": "S12$0$12__12-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "38006",
+    "old": "12__12-Вид-1$0$GOST Common",
+    "new": "S12$0$12__12-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "38014",
+    "old": "12__12-Вид-1$0$GOST Common",
+    "new": "S12$0$12__12-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "38022",
+    "old": "12__12-Вид-1$0$GOST Common",
+    "new": "S12$0$12__12-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "38030",
+    "old": "12__12-Вид-1$0$GOST Common",
+    "new": "S12$0$12__12-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "3803E",
+    "old": "12__12-Вид-1$0$GOST Common_1",
+    "new": "S12$0$12__12-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "3804C",
+    "old": "12__12-Вид-1$0$GOST Common_1",
+    "new": "S12$0$12__12-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "3805A",
+    "old": "12__12-Вид-1$0$GOST Common_1",
+    "new": "S12$0$12__12-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "38068",
+    "old": "12__12-Вид-1$0$GOST Common_1",
+    "new": "S12$0$12__12-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "38076",
+    "old": "12__12-Вид-1$0$GOST Common",
+    "new": "S12$0$12__12-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "38084",
+    "old": "12__12-Вид-1$0$GOST Common",
+    "new": "S12$0$12__12-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "38092",
+    "old": "12__12-Вид-1$0$GOST Common",
+    "new": "S12$0$12__12-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "380A0",
+    "old": "12__12-Вид-1$0$GOST Common",
+    "new": "S12$0$12__12-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "380AE",
+    "old": "12__12-Вид-1$0$GOST Common",
+    "new": "S12$0$12__12-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "380BC",
+    "old": "12__12-Вид-1$0$GOST Common",
+    "new": "S12$0$12__12-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "89EFA",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "89F08",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "89F16",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "89F24",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "89F32",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "89F40",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "89F4E",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "89F5C",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "89F6A",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "89F78",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "89F86",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "89F94",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "89FA2",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "89FB0",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "89FBE",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "89FCC",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "89FDA",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "89FE8",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "89FF6",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A004",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A012",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A020",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A02E",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A03C",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A04A",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A058",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A066",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A074",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A082",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A090",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A09E",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A0AC",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A0BA",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A0C8",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A0D6",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A0E4",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A0F2",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A100",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A10E",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A11C",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A12A",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A138",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A146",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A154",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A162",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A170",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A17E",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A18C",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A19A",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A1A8",
+    "old": "17__17-Вид-1$0$GOST Common",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A1B6",
+    "old": "17__17-Вид-1$0$GOST Common_1",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A1C4",
+    "old": "17__17-Вид-1$0$GOST Common_1",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A1D2",
+    "old": "17__17-Вид-1$0$GOST Common_1",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A1E0",
+    "old": "17__17-Вид-1$0$GOST Common_1",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A1EE",
+    "old": "17__17-Вид-1$0$GOST Common_1",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A1FC",
+    "old": "17__17-Вид-1$0$GOST Common_1",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A20A",
+    "old": "17__17-Вид-1$0$GOST Common_1",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A218",
+    "old": "17__17-Вид-1$0$GOST Common_1",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A226",
+    "old": "17__17-Вид-1$0$GOST Common_1",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A234",
+    "old": "17__17-Вид-1$0$GOST Common_1",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A242",
+    "old": "17__17-Вид-1$0$GOST Common_1",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A250",
+    "old": "17__17-Вид-1$0$GOST Common_1",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A25E",
+    "old": "17__17-Вид-1$0$GOST Common_1",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A26C",
+    "old": "17__17-Вид-1$0$GOST Common_1",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A27A",
+    "old": "17__17-Вид-1$0$GOST Common_1",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A288",
+    "old": "17__17-Вид-1$0$GOST Common_1",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A296",
+    "old": "17__17-Вид-1$0$GOST Common_1",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A2A4",
+    "old": "17__17-Вид-1$0$GOST Common_1",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A2B2",
+    "old": "17__17-Вид-1$0$GOST Common_1",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A2C0",
+    "old": "17__17-Вид-1$0$GOST Common_1",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A2CE",
+    "old": "17__17-Вид-1$0$GOST Common_1",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A2DC",
+    "old": "17__17-Вид-1$0$GOST Common_1",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A2EA",
+    "old": "17__17-Вид-1$0$GOST Common_1",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A2F8",
+    "old": "17__17-Вид-1$0$GOST Common_1",
+    "new": "S17$0$17__17-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A8D4",
+    "old": "18__18-Вид-1$0$GOST Common",
+    "new": "S18$0$18__18-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A8E2",
+    "old": "18__18-Вид-1$0$GOST Common",
+    "new": "S18$0$18__18-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A8F0",
+    "old": "18__18-Вид-1$0$GOST Common",
+    "new": "S18$0$18__18-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A8FE",
+    "old": "18__18-Вид-1$0$GOST Common",
+    "new": "S18$0$18__18-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A90C",
+    "old": "18__18-Вид-1$0$GOST Common",
+    "new": "S18$0$18__18-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A91A",
+    "old": "18__18-Вид-1$0$GOST Common",
+    "new": "S18$0$18__18-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A928",
+    "old": "18__18-Вид-1$0$GOST Common",
+    "new": "S18$0$18__18-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A936",
+    "old": "18__18-Вид-1$0$GOST Common",
+    "new": "S18$0$18__18-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A944",
+    "old": "18__18-Вид-1$0$GOST Common",
+    "new": "S18$0$18__18-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A952",
+    "old": "18__18-Вид-1$0$GOST Common",
+    "new": "S18$0$18__18-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A960",
+    "old": "18__18-Вид-1$0$GOST Common",
+    "new": "S18$0$18__18-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A96E",
+    "old": "18__18-Вид-1$0$GOST Common",
+    "new": "S18$0$18__18-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A97D",
+    "old": "18__18-Вид-1$0$GOST Common",
+    "new": "S18$0$18__18-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A98C",
+    "old": "18__18-Вид-1$0$GOST Common",
+    "new": "S18$0$18__18-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A99A",
+    "old": "18__18-Вид-1$0$GOST Common",
+    "new": "S18$0$18__18-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A9A8",
+    "old": "18__18-Вид-1$0$GOST Common",
+    "new": "S18$0$18__18-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A9B6",
+    "old": "18__18-Вид-1$0$GOST Common",
+    "new": "S18$0$18__18-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8A9C4",
+    "old": "18__18-Вид-1$0$GOST Common",
+    "new": "S18$0$18__18-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B008",
+    "old": "19__19-Вид-2$0$GOST Common",
+    "new": "S19$0$19__19-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B016",
+    "old": "19__19-Вид-2$0$GOST Common",
+    "new": "S19$0$19__19-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B071",
+    "old": "19__19-Вид-2$0$GOST Common",
+    "new": "S19$0$19__19-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B07F",
+    "old": "19__19-Вид-2$0$GOST Common",
+    "new": "S19$0$19__19-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B08D",
+    "old": "19__19-Вид-2$0$GOST Common",
+    "new": "S19$0$19__19-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B09B",
+    "old": "19__19-Вид-2$0$GOST Common",
+    "new": "S19$0$19__19-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B0A9",
+    "old": "19__19-Вид-2$0$GOST Common",
+    "new": "S19$0$19__19-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B0B7",
+    "old": "19__19-Вид-2$0$GOST Common",
+    "new": "S19$0$19__19-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B0C5",
+    "old": "19__19-Вид-2$0$GOST Common",
+    "new": "S19$0$19__19-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B0D3",
+    "old": "19__19-Вид-2$0$GOST Common",
+    "new": "S19$0$19__19-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B5A1",
+    "old": "20__20-Вид-1$0$GOST Common",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B5AF",
+    "old": "20__20-Вид-1$0$GOST Common",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B5BD",
+    "old": "20__20-Вид-1$0$GOST Common",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B5CB",
+    "old": "20__20-Вид-1$0$GOST Common",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B5D9",
+    "old": "20__20-Вид-1$0$GOST Common",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B5E7",
+    "old": "20__20-Вид-1$0$GOST Common",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B5F5",
+    "old": "20__20-Вид-1$0$GOST Common",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B603",
+    "old": "20__20-Вид-1$0$GOST Common",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B611",
+    "old": "20__20-Вид-1$0$GOST Common",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B61F",
+    "old": "20__20-Вид-1$0$GOST Common",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B62D",
+    "old": "20__20-Вид-1$0$GOST Common",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B63B",
+    "old": "20__20-Вид-1$0$GOST Common",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B649",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B657",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B665",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B673",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B681",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B68F",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B69D",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B6AB",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B6B9",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B6C7",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B6D5",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B6E3",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B6F1",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B6FF",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B70D",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B71B",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B729",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B737",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B745",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B753",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B761",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B76F",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B77D",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B78B",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B799",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B7A7",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B7B5",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B7C3",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B7D1",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B7DF",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B7ED",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B7FB",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B809",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8B817",
+    "old": "20__20-Вид-1$0$GOST Common_1",
+    "new": "S20$0$20__20-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BAE5",
+    "old": "20__20-Вид-2$0$GOST Common",
+    "new": "S20$0$20__20-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BAF3",
+    "old": "20__20-Вид-2$0$GOST Common",
+    "new": "S20$0$20__20-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BB01",
+    "old": "20__20-Вид-2$0$GOST Common",
+    "new": "S20$0$20__20-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BB0F",
+    "old": "20__20-Вид-2$0$GOST Common",
+    "new": "S20$0$20__20-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BB1D",
+    "old": "20__20-Вид-2$0$GOST Common",
+    "new": "S20$0$20__20-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BB2B",
+    "old": "20__20-Вид-2$0$GOST Common",
+    "new": "S20$0$20__20-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BB39",
+    "old": "20__20-Вид-2$0$GOST Common",
+    "new": "S20$0$20__20-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BB47",
+    "old": "20__20-Вид-2$0$GOST Common",
+    "new": "S20$0$20__20-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BB55",
+    "old": "20__20-Вид-2$0$GOST Common",
+    "new": "S20$0$20__20-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BB63",
+    "old": "20__20-Вид-2$0$GOST Common",
+    "new": "S20$0$20__20-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BB71",
+    "old": "20__20-Вид-2$0$GOST Common",
+    "new": "S20$0$20__20-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BB7F",
+    "old": "20__20-Вид-2$0$GOST Common",
+    "new": "S20$0$20__20-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BCC9",
+    "old": "20__20-Вид-3$0$GOST Common",
+    "new": "S20$0$20__20-Вид-3$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BCD7",
+    "old": "20__20-Вид-3$0$GOST Common",
+    "new": "S20$0$20__20-Вид-3$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BCE8",
+    "old": "20__20-Вид-3$0$GOST Common",
+    "new": "S20$0$20__20-Вид-3$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BE2F",
+    "old": "20__20-Вид-4$0$GOST Common",
+    "new": "S20$0$20__20-Вид-4$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BE3D",
+    "old": "20__20-Вид-4$0$GOST Common",
+    "new": "S20$0$20__20-Вид-4$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BE4B",
+    "old": "20__20-Вид-4$0$GOST Common",
+    "new": "S20$0$20__20-Вид-4$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BE59",
+    "old": "20__20-Вид-4$0$GOST Common",
+    "new": "S20$0$20__20-Вид-4$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BE67",
+    "old": "20__20-Вид-4$0$GOST Common",
+    "new": "S20$0$20__20-Вид-4$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BE75",
+    "old": "20__20-Вид-4$0$GOST Common",
+    "new": "S20$0$20__20-Вид-4$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BE83",
+    "old": "20__20-Вид-4$0$GOST Common",
+    "new": "S20$0$20__20-Вид-4$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BE91",
+    "old": "20__20-Вид-4$0$GOST Common",
+    "new": "S20$0$20__20-Вид-4$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BE9F",
+    "old": "20__20-Вид-4$0$GOST Common",
+    "new": "S20$0$20__20-Вид-4$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BEAD",
+    "old": "20__20-Вид-4$0$GOST Common",
+    "new": "S20$0$20__20-Вид-4$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BEBB",
+    "old": "20__20-Вид-4$0$GOST Common",
+    "new": "S20$0$20__20-Вид-4$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BEC9",
+    "old": "20__20-Вид-4$0$GOST Common",
+    "new": "S20$0$20__20-Вид-4$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BED7",
+    "old": "20__20-Вид-4$0$GOST Common",
+    "new": "S20$0$20__20-Вид-4$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BEF1",
+    "old": "20__20-Вид-4$0$GOST Common",
+    "new": "S20$0$20__20-Вид-4$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BEFF",
+    "old": "20__20-Вид-4$0$GOST Common",
+    "new": "S20$0$20__20-Вид-4$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BF0D",
+    "old": "20__20-Вид-4$0$GOST Common",
+    "new": "S20$0$20__20-Вид-4$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BF1B",
+    "old": "20__20-Вид-4$0$GOST Common",
+    "new": "S20$0$20__20-Вид-4$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BF29",
+    "old": "20__20-Вид-4$0$GOST Common",
+    "new": "S20$0$20__20-Вид-4$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BF37",
+    "old": "20__20-Вид-4$0$GOST Common",
+    "new": "S20$0$20__20-Вид-4$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BF45",
+    "old": "20__20-Вид-4$0$GOST Common",
+    "new": "S20$0$20__20-Вид-4$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BF53",
+    "old": "20__20-Вид-4$0$GOST Common",
+    "new": "S20$0$20__20-Вид-4$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8BF61",
+    "old": "20__20-Вид-4$0$GOST Common",
+    "new": "S20$0$20__20-Вид-4$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C3AD",
+    "old": "21__21-Вид-1$0$GOST Common",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C3BB",
+    "old": "21__21-Вид-1$0$GOST Common",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C3C9",
+    "old": "21__21-Вид-1$0$GOST Common",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C3D7",
+    "old": "21__21-Вид-1$0$GOST Common",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C3E5",
+    "old": "21__21-Вид-1$0$GOST Common_1",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C3F3",
+    "old": "21__21-Вид-1$0$GOST Common_1",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C401",
+    "old": "21__21-Вид-1$0$GOST Common_1",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C40F",
+    "old": "21__21-Вид-1$0$GOST Common_1",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C41D",
+    "old": "21__21-Вид-1$0$GOST Common_1",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C42B",
+    "old": "21__21-Вид-1$0$GOST Common_1",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C439",
+    "old": "21__21-Вид-1$0$GOST Common_1",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C447",
+    "old": "21__21-Вид-1$0$GOST Common_1",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C455",
+    "old": "21__21-Вид-1$0$GOST Common_1",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C463",
+    "old": "21__21-Вид-1$0$GOST Common_1",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C471",
+    "old": "21__21-Вид-1$0$GOST Common_1",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C47F",
+    "old": "21__21-Вид-1$0$GOST Common_1",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C48D",
+    "old": "21__21-Вид-1$0$GOST Common_1",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C49B",
+    "old": "21__21-Вид-1$0$GOST Common_1",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C4A9",
+    "old": "21__21-Вид-1$0$GOST Common_1",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C4B7",
+    "old": "21__21-Вид-1$0$GOST Common_1",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C4C5",
+    "old": "21__21-Вид-1$0$GOST Common_1",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C4D3",
+    "old": "21__21-Вид-1$0$GOST Common_1",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C4E1",
+    "old": "21__21-Вид-1$0$GOST Common_1",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C4EF",
+    "old": "21__21-Вид-1$0$GOST Common_1",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C4FD",
+    "old": "21__21-Вид-1$0$GOST Common_1",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C50B",
+    "old": "21__21-Вид-1$0$GOST Common_1",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C519",
+    "old": "21__21-Вид-1$0$GOST Common_1",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C527",
+    "old": "21__21-Вид-1$0$GOST Common_1",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C535",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C543",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C551",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C56D",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C57B",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C589",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C597",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C5A5",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C5B3",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C5C1",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C5CF",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C5DD",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C5EB",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C5F9",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C607",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C615",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C623",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C631",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C63F",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C64D",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C65B",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C669",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C677",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C685",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C693",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C6A1",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C6AF",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C6BD",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C6CB",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C6D9",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C6E7",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C6F5",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C703",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C711",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C71F",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C72D",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C73B",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C749",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C757",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C765",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C773",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C781",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C78F",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C79D",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C7AB",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C7B9",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C7C7",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C7D5",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C7E3",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C7F1",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C7FF",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C80D",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8C81B",
+    "old": "21__21-Вид-1$0$GOST Common_2",
+    "new": "S21$0$21__21-Вид-1$0$GOST Common_2"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8CE9E",
+    "old": "22__22-Вид-1$0$GOST Common",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8CEAC",
+    "old": "22__22-Вид-1$0$GOST Common",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8CEBA",
+    "old": "22__22-Вид-1$0$GOST Common",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8CEC8",
+    "old": "22__22-Вид-1$0$GOST Common",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8CED6",
+    "old": "22__22-Вид-1$0$GOST Common_1",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8CEE4",
+    "old": "22__22-Вид-1$0$GOST Common_1",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8CEF2",
+    "old": "22__22-Вид-1$0$GOST Common_1",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8CF00",
+    "old": "22__22-Вид-1$0$GOST Common_1",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8CF0E",
+    "old": "22__22-Вид-1$0$GOST Common_1",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8CF1C",
+    "old": "22__22-Вид-1$0$GOST Common_1",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8CF2A",
+    "old": "22__22-Вид-1$0$GOST Common_1",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8CF38",
+    "old": "22__22-Вид-1$0$GOST Common_1",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8CF46",
+    "old": "22__22-Вид-1$0$GOST Common_1",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8CF54",
+    "old": "22__22-Вид-1$0$GOST Common_1",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8CF62",
+    "old": "22__22-Вид-1$0$GOST Common_1",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8CF70",
+    "old": "22__22-Вид-1$0$GOST Common_1",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8CF7E",
+    "old": "22__22-Вид-1$0$GOST Common_1",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8CF8C",
+    "old": "22__22-Вид-1$0$GOST Common_1",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8CF9A",
+    "old": "22__22-Вид-1$0$GOST Common_1",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8CFA8",
+    "old": "22__22-Вид-1$0$GOST Common_1",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8CFB6",
+    "old": "22__22-Вид-1$0$GOST Common_1",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8CFC4",
+    "old": "22__22-Вид-1$0$GOST Common_1",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8CFD2",
+    "old": "22__22-Вид-1$0$GOST Common_1",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8CFE0",
+    "old": "22__22-Вид-1$0$GOST Common_1",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8CFEE",
+    "old": "22__22-Вид-1$0$GOST Common_1",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8CFFC",
+    "old": "22__22-Вид-1$0$GOST Common_1",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D00A",
+    "old": "22__22-Вид-1$0$GOST Common_1",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D018",
+    "old": "22__22-Вид-1$0$GOST Common_1",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D034",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D042",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D050",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D05E",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D06C",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D07A",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D088",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D096",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D0A4",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D0B2",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D0C0",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D0CE",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D0DC",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D0EA",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D0F8",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D106",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D114",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D122",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D130",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D13E",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D14C",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D15A",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D168",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D176",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D184",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D192",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D1A0",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D1AE",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D1BC",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D1CA",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D1D8",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D1E6",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D1F4",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D202",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D210",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D21E",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D22C",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D23A",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D248",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D256",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D264",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D272",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D280",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D28E",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D29C",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D2AA",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D2B8",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D2C6",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D2D4",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D2E2",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D2F0",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D2FE",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8D30C",
+    "old": "22__22-Вид-1$0$GOST Common_3",
+    "new": "S22$0$22__22-Вид-1$0$GOST Common_3"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8FC09",
+    "old": "27__27-Вид-1$0$GOST Common",
+    "new": "S27$0$27__27-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8FC23",
+    "old": "27__27-Вид-1$0$GOST Common",
+    "new": "S27$0$27__27-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8FC31",
+    "old": "27__27-Вид-1$0$GOST Common",
+    "new": "S27$0$27__27-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8FC4C",
+    "old": "27__27-Вид-1$0$GOST Common",
+    "new": "S27$0$27__27-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8FC5A",
+    "old": "27__27-Вид-1$0$GOST Common",
+    "new": "S27$0$27__27-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8FC6E",
+    "old": "27__27-Вид-1$0$GOST Common",
+    "new": "S27$0$27__27-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8FC7C",
+    "old": "27__27-Вид-1$0$GOST Common",
+    "new": "S27$0$27__27-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8FC8A",
+    "old": "27__27-Вид-1$0$GOST Common",
+    "new": "S27$0$27__27-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8FC98",
+    "old": "27__27-Вид-1$0$GOST Common",
+    "new": "S27$0$27__27-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8FD88",
+    "old": "27__27-Вид-2$0$GOST Common",
+    "new": "S27$0$27__27-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8FD96",
+    "old": "27__27-Вид-2$0$GOST Common",
+    "new": "S27$0$27__27-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8FDA4",
+    "old": "27__27-Вид-2$0$GOST Common",
+    "new": "S27$0$27__27-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8FDB2",
+    "old": "27__27-Вид-2$0$GOST Common",
+    "new": "S27$0$27__27-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8FDC0",
+    "old": "27__27-Вид-2$0$GOST Common",
+    "new": "S27$0$27__27-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8FDCE",
+    "old": "27__27-Вид-2$0$GOST Common",
+    "new": "S27$0$27__27-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8FE8E",
+    "old": "27__27-Вид-3$0$GOST Common",
+    "new": "S27$0$27__27-Вид-3$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8FE9C",
+    "old": "27__27-Вид-3$0$GOST Common",
+    "new": "S27$0$27__27-Вид-3$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8FEAA",
+    "old": "27__27-Вид-3$0$GOST Common",
+    "new": "S27$0$27__27-Вид-3$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8FEB8",
+    "old": "27__27-Вид-3$0$GOST Common",
+    "new": "S27$0$27__27-Вид-3$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8FEC6",
+    "old": "27__27-Вид-3$0$GOST Common",
+    "new": "S27$0$27__27-Вид-3$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8FF6B",
+    "old": "27__27-Вид-4$0$GOST Common",
+    "new": "S27$0$27__27-Вид-4$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "8FF79",
+    "old": "27__27-Вид-4$0$GOST Common",
+    "new": "S27$0$27__27-Вид-4$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9003B",
+    "old": "27__27-Вид-5$0$GOST Common",
+    "new": "S27$0$27__27-Вид-5$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90049",
+    "old": "27__27-Вид-5$0$GOST Common",
+    "new": "S27$0$27__27-Вид-5$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90057",
+    "old": "27__27-Вид-5$0$GOST Common",
+    "new": "S27$0$27__27-Вид-5$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90065",
+    "old": "27__27-Вид-5$0$GOST Common",
+    "new": "S27$0$27__27-Вид-5$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90073",
+    "old": "27__27-Вид-5$0$GOST Common",
+    "new": "S27$0$27__27-Вид-5$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90081",
+    "old": "27__27-Вид-5$0$GOST Common",
+    "new": "S27$0$27__27-Вид-5$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9008F",
+    "old": "27__27-Вид-5$0$GOST Common",
+    "new": "S27$0$27__27-Вид-5$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9009D",
+    "old": "27__27-Вид-5$0$GOST Common",
+    "new": "S27$0$27__27-Вид-5$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "900AB",
+    "old": "27__27-Вид-5$0$GOST Common",
+    "new": "S27$0$27__27-Вид-5$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "900B9",
+    "old": "27__27-Вид-5$0$GOST Common",
+    "new": "S27$0$27__27-Вид-5$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9019F",
+    "old": "27__27-Вид-6$0$GOST Common",
+    "new": "S27$0$27__27-Вид-6$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "901AD",
+    "old": "27__27-Вид-6$0$GOST Common",
+    "new": "S27$0$27__27-Вид-6$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "901BB",
+    "old": "27__27-Вид-6$0$GOST Common",
+    "new": "S27$0$27__27-Вид-6$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "901C9",
+    "old": "27__27-Вид-6$0$GOST Common",
+    "new": "S27$0$27__27-Вид-6$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "901D7",
+    "old": "27__27-Вид-6$0$GOST Common",
+    "new": "S27$0$27__27-Вид-6$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "902DD",
+    "old": "27__27-Вид-7$0$GOST Common",
+    "new": "S27$0$27__27-Вид-7$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "902EB",
+    "old": "27__27-Вид-7$0$GOST Common",
+    "new": "S27$0$27__27-Вид-7$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "902FF",
+    "old": "27__27-Вид-7$0$GOST Common",
+    "new": "S27$0$27__27-Вид-7$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9030D",
+    "old": "27__27-Вид-7$0$GOST Common",
+    "new": "S27$0$27__27-Вид-7$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9031B",
+    "old": "27__27-Вид-7$0$GOST Common",
+    "new": "S27$0$27__27-Вид-7$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "903DA",
+    "old": "27__27-Вид-8$0$GOST Common",
+    "new": "S27$0$27__27-Вид-8$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "903E8",
+    "old": "27__27-Вид-8$0$GOST Common",
+    "new": "S27$0$27__27-Вид-8$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "903F6",
+    "old": "27__27-Вид-8$0$GOST Common",
+    "new": "S27$0$27__27-Вид-8$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90404",
+    "old": "27__27-Вид-8$0$GOST Common",
+    "new": "S27$0$27__27-Вид-8$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9048B",
+    "old": "27__27-Вид-9$0$GOST Common",
+    "new": "S27$0$27__27-Вид-9$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90499",
+    "old": "27__27-Вид-9$0$GOST Common",
+    "new": "S27$0$27__27-Вид-9$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "904A7",
+    "old": "27__27-Вид-9$0$GOST Common",
+    "new": "S27$0$27__27-Вид-9$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90520",
+    "old": "27__27-Вид-10$0$GOST Common",
+    "new": "S27$0$27__27-Вид-10$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9052E",
+    "old": "27__27-Вид-10$0$GOST Common",
+    "new": "S27$0$27__27-Вид-10$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9053C",
+    "old": "27__27-Вид-10$0$GOST Common",
+    "new": "S27$0$27__27-Вид-10$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90A31",
+    "old": "28__28-Вид-1$0$GOST Common",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90A3F",
+    "old": "28__28-Вид-1$0$GOST Common",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90A4D",
+    "old": "28__28-Вид-1$0$GOST Common",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90A5B",
+    "old": "28__28-Вид-1$0$GOST Common",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90A69",
+    "old": "28__28-Вид-1$0$GOST Common",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90A77",
+    "old": "28__28-Вид-1$0$GOST Common",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90A85",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90A93",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90AA1",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90AAF",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90ABD",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90ACB",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90AD9",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90AE7",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90AF5",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90B03",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90B11",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90B1F",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90B2D",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90B3B",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90B49",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90B57",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90B65",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90B73",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90B81",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90B8F",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90B9D",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90BAB",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90BB9",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90BC7",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90BD5",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90BE3",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90BF1",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90BFF",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90C0D",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90C1B",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90C29",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90C37",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90C45",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90C53",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90C61",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90C6F",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90C7D",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "90C8B",
+    "old": "28__28-Вид-1$0$GOST Common_1",
+    "new": "S28$0$28__28-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "91C16",
+    "old": "28__28-Вид-2$0$GOST Common",
+    "new": "S28$0$28__28-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "91C24",
+    "old": "28__28-Вид-2$0$GOST Common",
+    "new": "S28$0$28__28-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "91C35",
+    "old": "28__28-Вид-2$0$GOST Common",
+    "new": "S28$0$28__28-Вид-2$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "91D06",
+    "old": "28__28-Вид-3$0$GOST Common",
+    "new": "S28$0$28__28-Вид-3$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "91D14",
+    "old": "28__28-Вид-3$0$GOST Common",
+    "new": "S28$0$28__28-Вид-3$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "91D22",
+    "old": "28__28-Вид-3$0$GOST Common",
+    "new": "S28$0$28__28-Вид-3$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "91D30",
+    "old": "28__28-Вид-3$0$GOST Common",
+    "new": "S28$0$28__28-Вид-3$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "91D3E",
+    "old": "28__28-Вид-3$0$GOST Common",
+    "new": "S28$0$28__28-Вид-3$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "91D4C",
+    "old": "28__28-Вид-3$0$GOST Common",
+    "new": "S28$0$28__28-Вид-3$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "91D5A",
+    "old": "28__28-Вид-3$0$GOST Common",
+    "new": "S28$0$28__28-Вид-3$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "91D68",
+    "old": "28__28-Вид-3$0$GOST Common",
+    "new": "S28$0$28__28-Вид-3$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "91D76",
+    "old": "28__28-Вид-3$0$GOST Common",
+    "new": "S28$0$28__28-Вид-3$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "91D84",
+    "old": "28__28-Вид-3$0$GOST Common",
+    "new": "S28$0$28__28-Вид-3$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "91D92",
+    "old": "28__28-Вид-3$0$GOST Common",
+    "new": "S28$0$28__28-Вид-3$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "91DA0",
+    "old": "28__28-Вид-3$0$GOST Common",
+    "new": "S28$0$28__28-Вид-3$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "923B8",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "923C6",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "923D4",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "923E2",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "923F0",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "923FE",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9240C",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9241A",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "92428",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "92436",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "92444",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "92452",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "92460",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9246E",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9247C",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9248A",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "92498",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "924A6",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "924B4",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "924C2",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "924D0",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "924DE",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "924EC",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "924FA",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "92508",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "92516",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "92524",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "92532",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "92540",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9254E",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9255C",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9256A",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "92578",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "92586",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "92594",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "925A2",
+    "old": "29__29-Вид-1$0$GOST Common",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "925B0",
+    "old": "29__29-Вид-1$0$GOST Common_1",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "925BE",
+    "old": "29__29-Вид-1$0$GOST Common_1",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "925CC",
+    "old": "29__29-Вид-1$0$GOST Common_1",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "925DA",
+    "old": "29__29-Вид-1$0$GOST Common_1",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "925E8",
+    "old": "29__29-Вид-1$0$GOST Common_1",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "925F6",
+    "old": "29__29-Вид-1$0$GOST Common_1",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "92604",
+    "old": "29__29-Вид-1$0$GOST Common_1",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "92612",
+    "old": "29__29-Вид-1$0$GOST Common_1",
+    "new": "S29$0$29__29-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E53F",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E54D",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E55B",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E569",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E577",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E585",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E593",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E5A1",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E5AF",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E5BD",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E5CB",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E5D9",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E5E7",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E5F5",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E603",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E611",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E61F",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E62D",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E63B",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E649",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E657",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E665",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E673",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E681",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E68F",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E69D",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E6AB",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E6B9",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E6C7",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E6D5",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E6E3",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E6F1",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E6FF",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E70D",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E71B",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E729",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E737",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E745",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E753",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E761",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E76F",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E77D",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E78B",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E799",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E7A7",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E7B5",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E7C3",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E7D1",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E7DF",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E7ED",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E7FB",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E809",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E817",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E825",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E833",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E841",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E84F",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E85D",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E86B",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E879",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E887",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E895",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E8A3",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E8B1",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E8BF",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E8CD",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E8DB",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E8E9",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9E8F7",
+    "old": "31__31-Вид-1$0$GOST Common",
+    "new": "S31$0$31__31-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9F652",
+    "old": "32__32-Вид-1$0$GOST Common_1",
+    "new": "S32$0$32__32-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9F660",
+    "old": "32__32-Вид-1$0$GOST Common_1",
+    "new": "S32$0$32__32-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9F75C",
+    "old": "32__32-Вид-2$0$GOST Common_1",
+    "new": "S32$0$32__32-Вид-2$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "9F76A",
+    "old": "32__32-Вид-2$0$GOST Common_1",
+    "new": "S32$0$32__32-Вид-2$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A0061",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A006F",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A007D",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A008B",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A0099",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A00A7",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A00B5",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A00C3",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A00D1",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A00DF",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A00ED",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A00FB",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A0109",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A0117",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A0125",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A0133",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A0141",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A014F",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A015D",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A016B",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A0179",
+    "old": "33__33-Вид-1$0$GOST Common_1",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A0187",
+    "old": "33__33-Вид-1$0$GOST Common_1",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A0195",
+    "old": "33__33-Вид-1$0$GOST Common_1",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A01A3",
+    "old": "33__33-Вид-1$0$GOST Common_1",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A01B1",
+    "old": "33__33-Вид-1$0$GOST Common_1",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A01BF",
+    "old": "33__33-Вид-1$0$GOST Common_1",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A01CD",
+    "old": "33__33-Вид-1$0$GOST Common_1",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A01DB",
+    "old": "33__33-Вид-1$0$GOST Common_1",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A01E9",
+    "old": "33__33-Вид-1$0$GOST Common_1",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A01F7",
+    "old": "33__33-Вид-1$0$GOST Common_1",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A0205",
+    "old": "33__33-Вид-1$0$GOST Common_1",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A0213",
+    "old": "33__33-Вид-1$0$GOST Common_1",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A0221",
+    "old": "33__33-Вид-1$0$GOST Common_1",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A022F",
+    "old": "33__33-Вид-1$0$GOST Common_1",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A023D",
+    "old": "33__33-Вид-1$0$GOST Common_1",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A024B",
+    "old": "33__33-Вид-1$0$GOST Common_1",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A0259",
+    "old": "33__33-Вид-1$0$GOST Common_1",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A0267",
+    "old": "33__33-Вид-1$0$GOST Common_1",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A0275",
+    "old": "33__33-Вид-1$0$GOST Common_1",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A0283",
+    "old": "33__33-Вид-1$0$GOST Common_1",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A0291",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A029F",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A02AD",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A02BB",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A02C9",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A02D7",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A02E5",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A02F3",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A0301",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A030F",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A031D",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A032B",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A0339",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A0347",
+    "old": "33__33-Вид-1$0$GOST Common",
+    "new": "S33$0$33__33-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4519",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4527",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4535",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4543",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4551",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A455F",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A456D",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A457B",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4589",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4597",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A45A5",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A45B3",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A45C1",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A45CF",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A45DD",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A45EB",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A45F9",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4607",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4615",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4623",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4631",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A463F",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A464D",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A465B",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4669",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4677",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4685",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4693",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A46A1",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A46AF",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A46BD",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A46CB",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A46D9",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A46E7",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A46F5",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4703",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4711",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A471F",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A472D",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A473B",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4749",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4757",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4765",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4773",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4781",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A478F",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A479D",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A47AB",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A47B9",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A47C7",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A47D5",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A47E3",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A47F1",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A47FF",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A480D",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A481B",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4829",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4837",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4845",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4853",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4861",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A486F",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A487D",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A488B",
+    "old": "35__35-Вид-1$0$GOST Common",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4899",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A48A7",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A48B5",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A48C3",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A48D1",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A48DF",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A48ED",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A48FB",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4909",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4917",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4925",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4933",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4941",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A494F",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A495D",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A496B",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4979",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4987",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4995",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A49A3",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A49B1",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A49BF",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A49CD",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A49DB",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A49E9",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A49F7",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4A05",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4A13",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4A21",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4A2F",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4A3D",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4A4B",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4A59",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4A67",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4A75",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4A83",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4A91",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4A9F",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4AAD",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "text_style",
+    "handle": "A4ABB",
+    "old": "35__35-Вид-1$0$GOST Common_1",
+    "new": "S35$0$35__35-Вид-1$0$GOST Common_1"
+  },
+  {
+    "kind": "standard_arrow",
+    "name": "_CLOSEDFILLED"
+  }
+]

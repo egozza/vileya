@@ -1,0 +1,401 @@
+[
+  {
+    "host": "0t",
+    "block": "X1",
+    "target": "0t-Вид-1",
+    "source_count": 9029,
+    "embedded_count": 9029
+  },
+  {
+    "host": "3",
+    "block": "X1",
+    "target": "3-Вид-1",
+    "source_count": 390,
+    "embedded_count": 390
+  },
+  {
+    "host": "4",
+    "block": "X1",
+    "target": "4-Вид-1",
+    "source_count": 2266,
+    "embedded_count": 2266
+  },
+  {
+    "host": "5",
+    "block": "X1",
+    "target": "5-Вид-1",
+    "source_count": 462,
+    "embedded_count": 462
+  },
+  {
+    "host": "6",
+    "block": "X1",
+    "target": "6-Вид-1",
+    "source_count": 1047,
+    "embedded_count": 1047
+  },
+  {
+    "host": "7",
+    "block": "X1",
+    "target": "7-Вид-1",
+    "source_count": 1068,
+    "embedded_count": 1068
+  },
+  {
+    "host": "8",
+    "block": "X1",
+    "target": "8-Вид-1",
+    "source_count": 1092,
+    "embedded_count": 1092
+  },
+  {
+    "host": "9",
+    "block": "X1",
+    "target": "9-Вид-1",
+    "source_count": 1088,
+    "embedded_count": 1088
+  },
+  {
+    "host": "10",
+    "block": "X1",
+    "target": "10-Вид-1",
+    "source_count": 2926,
+    "embedded_count": 2926
+  },
+  {
+    "host": "11",
+    "block": "X1",
+    "target": "11-Вид-1",
+    "source_count": 3968,
+    "embedded_count": 3968
+  },
+  {
+    "host": "12",
+    "block": "X1",
+    "target": "12-Вид-1",
+    "source_count": 52471,
+    "embedded_count": 52471
+  },
+  {
+    "host": "13",
+    "block": "X1",
+    "target": "13-Вид-1",
+    "source_count": 9388,
+    "embedded_count": 9388
+  },
+  {
+    "host": "14",
+    "block": "X1",
+    "target": "14-Вид-1",
+    "source_count": 8188,
+    "embedded_count": 8188
+  },
+  {
+    "host": "15",
+    "block": "X1",
+    "target": "15-Вид-1",
+    "source_count": 1244,
+    "embedded_count": 1244
+  },
+  {
+    "host": "16",
+    "block": "X1",
+    "target": "16-Вид-1",
+    "source_count": 1513,
+    "embedded_count": 1513
+  },
+  {
+    "host": "17",
+    "block": "X1",
+    "target": "17-Вид-1",
+    "source_count": 239,
+    "embedded_count": 239
+  },
+  {
+    "host": "18",
+    "block": "X1",
+    "target": "18-Вид-1",
+    "source_count": 183,
+    "embedded_count": 183
+  },
+  {
+    "host": "19",
+    "block": "X1",
+    "target": "19-Вид-1",
+    "source_count": 514,
+    "embedded_count": 514
+  },
+  {
+    "host": "19",
+    "block": "X2",
+    "target": "19-Вид-2",
+    "source_count": 152,
+    "embedded_count": 152
+  },
+  {
+    "host": "19",
+    "block": "X3",
+    "target": "19-Вид-3",
+    "source_count": 148,
+    "embedded_count": 148
+  },
+  {
+    "host": "19",
+    "block": "X4",
+    "target": "19-Вид-4",
+    "source_count": 161,
+    "embedded_count": 161
+  },
+  {
+    "host": "19",
+    "block": "X5",
+    "target": "19-Вид-5",
+    "source_count": 101,
+    "embedded_count": 101
+  },
+  {
+    "host": "20",
+    "block": "X1",
+    "target": "20-Вид-1",
+    "source_count": 346,
+    "embedded_count": 346
+  },
+  {
+    "host": "20",
+    "block": "X2",
+    "target": "20-Вид-2",
+    "source_count": 274,
+    "embedded_count": 274
+  },
+  {
+    "host": "20",
+    "block": "X3",
+    "target": "20-Вид-3",
+    "source_count": 56,
+    "embedded_count": 56
+  },
+  {
+    "host": "20",
+    "block": "X4",
+    "target": "20-Вид-4",
+    "source_count": 295,
+    "embedded_count": 295
+  },
+  {
+    "host": "21",
+    "block": "X1",
+    "target": "21-Вид-1",
+    "source_count": 496,
+    "embedded_count": 496
+  },
+  {
+    "host": "22",
+    "block": "X1",
+    "target": "22-Вид-1",
+    "source_count": 333,
+    "embedded_count": 333
+  },
+  {
+    "host": "23",
+    "block": "X1",
+    "target": "23-Вид-1",
+    "source_count": 713,
+    "embedded_count": 713
+  },
+  {
+    "host": "24",
+    "block": "X1",
+    "target": "24-Вид-1",
+    "source_count": 708,
+    "embedded_count": 708
+  },
+  {
+    "host": "25",
+    "block": "X1",
+    "target": "25-Вид-1",
+    "source_count": 732,
+    "embedded_count": 732
+  },
+  {
+    "host": "26",
+    "block": "X1",
+    "target": "26-Вид-1",
+    "source_count": 741,
+    "embedded_count": 741
+  },
+  {
+    "host": "27",
+    "block": "X1",
+    "target": "27-Вид-1",
+    "source_count": 179,
+    "embedded_count": 179
+  },
+  {
+    "host": "27",
+    "block": "X2",
+    "target": "27-Вид-2",
+    "source_count": 104,
+    "embedded_count": 104
+  },
+  {
+    "host": "27",
+    "block": "X3",
+    "target": "27-Вид-3",
+    "source_count": 132,
+    "embedded_count": 132
+  },
+  {
+    "host": "27",
+    "block": "X4",
+    "target": "27-Вид-4",
+    "source_count": 72,
+    "embedded_count": 72
+  },
+  {
+    "host": "27",
+    "block": "X5",
+    "target": "27-Вид-5",
+    "source_count": 110,
+    "embedded_count": 110
+  },
+  {
+    "host": "27",
+    "block": "X6",
+    "target": "27-Вид-6",
+    "source_count": 117,
+    "embedded_count": 117
+  },
+  {
+    "host": "27",
+    "block": "X7",
+    "target": "27-Вид-7",
+    "source_count": 140,
+    "embedded_count": 140
+  },
+  {
+    "host": "27",
+    "block": "X8",
+    "target": "27-Вид-8",
+    "source_count": 107,
+    "embedded_count": 107
+  },
+  {
+    "host": "27",
+    "block": "X9",
+    "target": "27-Вид-9",
+    "source_count": 53,
+    "embedded_count": 53
+  },
+  {
+    "host": "27",
+    "block": "X10",
+    "target": "27-Вид-10",
+    "source_count": 53,
+    "embedded_count": 53
+  },
+  {
+    "host": "28",
+    "block": "X1",
+    "target": "28-Вид-1",
+    "source_count": 463,
+    "embedded_count": 463
+  },
+  {
+    "host": "28",
+    "block": "X2",
+    "target": "28-Вид-2",
+    "source_count": 56,
+    "embedded_count": 56
+  },
+  {
+    "host": "28",
+    "block": "X3",
+    "target": "28-Вид-3",
+    "source_count": 274,
+    "embedded_count": 274
+  },
+  {
+    "host": "29",
+    "block": "X1",
+    "target": "29-Вид-1",
+    "source_count": 521,
+    "embedded_count": 521
+  },
+  {
+    "host": "30",
+    "block": "X1",
+    "target": "30-Вид-1",
+    "source_count": 3116,
+    "embedded_count": 3116
+  },
+  {
+    "host": "31",
+    "block": "X1",
+    "target": "31-Вид-1",
+    "source_count": 1075,
+    "embedded_count": 1075
+  },
+  {
+    "host": "32",
+    "block": "X1",
+    "target": "32-Вид-1",
+    "source_count": 136,
+    "embedded_count": 136
+  },
+  {
+    "host": "32",
+    "block": "X2",
+    "target": "32-Вид-2",
+    "source_count": 131,
+    "embedded_count": 131
+  },
+  {
+    "host": "33",
+    "block": "X1",
+    "target": "33-Вид-1",
+    "source_count": 1380,
+    "embedded_count": 1380
+  },
+  {
+    "host": "34",
+    "block": "X1",
+    "target": "34-Вид-1",
+    "source_count": 2172,
+    "embedded_count": 2172
+  },
+  {
+    "host": "35",
+    "block": "X1",
+    "target": "35-Вид-1",
+    "source_count": 2120,
+    "embedded_count": 2120
+  },
+  {
+    "host": "36",
+    "block": "X1",
+    "target": "36-Вид-1",
+    "source_count": 4111,
+    "embedded_count": 4111
+  },
+  {
+    "host": "37",
+    "block": "X1",
+    "target": "37-Вид-1",
+    "source_count": 454,
+    "embedded_count": 454
+  },
+  {
+    "host": "37",
+    "block": "X2",
+    "target": "37-Вид-2",
+    "source_count": 225,
+    "embedded_count": 225
+  },
+  {
+    "host": "37",
+    "block": "X3",
+    "target": "37-Вид-3",
+    "source_count": 845,
+    "embedded_count": 845
+  }
+]

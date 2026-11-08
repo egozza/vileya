@@ -1,0 +1,3122 @@
+{
+  "schema_version": 1,
+  "units": "mm",
+  "dxf_version": "AC1027",
+  "dxf": "house-2d.dxf",
+  "sheet_count": 38,
+  "sheets": [
+    {
+      "id": "0t",
+      "title": "Титул",
+      "layout": "SHEET_0t",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/0t.dwg",
+      "source_sha256": "424bb08d5d241290600057fc8df78d395545ec23967a8e44222e82c5a44074b3",
+      "preview": "previews-2d/0t.png",
+      "model_block": "S0t__MODEL",
+      "model_offset_mm": [
+        0.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -25.2676878186196,
+          3145.361967750047,
+          0.0
+        ],
+        [
+          -8.519185258260267,
+          3154.735438889049,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          -1.7499999999997158,
+          0.0
+        ],
+        [
+          419.9999999999998,
+          295.2500000000002,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 73,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "C7",
+          "source_id": 1,
+          "target_handle": "DDAC",
+          "paper_center": [
+            204.1232938910541,
+            168.3509287282805,
+            0.0
+          ],
+          "paper_size": [
+            200.0000000000238,
+            107.1925657604669
+          ],
+          "source_view_center": [
+            -18.61842137984661,
+            3150.004225052298,
+            0.0
+          ],
+          "view_height": 11.88387854213149,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "0t-Вид-1"
+      ],
+      "type": "title",
+      "preview_pdf": "previews-2d/0t.pdf",
+      "floor": null
+    },
+    {
+      "id": "1",
+      "title": "Ведомость чертежей",
+      "layout": "SHEET_1",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/1.dwg",
+      "source_sha256": "4c0a5f7e867f27ebd742cdb5b872883e9a0b3d1877ef2de5e810472b125d528e",
+      "preview": "previews-2d/1.png",
+      "model_block": "S1__MODEL",
+      "model_offset_mm": [
+        1000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": null,
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 413,
+      "source_model_entities": 0,
+      "viewports": [
+        {
+          "source_handle": "B8",
+          "source_id": 1,
+          "target_handle": "DFE8",
+          "paper_center": [
+            210.0,
+            148.4810470551185,
+            0.0
+          ],
+          "paper_size": [
+            419.9999999999999,
+            297.0379058897636
+          ],
+          "source_view_center": [
+            210.0,
+            148.4810470551185,
+            0.0
+          ],
+          "view_height": 297.0379058897636,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [],
+      "type": "drawing_register",
+      "preview_pdf": "previews-2d/1.pdf",
+      "floor": null
+    },
+    {
+      "id": "2",
+      "title": "Пояснительная Записка",
+      "layout": "SHEET_2",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/2.dwg",
+      "source_sha256": "8623a1db1cfce599c74c353d28b08eb37c21120cab9c67608df5dfecd4c2d3e4",
+      "preview": "previews-2d/2.png",
+      "model_block": "S2__MODEL",
+      "model_offset_mm": [
+        2000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": null,
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 825,
+      "source_model_entities": 0,
+      "viewports": [
+        {
+          "source_handle": "C2",
+          "source_id": 1,
+          "target_handle": "E3C2",
+          "paper_center": [
+            210.0,
+            148.4810470551185,
+            0.0
+          ],
+          "paper_size": [
+            419.9999999999999,
+            297.0379058897636
+          ],
+          "source_view_center": [
+            210.0,
+            148.4810470551185,
+            0.0
+          ],
+          "view_height": 297.0379058897636,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [],
+      "type": "notes_specifications",
+      "preview_pdf": "previews-2d/2.pdf",
+      "floor": null
+    },
+    {
+      "id": "3",
+      "title": "Планировочная схема участка",
+      "layout": "SHEET_3",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/3.dwg",
+      "source_sha256": "4dd5201b4be165e0a6ccce24d30717c77ff7cfa1b39bd20070abf1bc2f06dd1c",
+      "preview": "previews-2d/3.png",
+      "model_block": "S3__MODEL",
+      "model_offset_mm": [
+        3000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -4011.62735669267,
+          -6165.32007257053,
+          -0.0
+        ],
+        [
+          5388.372643307359,
+          9434.679927429492,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 956,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "242",
+          "source_id": 1,
+          "target_handle": "10446",
+          "paper_center": [
+            184.7978924514216,
+            169.9445794649364,
+            0.0
+          ],
+          "paper_size": [
+            49.99999999999994,
+            78.00000000000011
+          ],
+          "source_view_center": [
+            688.3726433073571,
+            1634.679927429482,
+            0.0
+          ],
+          "view_height": 15600.00000000002,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "3-Вид-1"
+      ],
+      "type": "plan_scheme",
+      "preview_pdf": "previews-2d/3.pdf",
+      "floor": null
+    },
+    {
+      "id": "4",
+      "title": "План 1-го этажа",
+      "layout": "SHEET_4",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/4.dwg",
+      "source_sha256": "38e292d3a8e69b6a5522fa282bd0b862c9199e3d11718895ff8e5246d5a178ca",
+      "preview": "previews-2d/4.png",
+      "model_block": "S4__MODEL",
+      "model_offset_mm": [
+        4000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -5379.163130151554,
+          -6165.32007257053,
+          -0.0
+        ],
+        [
+          6708.287684439085,
+          9434.679927429492,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 379,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "F5",
+          "source_id": 1,
+          "target_handle": "1D847",
+          "paper_center": [
+            121.175138138318,
+            164.4455280997572,
+            0.0
+          ],
+          "paper_size": [
+            186.8358832091924,
+            240.0000000000004
+          ],
+          "source_view_center": [
+            636.1214801403305,
+            1634.679927429481,
+            0.0
+          ],
+          "view_height": 15600.00000000002,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "4-Вид-1"
+      ],
+      "type": "plan_scheme",
+      "preview_pdf": "previews-2d/4.pdf",
+      "floor": 1
+    },
+    {
+      "id": "5",
+      "title": "План 2-го этажа",
+      "layout": "SHEET_5",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/5.dwg",
+      "source_sha256": "e2b9928997b3325cbcd61cf5d04eee3e41b55315f23f1aa64ffac04ce3a06310",
+      "preview": "previews-2d/5.png",
+      "model_block": "S5__MODEL",
+      "model_offset_mm": [
+        5000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -5269.837586080764,
+          -5960.702465244551,
+          -0.0
+        ],
+        [
+          6559.913512863739,
+          9380.062320103496,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 367,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "F5",
+          "source_id": 1,
+          "target_handle": "209E3",
+          "paper_center": [
+            105.9643869820654,
+            150.1062940128404,
+            0.0
+          ],
+          "paper_size": [
+            986.2731640658966,
+            990.9877699791417
+          ],
+          "source_view_center": [
+            -669.0148194036123,
+            797.3851347270962,
+            0.0
+          ],
+          "view_height": 64414.20504864421,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "5-Вид-1"
+      ],
+      "type": "plan_scheme",
+      "preview_pdf": "previews-2d/5.pdf",
+      "floor": 2
+    },
+    {
+      "id": "6",
+      "title": "Фасад 1 - 3",
+      "layout": "SHEET_6",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/6.dwg",
+      "source_sha256": "8c7d6aac5e7193129b6c417160dec8320edfd18cf1746a3ea82c2063cd7da5ce",
+      "preview": "previews-2d/6.png",
+      "model_block": "S6__MODEL",
+      "model_offset_mm": [
+        6000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -11980.36380879434,
+          -1024.8369709771428,
+          -0.0
+        ],
+        [
+          13464.466511658811,
+          8880.913200576237,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 241,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "BE",
+          "source_id": 1,
+          "target_handle": "221A0",
+          "paper_center": [
+            212.6183737028099,
+            202.2464521366782,
+            0.0
+          ],
+          "paper_size": [
+            423.7937192176437,
+            222.6535412542676
+          ],
+          "source_view_center": [
+            393.4455728385173,
+            6205.439909236306,
+            0.0
+          ],
+          "view_height": 14472.48018152739,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "6-Вид-1"
+      ],
+      "type": "elevation",
+      "preview_pdf": "previews-2d/6.pdf",
+      "floor": null
+    },
+    {
+      "id": "7",
+      "title": "Фасад 3 - 1",
+      "layout": "SHEET_7",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/7.dwg",
+      "source_sha256": "f2babd1c30e57d734761483f2734647bb011246ec0d77800e322e622138cb945",
+      "preview": "previews-2d/7.png",
+      "model_block": "S7__MODEL",
+      "model_offset_mm": [
+        7000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -13464.46651165887,
+          -1024.836970977143,
+          0.0
+        ],
+        [
+          11939.647959357251,
+          8880.913200576237,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 241,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "BE",
+          "source_id": 1,
+          "target_handle": "23CF2",
+          "paper_center": [
+            217.1474686664636,
+            199.1143458688481,
+            0.0
+          ],
+          "paper_size": [
+            426.8283771452054,
+            215.8065222341387
+          ],
+          "source_view_center": [
+            -687.2815990110286,
+            5982.911791082115,
+            0.0
+          ],
+          "view_height": 14027.42394521902,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "7-Вид-1"
+      ],
+      "type": "elevation",
+      "preview_pdf": "previews-2d/7.pdf",
+      "floor": null
+    },
+    {
+      "id": "8",
+      "title": "Фасад А - В",
+      "layout": "SHEET_8",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/8.dwg",
+      "source_sha256": "c2e7448fe02cd2a73d1225ef608e50868fb5c6badc795998040fdd3197cefd36",
+      "preview": "previews-2d/8.png",
+      "model_block": "S8__MODEL",
+      "model_offset_mm": [
+        8000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -11978.28219484913,
+          -1024.836970977143,
+          -0.0
+        ],
+        [
+          13281.444524302797,
+          8880.913200576237,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 248,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "BE",
+          "source_id": 1,
+          "target_handle": "25633",
+          "paper_center": [
+            215.4660227848936,
+            199.6490998314194,
+            0.0
+          ],
+          "paper_size": [
+            388.6111802946452,
+            212.8024528605206
+          ],
+          "source_view_center": [
+            651.5811647268371,
+            5885.279536439528,
+            0.0
+          ],
+          "view_height": 13832.15943593384,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "8-Вид-1"
+      ],
+      "type": "elevation",
+      "preview_pdf": "previews-2d/8.pdf",
+      "floor": null
+    },
+    {
+      "id": "9",
+      "title": "Фасад В - А",
+      "layout": "SHEET_9",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/9.dwg",
+      "source_sha256": "fcbfdfaaca31a153e048d7fa7447335c3ed2d710ec64a9a472f2921a4918eb3e",
+      "preview": "previews-2d/9.png",
+      "model_block": "S9__MODEL",
+      "model_offset_mm": [
+        9000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -13726.15715615464,
+          -1024.836970977141,
+          0.0
+        ],
+        [
+          10353.28219484913,
+          8880.913200576237,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 248,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "BE",
+          "source_id": 1,
+          "target_handle": "26F59",
+          "paper_center": [
+            202.8691915761158,
+            199.7521634855543,
+            0.0
+          ],
+          "paper_size": [
+            370.452913092366,
+            212.0639838978977
+          ],
+          "source_view_center": [
+            -1686.437480652757,
+            5861.279295154282,
+            0.0
+          ],
+          "view_height": 13784.15895336335,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "9-Вид-1"
+      ],
+      "type": "elevation",
+      "preview_pdf": "previews-2d/9.pdf",
+      "floor": null
+    },
+    {
+      "id": "10",
+      "title": "Разрез 1-1",
+      "layout": "SHEET_10",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/10.dwg",
+      "source_sha256": "7e34a0a3da72b56742681485b526fefcd02b2ec95a1f834dbc1d2b5d0805d9d0",
+      "preview": "previews-2d/10.png",
+      "model_block": "S10__MODEL",
+      "model_offset_mm": [
+        10000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -9525.525794192665,
+          -2306.6233037330776,
+          -0.0
+        ],
+        [
+          10673.337046702909,
+          9536.201939126036,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 169,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "BE",
+          "source_id": 1,
+          "target_handle": "28B69",
+          "paper_center": [
+            216.1885967843223,
+            163.9698102114696,
+            0.0
+          ],
+          "paper_size": [
+            310.7517360137782,
+            221.2061600262417
+          ],
+          "source_view_center": [
+            573.9056262551242,
+            3646.549264689429,
+            0.0
+          ],
+          "view_height": 14378.40040170571,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "10-Вид-1"
+      ],
+      "type": "section",
+      "preview_pdf": "previews-2d/10.pdf",
+      "floor": null
+    },
+    {
+      "id": "11",
+      "title": "Разрез 2-2",
+      "layout": "SHEET_11",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/11.dwg",
+      "source_sha256": "3e44c8618d08536a65cc251d1ba48007a1b5e09ffa8f4952715ec0765ea8cdb3",
+      "preview": "previews-2d/11.png",
+      "model_block": "S11__MODEL",
+      "model_offset_mm": [
+        11000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -13281.44452430277,
+          -2306.6233037330776,
+          0.0
+        ],
+        [
+          9382.209106849023,
+          9536.201939126036,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 169,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "BE",
+          "source_id": 1,
+          "target_handle": "2AE20",
+          "paper_center": [
+            215.5906424444198,
+            158.6603568345875,
+            0.0
+          ],
+          "paper_size": [
+            348.6715943254132,
+            221.2061600262417
+          ],
+          "source_view_center": [
+            -1949.617708726893,
+            3646.549264689429,
+            0.0
+          ],
+          "view_height": 14378.40040170571,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "11-Вид-1"
+      ],
+      "type": "section",
+      "preview_pdf": "previews-2d/11.pdf",
+      "floor": null
+    },
+    {
+      "id": "12",
+      "title": "План кровли",
+      "layout": "SHEET_12",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/12.dwg",
+      "source_sha256": "085b1a513aac89cb96a8a4d41992b086318cd332bb650c5b8ef12892aaf7a71a",
+      "preview": "previews-2d/12.png",
+      "model_block": "S12__MODEL",
+      "model_offset_mm": [
+        12000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -5399.644273046208,
+          -6261.269023647395,
+          -0.0
+        ],
+        [
+          6719.551690683387,
+          9756.438508866117,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 183,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "BE",
+          "source_id": 1,
+          "target_handle": "64E2C",
+          "paper_center": [
+            104.9574903536656,
+            147.2839572486051,
+            0.0
+          ],
+          "paper_size": [
+            986.2731640658966,
+            990.9877699791417
+          ],
+          "source_view_center": [
+            -669.0148194036123,
+            797.3851347270962,
+            0.0
+          ],
+          "view_height": 64414.20504864421,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "12-Вид-1"
+      ],
+      "type": "plan_scheme",
+      "preview_pdf": "previews-2d/12.pdf",
+      "floor": null
+    },
+    {
+      "id": "13",
+      "title": "3D Вид Ю.З.",
+      "layout": "SHEET_13",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/13.dwg",
+      "source_sha256": "94d66354d84aff2d75893c1d02ec2a774105dfee41103185bac7673cf3312871",
+      "preview": "previews-2d/13.png",
+      "model_block": "S13__MODEL",
+      "model_offset_mm": [
+        13000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          13.37951963609129,
+          1745.757995209555,
+          0.0
+        ],
+        [
+          35.70202834374915,
+          1758.033734480625,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 54,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "BE",
+          "source_id": 1,
+          "target_handle": "71F78",
+          "paper_center": [
+            210.3053603503304,
+            161.224436685043,
+            0.0
+          ],
+          "paper_size": [
+            343.6081239388897,
+            220.3756234413964
+          ],
+          "source_view_center": [
+            23.02546943059493,
+            1751.718850513827,
+            0.0
+          ],
+          "view_height": 17.98449185640322,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "13-Вид-1"
+      ],
+      "type": "original_axonometric",
+      "preview_pdf": "previews-2d/13.pdf",
+      "floor": null
+    },
+    {
+      "id": "14",
+      "title": "3D Вид С.В.",
+      "layout": "SHEET_14",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/14.dwg",
+      "source_sha256": "0e2fde6713a8cbe3166f340751c0816151dd2cdac9e30ee47ea399bbff9960ed",
+      "preview": "previews-2d/14.png",
+      "model_block": "S14__MODEL",
+      "model_offset_mm": [
+        14000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -76.78543796585001,
+          1746.059105483271,
+          0.0
+        ],
+        [
+          -56.97216801768506,
+          1759.065702503522,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 54,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "BE",
+          "source_id": 1,
+          "target_handle": "7D112",
+          "paper_center": [
+            208.6109022838249,
+            150.9544239538212,
+            0.0
+          ],
+          "paper_size": [
+            325.1885551099601,
+            246.298316708231
+          ],
+          "source_view_center": [
+            -66.91531754379082,
+            1750.984299012191,
+            0.0
+          ],
+          "view_height": 20.1000001811132,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "14-Вид-1"
+      ],
+      "type": "original_axonometric",
+      "preview_pdf": "previews-2d/14.pdf",
+      "floor": null
+    },
+    {
+      "id": "15",
+      "title": "3D Срез 1-го этажа",
+      "layout": "SHEET_15",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/15.dwg",
+      "source_sha256": "a32eac2d0571a593177603dfb0619c56e96def2addc7b73f2e320de271cabaf3",
+      "preview": "previews-2d/15.png",
+      "model_block": "S15__MODEL",
+      "model_offset_mm": [
+        15000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -35499.6159017035,
+          -23235.39264230663,
+          0.0
+        ],
+        [
+          36412.07256508699,
+          21853.96994664179,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 53,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "BE",
+          "source_id": 1,
+          "target_handle": "83942",
+          "paper_center": [
+            220.0601441393962,
+            173.485963258007,
+            0.0
+          ],
+          "paper_size": [
+            278.4912861288557,
+            256.7484752164469
+          ],
+          "source_view_center": [
+            669.140297688977,
+            1033.932822087899,
+            0.0
+          ],
+          "view_height": 16688.65088906905,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "15-Вид-1"
+      ],
+      "type": "original_axonometric",
+      "preview_pdf": "previews-2d/15.pdf",
+      "floor": 1
+    },
+    {
+      "id": "16",
+      "title": "3D Срез 2-го этажа",
+      "layout": "SHEET_16",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/16.dwg",
+      "source_sha256": "40c0e20d9b27af75a40bfe8417c964a54e31be465dec25e9f9c2ea8dcd95a487",
+      "preview": "previews-2d/16.png",
+      "model_block": "S16__MODEL",
+      "model_offset_mm": [
+        16000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -35499.61590170351,
+          -23319.03373027965,
+          0.0
+        ],
+        [
+          36412.07256508698,
+          24121.07980062419,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 53,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "BE",
+          "source_id": 1,
+          "target_handle": "89DC6",
+          "paper_center": [
+            219.8708654002075,
+            173.3729684040883,
+            0.0
+          ],
+          "paper_size": [
+            290.2727818845322,
+            263.5505249624431
+          ],
+          "source_view_center": [
+            669.1402976889794,
+            1033.932822087899,
+            0.0
+          ],
+          "view_height": 17130.7841225588,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "16-Вид-1"
+      ],
+      "type": "original_axonometric",
+      "preview_pdf": "previews-2d/16.pdf",
+      "floor": 2
+    },
+    {
+      "id": "17",
+      "title": "План фундамента",
+      "layout": "SHEET_17",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/17.dwg",
+      "source_sha256": "865016b6a3a9edf332e8e1ce92ca8f17c83120a93a07ffef9331634bc0c16192",
+      "preview": "previews-2d/17.png",
+      "model_block": "S17__MODEL",
+      "model_offset_mm": [
+        17000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -4499.324970925131,
+          -6165.32007257053,
+          0.0
+        ],
+        [
+          5778.728657439129,
+          9434.679927429492,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 230,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "F2",
+          "source_id": 1,
+          "target_handle": "8A7DB",
+          "paper_center": [
+            122.5813865435296,
+            166.3162610554077,
+            0.0
+          ],
+          "paper_size": [
+            158.8796714056953,
+            240.0000000000004
+          ],
+          "source_view_center": [
+            615.1393367540338,
+            1634.679927429481,
+            0.0
+          ],
+          "view_height": 15600.00000000002,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "17-Вид-1"
+      ],
+      "type": "plan_scheme",
+      "preview_pdf": "previews-2d/17.pdf",
+      "floor": null
+    },
+    {
+      "id": "18",
+      "title": "План закладных элементов",
+      "layout": "SHEET_18",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/18.dwg",
+      "source_sha256": "8c6db5e39b87be77fb5cd1b55ded28494faee2dd46cce8e171b668d5cff96c72",
+      "preview": "previews-2d/18.png",
+      "model_block": "S18__MODEL",
+      "model_offset_mm": [
+        18000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -4011.627356692671,
+          -6165.32007257053,
+          0.0
+        ],
+        [
+          5388.372643307355,
+          9434.679927429492,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 261,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "F2",
+          "source_id": 1,
+          "target_handle": "8AC28",
+          "paper_center": [
+            127.2472960254672,
+            163.7294055083918,
+            0.0
+          ],
+          "paper_size": [
+            144.6153846153849,
+            240.0000000000004
+          ],
+          "source_view_center": [
+            688.3726433073417,
+            1634.679927429481,
+            0.0
+          ],
+          "view_height": 15600.00000000002,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "18-Вид-1"
+      ],
+      "type": "plan_scheme",
+      "preview_pdf": "previews-2d/18.pdf",
+      "floor": null
+    },
+    {
+      "id": "19",
+      "title": "Схема устройства фундамента",
+      "layout": "SHEET_19",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/19.dwg",
+      "source_sha256": "148cfd40b40126ef897da3d8b0b4b31b37f4702cedb54e345c9c157b2160b367",
+      "preview": "previews-2d/19.png",
+      "model_block": "S19__MODEL",
+      "model_offset_mm": [
+        19000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          1857.511606335385,
+          1389.2146982847812,
+          0.0
+        ],
+        [
+          11021.57451425722,
+          3992.244016167639,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 64,
+      "source_model_entities": 5,
+      "viewports": [
+        {
+          "source_handle": "D2",
+          "source_id": 1,
+          "target_handle": "8B3AC",
+          "paper_center": [
+            155.3804938927938,
+            194.5578969880532,
+            0.0
+          ],
+          "paper_size": [
+            233.1027483165392,
+            174.7443082911767
+          ],
+          "source_view_center": [
+            3594.868156209429,
+            2699.269510042276,
+            0.0
+          ],
+          "view_height": 2621.164624367651,
+          "twist": 0.0
+        },
+        {
+          "source_handle": "D7",
+          "source_id": 3,
+          "target_handle": "8B3AD",
+          "paper_center": [
+            113.2448164286683,
+            60.75352096022411,
+            0.0
+          ],
+          "paper_size": [
+            122.577508720356,
+            81.02800463402332
+          ],
+          "source_view_center": [
+            6225.696831370036,
+            3523.607238363498,
+            0.0
+          ],
+          "view_height": 972.3360556082797,
+          "twist": 0.0
+        },
+        {
+          "source_handle": "D9",
+          "source_id": 4,
+          "target_handle": "8B3AE",
+          "paper_center": [
+            345.5612513403836,
+            246.6772622425934,
+            0.0
+          ],
+          "paper_size": [
+            107.8487952376644,
+            69.74080691738217
+          ],
+          "source_view_center": [
+            7608.25465511816,
+            3573.916469046731,
+            0.0
+          ],
+          "view_height": 697.4080691738218,
+          "twist": 0.0
+        },
+        {
+          "source_handle": "DB",
+          "source_id": 5,
+          "target_handle": "8B3AF",
+          "paper_center": [
+            344.545313716729,
+            162.7066201188142,
+            0.0
+          ],
+          "paper_size": [
+            132.1565729901282,
+            67.63138704360867
+          ],
+          "source_view_center": [
+            8940.438069247251,
+            3581.816367993662,
+            0.0
+          ],
+          "view_height": 676.3138704360867,
+          "twist": 0.0
+        },
+        {
+          "source_handle": "DD",
+          "source_id": 6,
+          "target_handle": "8B3B0",
+          "paper_center": [
+            341.992062863945,
+            96.13228863207146,
+            0.0
+          ],
+          "paper_size": [
+            148.9964452014723,
+            38.91617321467971
+          ],
+          "source_view_center": [
+            10495.19960540672,
+            3789.440889783091,
+            0.0
+          ],
+          "view_height": 389.1617321467971,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "19-Вид-1",
+        "19-Вид-2",
+        "19-Вид-3",
+        "19-Вид-4",
+        "19-Вид-5"
+      ],
+      "type": "plan_scheme",
+      "preview_pdf": "previews-2d/19.pdf",
+      "floor": null
+    },
+    {
+      "id": "20",
+      "title": "Перекрытие фундамента",
+      "layout": "SHEET_20",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/20.dwg",
+      "source_sha256": "382b90ca10970c21e024ed9ccd58303a2323389297d7afb9b471e3ed87e0753a",
+      "preview": "previews-2d/20.png",
+      "model_block": "S20__MODEL",
+      "model_offset_mm": [
+        20000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -4488.305205102879,
+          -5747.687127912622,
+          0.0
+        ],
+        [
+          13226.238000163186,
+          44077.68747479255,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 114,
+      "source_model_entities": 4,
+      "viewports": [
+        {
+          "source_handle": "101",
+          "source_id": 1,
+          "target_handle": "8C179",
+          "paper_center": [
+            123.3125476276188,
+            145.8102325988283,
+            0.0
+          ],
+          "paper_size": [
+            158.5317771063659,
+            228.5306065735128
+          ],
+          "source_view_center": [
+            614.8525378480824,
+            1679.557585726543,
+            0.0
+          ],
+          "view_height": 14854.48942727833,
+          "twist": 0.0
+        },
+        {
+          "source_handle": "106",
+          "source_id": 3,
+          "target_handle": "8C17A",
+          "paper_center": [
+            258.7779642194188,
+            98.60656043364295,
+            0.0
+          ],
+          "paper_size": [
+            64.24822626616564,
+            69.41849194533471
+          ],
+          "source_view_center": [
+            7694.582081789945,
+            2491.626912858713,
+            0.0
+          ],
+          "view_height": 3470.924597266735,
+          "twist": 0.0
+        },
+        {
+          "source_handle": "108",
+          "source_id": 4,
+          "target_handle": "8C17B",
+          "paper_center": [
+            357.386736964959,
+            112.2627366881992,
+            0.0
+          ],
+          "paper_size": [
+            125.1926973317362,
+            43.07737765898131
+          ],
+          "source_view_center": [
+            10051.9439224345,
+            43876.90996149766,
+            0.0
+          ],
+          "view_height": 430.7737765898131,
+          "twist": 0.0
+        },
+        {
+          "source_handle": "10A",
+          "source_id": 5,
+          "target_handle": "8C17C",
+          "paper_center": [
+            311.955737699469,
+            201.8840192664652,
+            0.0
+          ],
+          "paper_size": [
+            119.4850060985846,
+            113.9957004546476
+          ],
+          "source_view_center": [
+            12111.7274822762,
+            2772.251715897904,
+            0.0
+          ],
+          "view_height": 2279.914009092952,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "20-Вид-1",
+        "20-Вид-2",
+        "20-Вид-3",
+        "20-Вид-4"
+      ],
+      "type": "plan_scheme",
+      "preview_pdf": "previews-2d/20.pdf",
+      "floor": null
+    },
+    {
+      "id": "21",
+      "title": "Кладочный план 1-го этажа",
+      "layout": "SHEET_21",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/21.dwg",
+      "source_sha256": "97a8db037a83c4af7df436c316320065efadef2cfdf48601063b77d7eb8cb301",
+      "preview": "previews-2d/21.png",
+      "model_block": "S21__MODEL",
+      "model_offset_mm": [
+        21000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -6270.846912273179,
+          -6230.733973082113,
+          -0.0
+        ],
+        [
+          7428.076969470927,
+          10108.58333717668,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 139,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "F5",
+          "source_id": 1,
+          "target_handle": "8CD01",
+          "paper_center": [
+            136.2271632690675,
+            141.8240381682623,
+            0.0
+          ],
+          "paper_size": [
+            922.6762772034105,
+            918.7025045351688
+          ],
+          "source_view_center": [
+            1018.31624498507,
+            1057.410933937552,
+            0.0
+          ],
+          "view_height": 59715.66279478597,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "21-Вид-1"
+      ],
+      "type": "plan_scheme",
+      "preview_pdf": "previews-2d/21.pdf",
+      "floor": 1
+    },
+    {
+      "id": "22",
+      "title": "Кладочный план 2-го этажа",
+      "layout": "SHEET_22",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/22.dwg",
+      "source_sha256": "c4819edf57b083d858ddd7e77e85b4b5d8460ebd53a23e310b17d472d4a6c013",
+      "preview": "previews-2d/22.png",
+      "model_block": "S22__MODEL",
+      "model_offset_mm": [
+        22000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -6270.846912273179,
+          -6230.733973082113,
+          -0.0
+        ],
+        [
+          7428.076969470927,
+          10108.58333717668,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 139,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "F5",
+          "source_id": 1,
+          "target_handle": "8D9CE",
+          "paper_center": [
+            110.3181235889527,
+            136.1698017570592,
+            0.0
+          ],
+          "paper_size": [
+            986.2731640658966,
+            990.9877699791417
+          ],
+          "source_view_center": [
+            -669.0148194036123,
+            797.3851347270962,
+            0.0
+          ],
+          "view_height": 64414.20504864421,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "22-Вид-1"
+      ],
+      "type": "plan_scheme",
+      "preview_pdf": "previews-2d/22.pdf",
+      "floor": 2
+    },
+    {
+      "id": "23",
+      "title": "Схема фасада 1 - 3",
+      "layout": "SHEET_23",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/23.dwg",
+      "source_sha256": "5e340437ffd5e88e5ede1723775449c1eb9dfa1886859e3badcf9c4c9b97e8d6",
+      "preview": "previews-2d/23.png",
+      "model_block": "S23__MODEL",
+      "model_offset_mm": [
+        23000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -10942.67139618976,
+          -1391.839586831995,
+          -0.0
+        ],
+        [
+          13464.466511658815,
+          6792.651901805939,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 249,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "BE",
+          "source_id": 1,
+          "target_handle": "8E198",
+          "paper_center": [
+            216.9867900880679,
+            153.8759337916251,
+            0.0
+          ],
+          "paper_size": [
+            375.4944293515214,
+            127.1485870046862
+          ],
+          "source_view_center": [
+            1260.897557734372,
+            2740.489490820306,
+            0.0
+          ],
+          "view_height": 8264.6581553046,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "23-Вид-1"
+      ],
+      "type": "elevation",
+      "preview_pdf": "previews-2d/23.pdf",
+      "floor": null
+    },
+    {
+      "id": "24",
+      "title": "Схема фасада 3 - 1",
+      "layout": "SHEET_24",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/24.dwg",
+      "source_sha256": "795d94cca23c1f512bb35d80d371eeeac559f0177b44598d939f716ce6780a9f",
+      "preview": "previews-2d/24.png",
+      "model_block": "S24__MODEL",
+      "model_offset_mm": [
+        24000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -13464.46651165887,
+          -1391.839586831995,
+          0.0
+        ],
+        [
+          10942.671396190115,
+          6792.651901805939,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 249,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "BE",
+          "source_id": 1,
+          "target_handle": "8E9C9",
+          "paper_center": [
+            225.4679692081364,
+            169.2535970474031,
+            0.0
+          ],
+          "paper_size": [
+            426.8283771452054,
+            285.4527332384602
+          ],
+          "source_view_center": [
+            -687.2815990110286,
+            3719.409933441666,
+            0.0
+          ],
+          "view_height": 18554.42766049991,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "24-Вид-1"
+      ],
+      "type": "elevation",
+      "preview_pdf": "previews-2d/24.pdf",
+      "floor": null
+    },
+    {
+      "id": "25",
+      "title": "Схема фасада А - В",
+      "layout": "SHEET_25",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/25.dwg",
+      "source_sha256": "0a7745e9d081e1b9d4858e241223817cdeae875369bf5529bf5704d691598c17",
+      "preview": "previews-2d/25.png",
+      "model_block": "S25__MODEL",
+      "model_offset_mm": [
+        25000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -11978.28219484913,
+          -1391.839586831997,
+          -0.0
+        ],
+        [
+          13281.444524302797,
+          6792.651901805939,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 256,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "BE",
+          "source_id": 1,
+          "target_handle": "8F212",
+          "paper_center": [
+            217.3939614197672,
+            169.1587261633283,
+            0.0
+          ],
+          "paper_size": [
+            388.6111802946452,
+            283.1674644387169
+          ],
+          "source_view_center": [
+            651.5811647268371,
+            3598.416660148151,
+            0.0
+          ],
+          "view_height": 18405.8851885166,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "25-Вид-1"
+      ],
+      "type": "elevation",
+      "preview_pdf": "previews-2d/25.pdf",
+      "floor": null
+    },
+    {
+      "id": "26",
+      "title": "Схема фасада В - А",
+      "layout": "SHEET_26",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/26.dwg",
+      "source_sha256": "f09d653ce5c9a9eeaf1a559e0d604882de95f8c1e033acae3f0249ac191264a0",
+      "preview": "previews-2d/26.png",
+      "model_block": "S26__MODEL",
+      "model_offset_mm": [
+        26000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -13281.44452430275,
+          -1391.839586831997,
+          0.0
+        ],
+        [
+          11511.21830671749,
+          6792.651901805939,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 256,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "BE",
+          "source_id": 1,
+          "target_handle": "8FA77",
+          "paper_center": [
+            216.8357064961657,
+            172.6655188448294,
+            0.0
+          ],
+          "paper_size": [
+            381.4255820156969,
+            276.9255723620565
+          ],
+          "source_view_center": [
+            -885.1131087926492,
+            3753.277670069122,
+            0.0
+          ],
+          "view_height": 18000.16220353367,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "26-Вид-1"
+      ],
+      "type": "elevation",
+      "preview_pdf": "previews-2d/26.pdf",
+      "floor": null
+    },
+    {
+      "id": "27",
+      "title": "Узлы и соединения ограждающих конструкций",
+      "layout": "SHEET_27",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/27.dwg",
+      "source_sha256": "8e123844b14e95f572398f620bc6b33f1aa3f8c5008c48b48dca36373fcae026",
+      "preview": "previews-2d/27.png",
+      "model_block": "S27__MODEL",
+      "model_offset_mm": [
+        27000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          2835.38848806105,
+          2780.0377804479385,
+          0.0
+        ],
+        [
+          14849.773303922448,
+          3938.542968936777,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 238,
+      "source_model_entities": 10,
+      "viewports": [
+        {
+          "source_handle": "E3",
+          "source_id": 1,
+          "target_handle": "906E4",
+          "paper_center": [
+            175.049957278712,
+            250.1629004672153,
+            0.0
+          ],
+          "paper_size": [
+            120.5535797797453,
+            80.03662226725227
+          ],
+          "source_view_center": [
+            3329.18621186966,
+            3199.91980423226,
+            0.0
+          ],
+          "view_height": 800.3662226725227,
+          "twist": 0.0
+        },
+        {
+          "source_handle": "E8",
+          "source_id": 3,
+          "target_handle": "906E5",
+          "paper_center": [
+            359.4065497411734,
+            258.1228622956406,
+            0.0
+          ],
+          "paper_size": [
+            120.2914835780312,
+            61.13656068692269
+          ],
+          "source_view_center": [
+            4653.703012236574,
+            3209.357296434833,
+            0.0
+          ],
+          "view_height": 611.3656068692269,
+          "twist": 0.0
+        },
+        {
+          "source_handle": "EA",
+          "source_id": 4,
+          "target_handle": "906E6",
+          "paper_center": [
+            68.34035896831104,
+            249.6097143798823,
+            0.0
+          ],
+          "paper_size": [
+            113.7762743710803,
+            78.24834739474862
+          ],
+          "source_view_center": [
+            5937.818076353213,
+            3506.910606963036,
+            0.0
+          ],
+          "view_height": 782.4834739474861,
+          "twist": 0.0
+        },
+        {
+          "source_handle": "EC",
+          "source_id": 5,
+          "target_handle": "906E7",
+          "paper_center": [
+            161.8898645067871,
+            91.54901915851394,
+            0.0
+          ],
+          "paper_size": [
+            91.22984310813318,
+            54.1218757109305
+          ],
+          "source_view_center": [
+            7054.078506857413,
+            3482.542965382127,
+            0.0
+          ],
+          "view_height": 541.2187571093051,
+          "twist": 0.0
+        },
+        {
+          "source_handle": "EE",
+          "source_id": 6,
+          "target_handle": "906E8",
+          "paper_center": [
+            168.1560361604736,
+            171.5365086508778,
+            0.0
+          ],
+          "paper_size": [
+            101.9466118645381,
+            82.80286959300301
+          ],
+          "source_view_center": [
+            8121.907393585308,
+            3469.137995971764,
+            0.0
+          ],
+          "view_height": 828.0286959300302,
+          "twist": 0.0
+        },
+        {
+          "source_handle": "F0",
+          "source_id": 7,
+          "target_handle": "906E9",
+          "paper_center": [
+            68.78831006711324,
+            172.5845482658514,
+            0.0
+          ],
+          "paper_size": [
+            115.9221765686848,
+            78.57927390152896
+          ],
+          "source_view_center": [
+            9327.173512320107,
+            3560.255974429132,
+            0.0
+          ],
+          "view_height": 785.7927390152896,
+          "twist": 0.0
+        },
+        {
+          "source_handle": "F2",
+          "source_id": 8,
+          "target_handle": "906EA",
+          "paper_center": [
+            274.1744622446932,
+            252.7207917216337,
+            0.0
+          ],
+          "paper_size": [
+            113.216876552579,
+            70.05192341759036
+          ],
+          "source_view_center": [
+            10925.73628413674,
+            3234.462396594176,
+            0.0
+          ],
+          "view_height": 1050.778851263855,
+          "twist": 0.0
+        },
+        {
+          "source_handle": "F4",
+          "source_id": 9,
+          "target_handle": "906EB",
+          "paper_center": [
+            67.10164966982497,
+            89.8739795442023,
+            0.0
+          ],
+          "paper_size": [
+            92.40372622580657,
+            55.47195493955255
+          ],
+          "source_view_center": [
+            12329.28521563592,
+            3471.051124628631,
+            0.0
+          ],
+          "view_height": 554.7195493955255,
+          "twist": 0.0
+        },
+        {
+          "source_handle": "F6",
+          "source_id": 10,
+          "target_handle": "906EC",
+          "paper_center": [
+            275.2440217701788,
+            188.4479201507678,
+            0.0
+          ],
+          "paper_size": [
+            93.72432292035977,
+            47.19271077519793
+          ],
+          "source_view_center": [
+            13353.64978428711,
+            3647.436116822925,
+            0.0
+          ],
+          "view_height": 471.9271077519793,
+          "twist": 0.0
+        },
+        {
+          "source_handle": "F8",
+          "source_id": 11,
+          "target_handle": "906ED",
+          "paper_center": [
+            364.1440930790268,
+            193.4986736198939,
+            0.0
+          ],
+          "paper_size": [
+            93.82355818272643,
+            36.47469760881349
+          ],
+          "source_view_center": [
+            14385.21274798527,
+            3203.88634263834,
+            0.0
+          ],
+          "view_height": 364.7469760881349,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "27-Вид-1",
+        "27-Вид-2",
+        "27-Вид-3",
+        "27-Вид-4",
+        "27-Вид-5",
+        "27-Вид-6",
+        "27-Вид-7",
+        "27-Вид-8",
+        "27-Вид-9",
+        "27-Вид-10"
+      ],
+      "type": "details",
+      "preview_pdf": "previews-2d/27.pdf",
+      "floor": null
+    },
+    {
+      "id": "28",
+      "title": "Перекрытие 1-го этажа",
+      "layout": "SHEET_28",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/28.dwg",
+      "source_sha256": "cf3106a3e688c10e170aa9eca0b93cc11ac6d4ba1c61987fe75427cc2efef414",
+      "preview": "previews-2d/28.png",
+      "model_block": "S28__MODEL",
+      "model_offset_mm": [
+        28000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -4491.70012914118,
+          -5265.320072570552,
+          0.0
+        ],
+        [
+          36297.31398219291,
+          44077.68747479255,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 118,
+      "source_model_entities": 3,
+      "viewports": [
+        {
+          "source_handle": "FD",
+          "source_id": 1,
+          "target_handle": "91F9C",
+          "paper_center": [
+            105.6115820843574,
+            134.5354405064953,
+            0.0
+          ],
+          "paper_size": [
+            986.2731640658966,
+            990.9877699791417
+          ],
+          "source_view_center": [
+            -669.0148194036123,
+            797.3851347270962,
+            0.0
+          ],
+          "view_height": 64414.20504864421,
+          "twist": 0.0
+        },
+        {
+          "source_handle": "102",
+          "source_id": 3,
+          "target_handle": "91F9D",
+          "paper_center": [
+            360.4120139053225,
+            109.2824572008135,
+            0.0
+          ],
+          "paper_size": [
+            125.1926973317362,
+            43.07737765898131
+          ],
+          "source_view_center": [
+            32136.01919672844,
+            43876.90996149766,
+            0.0
+          ],
+          "view_height": 430.7737765898131,
+          "twist": 0.0
+        },
+        {
+          "source_handle": "104",
+          "source_id": 4,
+          "target_handle": "91F9E",
+          "paper_center": [
+            261.3388824347555,
+            97.18312081426073,
+            0.0
+          ],
+          "paper_size": [
+            64.24822626616564,
+            69.41849194533471
+          ],
+          "source_view_center": [
+            34689.4294713721,
+            2491.626912858713,
+            0.0
+          ],
+          "view_height": 3470.924597266735,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "28-Вид-1",
+        "28-Вид-2",
+        "28-Вид-3"
+      ],
+      "type": "plan_scheme",
+      "preview_pdf": "previews-2d/28.pdf",
+      "floor": 1
+    },
+    {
+      "id": "29",
+      "title": "План армирующего пояса",
+      "layout": "SHEET_29",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/29.dwg",
+      "source_sha256": "6419fc9c4bd0568afbb654b7c1e54a5b44173e34e65ceb9b9275d5068278f8e1",
+      "preview": "previews-2d/29.png",
+      "model_block": "S29__MODEL",
+      "model_offset_mm": [
+        29000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -4523.090601706595,
+          -6165.32007257053,
+          0.0
+        ],
+        [
+          5779.510067386575,
+          9434.679927429492,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 49,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "BE",
+          "source_id": 1,
+          "target_handle": "92E85",
+          "paper_center": [
+            105.4277778149472,
+            135.0095630781302,
+            0.0
+          ],
+          "paper_size": [
+            986.2731640658966,
+            990.9877699791417
+          ],
+          "source_view_center": [
+            -669.0148194036123,
+            797.3851347270962,
+            0.0
+          ],
+          "view_height": 64414.20504864421,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "29-Вид-1"
+      ],
+      "type": "plan_scheme",
+      "preview_pdf": "previews-2d/29.pdf",
+      "floor": null
+    },
+    {
+      "id": "30",
+      "title": "3Д представление армирующего пояса",
+      "layout": "SHEET_30",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/30.dwg",
+      "source_sha256": "2535416164d304ce4d31452c5e7daa3779b5be4572e588e98456ef9dc40ef031",
+      "preview": "previews-2d/30.png",
+      "model_block": "S30__MODEL",
+      "model_offset_mm": [
+        30000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -9137.978106398294,
+          -5489.431961794663,
+          0.0
+        ],
+        [
+          5675.908959459916,
+          8574.721644685444,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 53,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "BE",
+          "source_id": 1,
+          "target_handle": "9DEE4",
+          "paper_center": [
+            214.333373413011,
+            168.4235832181365,
+            0.0
+          ],
+          "paper_size": [
+            279.6226569787549,
+            282.6188553459957
+          ],
+          "source_view_center": [
+            -1605.876673199139,
+            2394.316263754606,
+            0.0
+          ],
+          "view_height": 18370.22559748972,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "30-Вид-1"
+      ],
+      "type": "original_axonometric",
+      "preview_pdf": "previews-2d/30.pdf",
+      "floor": null
+    },
+    {
+      "id": "31",
+      "title": "Перекрытие 2-го этажа",
+      "layout": "SHEET_31",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/31.dwg",
+      "source_sha256": "5fb57c5f11f0b6007799feac28574dd2bbbd6c22ef8c304723a9586a5db75537",
+      "preview": "previews-2d/31.png",
+      "model_block": "S31__MODEL",
+      "model_offset_mm": [
+        31000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -5227.900117061985,
+          -6165.32007257053,
+          0.0
+        ],
+        [
+          6554.509777213623,
+          9434.679927429492,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 190,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "F2",
+          "source_id": 1,
+          "target_handle": "9F549",
+          "paper_center": [
+            103.7630324711815,
+            143.8657221148561,
+            0.0
+          ],
+          "paper_size": [
+            986.2731640658966,
+            990.9877699791417
+          ],
+          "source_view_center": [
+            -669.0148194036123,
+            797.3851347270962,
+            0.0
+          ],
+          "view_height": 64414.20504864421,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "31-Вид-1"
+      ],
+      "type": "plan_scheme",
+      "preview_pdf": "previews-2d/31.pdf",
+      "floor": 2
+    },
+    {
+      "id": "32",
+      "title": "Разрез по вентканалам",
+      "layout": "SHEET_32",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/32.dwg",
+      "source_sha256": "3f4aa4fa2288d806a8b0db21f8197f2e0fcaee321816e9e2e91a04c103886566",
+      "preview": "previews-2d/32.png",
+      "model_block": "S32__MODEL",
+      "model_offset_mm": [
+        32000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -1771.874735188769,
+          -337.7369709771415,
+          0.0
+        ],
+        [
+          14751.79926185418,
+          8254.999999999996,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 138,
+      "source_model_entities": 2,
+      "viewports": [
+        {
+          "source_handle": "C3",
+          "source_id": 1,
+          "target_handle": "9F8CF",
+          "paper_center": [
+            288.315710003995,
+            157.7117965736084,
+            0.0
+          ],
+          "paper_size": [
+            121.3576192757694,
+            148.2965228596102
+          ],
+          "source_view_center": [
+            2172.247891273734,
+            4642.661536441523,
+            0.0
+          ],
+          "view_height": 9639.27398587466,
+          "twist": 0.0
+        },
+        {
+          "source_handle": "C8",
+          "source_id": 3,
+          "target_handle": "9F8D0",
+          "paper_center": [
+            143.4198554445981,
+            157.6802318043832,
+            0.0
+          ],
+          "paper_size": [
+            120.7752271904608,
+            148.3289473078516
+          ],
+          "source_view_center": [
+            10826.60437816421,
+            4641.607741873676,
+            0.0
+          ],
+          "view_height": 9641.381575010355,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "32-Вид-1",
+        "32-Вид-2"
+      ],
+      "type": "section",
+      "preview_pdf": "previews-2d/32.pdf",
+      "floor": null
+    },
+    {
+      "id": "33",
+      "title": "Усиливающие конструкции кровли",
+      "layout": "SHEET_33",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/33.dwg",
+      "source_sha256": "5321a1133376914dfc40ae537f87b47c9986ed4c2ca00c0bd19b6c4132ae186d",
+      "preview": "previews-2d/33.png",
+      "model_block": "S33__MODEL",
+      "model_offset_mm": [
+        33000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -4661.627356692662,
+          -6165.32007257053,
+          0.0
+        ],
+        [
+          6038.372643307359,
+          9434.679927429492,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 124,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "BE",
+          "source_id": 1,
+          "target_handle": "A112F",
+          "paper_center": [
+            107.2310417677514,
+            146.2225963318628,
+            0.0
+          ],
+          "paper_size": [
+            986.2731640658966,
+            990.9877699791417
+          ],
+          "source_view_center": [
+            -669.0148194036123,
+            797.3851347270962,
+            0.0
+          ],
+          "view_height": 64414.20504864421,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "33-Вид-1"
+      ],
+      "type": "plan_scheme",
+      "preview_pdf": "previews-2d/33.pdf",
+      "floor": null
+    },
+    {
+      "id": "34",
+      "title": "3D представление Усиливающих конструкций кровли",
+      "layout": "SHEET_34",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/34.dwg",
+      "source_sha256": "f63deea3b897113f7e6120d3f752a05f96b7ee49572eb349b8db3a2ae808ad24",
+      "preview": "previews-2d/34.png",
+      "model_block": "S34__MODEL",
+      "model_offset_mm": [
+        34000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -9137.978106398297,
+          -5489.431961794658,
+          0.0
+        ],
+        [
+          6595.147775002452,
+          9391.218225613175,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 54,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "BE",
+          "source_id": 1,
+          "target_handle": "A3AAE",
+          "paper_center": [
+            214.6426018163365,
+            168.5947339528623,
+            0.0
+          ],
+          "paper_size": [
+            286.1062822339419,
+            286.3621781324026
+          ],
+          "source_view_center": [
+            -1642.646225820854,
+            2415.545174858736,
+            0.0
+          ],
+          "view_height": 18613.54157860617,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "34-Вид-1"
+      ],
+      "type": "original_axonometric",
+      "preview_pdf": "previews-2d/34.pdf",
+      "floor": null
+    },
+    {
+      "id": "35",
+      "title": "Стропильная система кровли",
+      "layout": "SHEET_35",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/35.dwg",
+      "source_sha256": "55153d7fa994cb36cd114adad9c2a8558cbffae110e727b9ee311e8d6cc444a0",
+      "preview": "previews-2d/35.png",
+      "model_block": "S35__MODEL",
+      "model_offset_mm": [
+        35000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -5227.900117061985,
+          -6165.32007257053,
+          0.0
+        ],
+        [
+          6554.509777213623,
+          9620.190157738687,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 297,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "BE",
+          "source_id": 1,
+          "target_handle": "A5B73",
+          "paper_center": [
+            99.81390254076621,
+            131.8236210324831,
+            0.0
+          ],
+          "paper_size": [
+            986.2731640658966,
+            990.9877699791417
+          ],
+          "source_view_center": [
+            -669.0148194036123,
+            797.3851347270962,
+            0.0
+          ],
+          "view_height": 64414.20504864421,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "35-Вид-1"
+      ],
+      "type": "plan_scheme",
+      "preview_pdf": "previews-2d/35.pdf",
+      "floor": null
+    },
+    {
+      "id": "36",
+      "title": "ЗD представление стропильной системы",
+      "layout": "SHEET_36",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/36.dwg",
+      "source_sha256": "09de564b532c8eb265cc365b5c3ef6ddf74c5e0f4c88239944cecd217bf8b165",
+      "preview": "previews-2d/36.png",
+      "model_block": "S36__MODEL",
+      "model_offset_mm": [
+        36000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          -10057.2169219408,
+          -5489.431961794661,
+          0.0
+        ],
+        [
+          6595.147775002456,
+          9391.476114223273,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 52,
+      "source_model_entities": 1,
+      "viewports": [
+        {
+          "source_handle": "BE",
+          "source_id": 1,
+          "target_handle": "A88EB",
+          "paper_center": [
+            213.2708867307403,
+            168.9024961805071,
+            0.0
+          ],
+          "paper_size": [
+            286.490897618558,
+            286.5842359282452
+          ],
+          "source_view_center": [
+            -1642.646225820856,
+            2415.545174858736,
+            0.0
+          ],
+          "view_height": 18627.97533533594,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "36-Вид-1"
+      ],
+      "type": "original_axonometric",
+      "preview_pdf": "previews-2d/36.pdf",
+      "floor": null
+    },
+    {
+      "id": "37",
+      "title": "Узлы и соединения кровли",
+      "layout": "SHEET_37",
+      "status": "original",
+      "source": "/Users/user/Downloads/вилея.dwg/37.dwg",
+      "source_sha256": "fa76369dcd0c5d8ba2b54067ded48e8bf4021d4b580da11c1f557a7cd3f85c14",
+      "preview": "previews-2d/37.png",
+      "model_block": "S37__MODEL",
+      "model_offset_mm": [
+        37000000.0,
+        0.0
+      ],
+      "source_model_bounds_mm": [
+        [
+          1532.391492547296,
+          1269.6220205892391,
+          0.0
+        ],
+        [
+          10194.704797433753,
+          4612.777727941527,
+          0.0
+        ]
+      ],
+      "paper_bounds_mm": [
+        [
+          0.0,
+          3.126388037344441e-13,
+          0.0
+        ],
+        [
+          419.9999999999999,
+          297.00000000000034,
+          0.0
+        ]
+      ],
+      "source_paper_entities": 92,
+      "source_model_entities": 3,
+      "viewports": [
+        {
+          "source_handle": "C7",
+          "source_id": 1,
+          "target_handle": "A903F",
+          "paper_center": [
+            119.5626649076226,
+            115.0024911756902,
+            0.0
+          ],
+          "paper_size": [
+            154.443428088001,
+            61.84668923515799
+          ],
+          "source_view_center": [
+            2617.546829143277,
+            3354.640162030292,
+            0.0
+          ],
+          "view_height": 927.7003385273699,
+          "twist": 0.0
+        },
+        {
+          "source_handle": "CC",
+          "source_id": 3,
+          "target_handle": "A9040",
+          "paper_center": [
+            309.8138650984268,
+            114.5330275869747,
+            0.0
+          ],
+          "paper_size": [
+            138.2928377174504,
+            68.97779682743467
+          ],
+          "source_view_center": [
+            5020.508079260338,
+            4142.509345238067,
+            0.0
+          ],
+          "view_height": 1034.66695241152,
+          "twist": 0.0
+        },
+        {
+          "source_handle": "CE",
+          "source_id": 4,
+          "target_handle": "A9041",
+          "paper_center": [
+            227.7353796497863,
+            220.5119462903855,
+            0.0
+          ],
+          "paper_size": [
+            261.9782092992127,
+            132.6329205735649
+          ],
+          "source_view_center": [
+            8415.508245834131,
+            2195.533928466665,
+            0.0
+          ],
+          "view_height": 1989.493808603473,
+          "twist": 0.0
+        }
+      ],
+      "xref_sources": [
+        "37-Вид-1",
+        "37-Вид-2",
+        "37-Вид-3"
+      ],
+      "type": "details",
+      "preview_pdf": "previews-2d/37.pdf",
+      "floor": null
+    }
+  ],
+  "proposals": [
+    {
+      "id": "PROPOSED",
+      "title": "Предложение террасы/крыльца — не для монтажа",
+      "layout": "PROPOSED",
+      "status": "proposed_not_approved",
+      "preview": "previews-2d/PROPOSED.png",
+      "source": "/Users/user/personal/house-vileya/terrace-option/cad-layout.dxf",
+      "source_sha256": "c19f74dfd56e7eb280d67ef20cf767623b7ce9c72691ee1514d60f224fa4d0e9",
+      "warning": "Геометрический эскиз. Весовые расчеты других вариантов не проверяют эту CAD-схему."
+    }
+  ],
+  "registry": "2d-work/dwg-registry.json",
+  "source_inventory": "2d-work/source-files.json",
+  "assets": "2d-work/assets",
+  "limitations": [
+    "LibreDWG conversion, not a native Autodesk round-trip guarantee.",
+    "Source dummy 12x9 viewports replaced; meaningful source viewport id=1 renumbered to >=2.",
+    "Original geometry retained, no as-built structural edits applied.",
+    "Raster images remain referenced local files; decoration may not render in previews.",
+    "PNG/PDF are monochrome previews; original DXF entity colors remain editable.",
+    "GOST font substitution and MTEXT formatting produce missing visual spaces and black areas over some room-area labels/signatures in previews; text remains in DXF, room schedules readable.",
+    "Recovered LINE application EED not re-created; entity count and geometry checks do not guarantee native application custom-object equivalence.",
+    "PCP copied unchanged as assets, not automatically applied to printer configuration.",
+    "Modelspace sheet blocks are spaced by 1,000,000 mm for viewport isolation; local geometry inside each block is unshifted. No artificial sheet views are counted as separate sheets."
+  ],
+  "user_reported_as_built": {
+    "status": "user report, not survey",
+    "lower_slab_mm": 200,
+    "fill_PGS_mm": 400,
+    "EPS_mm": 100,
+    "strip": "project except longitudinal Ø12 instead of Ø16"
+  },
+  "structural_status": "Исходные монолит и перекрытия/крыша сохранены. ПК и открытые площадки — предложение, не утвержденная замена. На21 четыре опоры террасы и три крыльца, факт возведения неизвестен.",
+  "verification": {
+    "file": "2d-work/verification.json",
+    "passed": 15,
+    "total": 15,
+    "audit_errors": 0,
+    "audit_fixes": 0,
+    "source_sheet_count": 38,
+    "embedded_xref_edges": 57,
+    "original_dwg_count": 95,
+    "dxf_sha256": "8b590bb7642eca4bd1ec6e753d4076989ed1cbb37b8a07c64388c3b85133910a"
+  },
+  "recovered_geometry": {
+    "file": "2d-work/recovered-lines.json",
+    "LINE_counts": {
+      "15-Вид-1": 205,
+      "30-Вид-1": 27,
+      "36-Вид-1": 19
+    },
+    "method": "Exact LINE coordinates, block ownership, layer and basic graphic attributes from original LibreDWG JSON. Application EED not re-created for recovered entities."
+  },
+  "offline_2d_viewer": "2d-work/sheets.html"
+}

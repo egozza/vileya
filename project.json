@@ -1,0 +1,16 @@
+{
+  "name": "Вилея",
+  "project_code": "20-181Nh",
+  "private": true,
+  "units": "mm",
+  "snapshot_date": "2026-11-08",
+  "source_dwg_count": 95,
+  "source_sheet_count": 38,
+  "base_model": "model/house.json",
+  "sheets": "model/sheets.json",
+  "active_structural_alternative": null,
+  "next_goal": "Преимущественно сборное межэтажное перекрытие ради скорости монтажа, без крупных мокрых зон на критическом пути",
+  "lower_slab_decision": "monolith200 / XPS100 / fill400",
+  "soil_R_kPa": {"value": 250, "status": "assumed_scenario_not_site_measurement"},
+  "engineering_approval": false
+}

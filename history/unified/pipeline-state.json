@@ -1,0 +1,54 @@
+{
+  "started": 1794128423.419126,
+  "stages": {
+    "2d": {
+      "status": "exited",
+      "pid": 94237,
+      "started": 1794128423.4355898,
+      "log": "/Users/user/personal/house-vileya/unified/2d.log",
+      "exit_code": 124,
+      "finished": 1794131065.221175
+    },
+    "3d": {
+      "status": "exited",
+      "pid": 94238,
+      "started": 1794128423.435884,
+      "log": "/Users/user/personal/house-vileya/unified/3d.log",
+      "exit_code": 0,
+      "finished": 1794129494.241467
+    },
+    "integrate": {
+      "status": "exited",
+      "pid": 343,
+      "started": 1794131065.226182,
+      "log": "/Users/user/personal/house-vileya/unified/integrate.log",
+      "exit_code": 0,
+      "finished": 1794133034.0018811
+    },
+    "delivery": {
+      "files": {
+        "vileya-project.dxf": {
+          "exists": true,
+          "bytes": 274279018
+        },
+        "vileya-project.html": {
+          "exists": true,
+          "bytes": 36671371
+        },
+        "vileya-project.zip": {
+          "exists": true,
+          "bytes": 108735106
+        },
+        "integration-tests.json": {
+          "exists": true,
+          "bytes": 6492
+        },
+        "README.md": {
+          "exists": true,
+          "bytes": 12355
+        }
+      },
+      "status": "ready_for_parent_verification"
+    }
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "checks": [
+    "DXF foundation first inner face",
+    "DXF first-floor upper wall face",
+    "DXF first-floor lower wall face",
+    "fundamental length chain",
+    "wall length chain",
+    "lower width chain",
+    "upper width chain",
+    "lower central width",
+    "upper central width",
+    "stair area",
+    "lower bounds Н-А1",
+    "lower holes Н-А1",
+    "lower no overlap Н-А1",
+    "lower bounds Н-В1",
+    "lower holes Н-В1",
+    "lower no overlap Н-В1",
+    "lower bounds Н-А2",
+    "lower holes Н-А2",
+    "lower no overlap Н-А2",
+    "lower bounds Н-А3",
+    "lower holes Н-А3",
+    "lower no overlap Н-А3",
+    "lower bounds Н-А4",
+    "lower holes Н-А4",
+    "lower no overlap Н-А4",
+    "lower bounds Н-В4",
+    "lower holes Н-В4",
+    "lower no overlap Н-В4",
+    "lower bounds Н-А5",
+    "lower holes Н-А5",
+    "lower no overlap Н-А5",
+    "lower bounds Н-В5",
+    "lower holes Н-В5",
+    "lower no overlap Н-В5",
+    "lower bounds Н-А6",
+    "lower holes Н-А6",
+    "lower no overlap Н-А6",
+    "lower bounds Н-В6",
+    "lower holes Н-В6",
+    "lower no overlap Н-В6",
+    "lower bounds Н-Б1",
+    "lower holes Н-Б1",
+    "lower no overlap Н-Б1",
+    "lower bounds Н-Б2",
+    "lower holes Н-Б2",
+    "lower no overlap Н-Б2",
+    "upper bounds М-А1",
+    "upper holes М-А1",
+    "upper no overlap М-А1",
+    "no stair collision М-А1",
+    "upper bounds М-А2",
+    "upper holes М-А2",
+    "upper no overlap М-А2",
+    "no stair collision М-А2",
+    "upper bounds М-В2",
+    "upper holes М-В2",
+    "upper no overlap М-В2",
+    "no stair collision М-В2",
+    "upper bounds М-А3",
+    "upper holes М-А3",
+    "upper no overlap М-А3",
+    "no stair collision М-А3",
+    "upper bounds М-В3",
+    "upper holes М-В3",
+    "upper no overlap М-В3",
+    "no stair collision М-В3",
+    "upper bounds М-А4",
+    "upper holes М-А4",
+    "upper no overlap М-А4",
+    "no stair collision М-А4",
+    "upper bounds М-В4",
+    "upper holes М-В4",
+    "upper no overlap М-В4",
+    "no stair collision М-В4",
+    "upper bounds М-А5",
+    "upper holes М-А5",
+    "upper no overlap М-А5",
+    "no stair collision М-А5",
+    "upper bounds М-В5",
+    "upper holes М-В5",
+    "upper no overlap М-В5",
+    "no stair collision М-В5",
+    "upper bounds М-Б1",
+    "upper holes М-Б1",
+    "upper no overlap М-Б1",
+    "no stair collision М-Б1",
+    "lower outer bearing",
+    "upper outer asymmetric bearing",
+    "short bearing",
+    "lower opposing ends gap",
+    "upper opposing ends gap",
+    "reject PB22 symmetric on 250"
+  ],
+  "lower_plates": [
+    [
+      "Н-А1",
+      1605,
+      185,
+      2795,
+      3565,
+      "ПК34"
+    ],
+    [
+      "Н-В1",
+      1605,
+      5785,
+      2795,
+      9165,
+      "ПК34"
+    ],
+    [
+      "Н-А2",
+      2805,
+      185,
+      3995,
+      3565,
+      "ПК34"
+    ],
+    [
+      "Н-А3",
+      4005,
+      185,
+      5195,
+      3565,
+      "ПК34"
+    ],
+    [
+      "Н-А4",
+      5205,
+      185,
+      6395,
+      3565,
+      "ПК34"
+    ],
+    [
+      "Н-В4",
+      5205,
+      5785,
+      6395,
+      9165,
+      "ПК34"
+    ],
+    [
+      "Н-А5",
+      6405,
+      185,
+      7595,
+      3565,
+      "ПК34"
+    ],
+    [
+      "Н-В5",
+      6405,
+      5785,
+      7595,
+      9165,
+      "ПК34"
+    ],
+    [
+      "Н-А6",
+      7605,
+      185,
+      8795,
+      3565,
+      "ПК34"
+    ],
+    [
+      "Н-В6",
+      7605,
+      5785,
+      8795,
+      9165,
+      "ПК34"
+    ],
+    [
+      "Н-Б1",
+      6500,
+      3635,
+      7690,
+      5715,
+      "ПК21"
+    ],
+    [
+      "Н-Б2",
+      7700,
+      3635,
+      8890,
+      5715,
+      "ПК21"
+    ]
+  ],
+  "upper_plates": [
+    [
+      "М-А1",
+      2205,
+      130,
+      3395,
+      3610,
+      "ПК35"
+    ],
+    [
+      "М-А2",
+      3405,
+      130,
+      4595,
+      3610,
+      "ПК35"
+    ],
+    [
+      "М-В2",
+      3405,
+      5740,
+      4595,
+      9220,
+      "ПК35"
+    ],
+    [
+      "М-А3",
+      4605,
+      130,
+      5795,
+      3610,
+      "ПК35"
+    ],
+    [
+      "М-В3",
+      4605,
+      5740,
+      5795,
+      9220,
+      "ПК35"
+    ],
+    [
+      "М-А4",
+      5805,
+      130,
+      6995,
+      3610,
+      "ПК35"
+    ],
+    [
+      "М-В4",
+      5805,
+      5740,
+      6995,
+      9220,
+      "ПК35"
+    ],
+    [
+      "М-А5",
+      7005,
+      130,
+      8195,
+      3610,
+      "ПК35"
+    ],
+    [
+      "М-В5",
+      7005,
+      5740,
+      8195,
+      9220,
+      "ПК35"
+    ],
+    [
+      "М-Б1",
+      3400,
+      3635,
+      4590,
+      5715,
+      "ПК21"
+    ]
+  ],
+  "loads": {
+    "density_scenario_kg_m3": 550,
+    "wall_two_storeys_inner_kN_m": 7.4836997812499995,
+    "wall_two_storeys_outer_kN_m": 11.97391965,
+    "partition_kN_m": 2.2248837187499997,
+    "floor_total_kPa": 5.95,
+    "floor_ULS_kPa": 7.095000000000001,
+    "inner_tributary_m": 2.6525,
+    "inner_foundation_line_kN_m": 48.64244978125,
+    "outer_foundation_line_kN_m": 38.93441965,
+    "inner_ULS_kN_m": 58.210844759375,
+    "outer_ULS_kN_m": 45.861111615000006,
+    "inner_gross_contact_250_MPa": 0.2328433790375,
+    "inner_end_strip_115_MPa": 0.5061812587771739,
+    "outer_gross_contact_300_MPa": 0.15287037205,
+    "outer_end_strip_115_MPa": 0.39879227491304353,
+    "partition_longitudinal_extra_moment_kNm": 3.102489101610937,
+    "transverse_wall_two_storeys_point_on_1190_kN": 8.905602739687499,
+    "transverse_wall_midspan_extra_moment_kNm": 7.436178287639061
+  },
+  "areas_m2": {
+    "lower": {
+      "panel_area": 45.172399999999996,
+      "remainder_including_beams_rings_joints_before_small_holes": 40.8476,
+      "count": 12
+    },
+    "upper": {
+      "panel_area": 39.746,
+      "remainder_including_beams_rings_joints_before_small_holes": 40.754,
+      "count": 10
+    }
+  }
+}

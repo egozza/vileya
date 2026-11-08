@@ -1,0 +1,4771 @@
+[
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DCF",
+    "derived_handle": "10C20",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3557.5654308773187,
+      1228.6123598546833,
+      0.0
+    ],
+    "end": [
+      3557.500718996612,
+      1228.7130425059238,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DD0",
+    "derived_handle": "10C21",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3557.500718996612,
+      1228.7130425059238,
+      0.0
+    ],
+    "end": [
+      3557.43166069681,
+      1228.8136383430076,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DD1",
+    "derived_handle": "10C22",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3557.43166069681,
+      1228.8136383430076,
+      0.0
+    ],
+    "end": [
+      3557.358385330821,
+      1228.9138023194337,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DD2",
+    "derived_handle": "10C23",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3557.358385330821,
+      1228.9138023194337,
+      0.0
+    ],
+    "end": [
+      3557.2810348525636,
+      1229.0131906791469,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DD3",
+    "derived_handle": "10C24",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3557.2810348525636,
+      1229.0131906791469,
+      0.0
+    ],
+    "end": [
+      3557.1997633928063,
+      1229.1114619837106,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DD4",
+    "derived_handle": "10C25",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3557.1997633928063,
+      1229.1114619837106,
+      0.0
+    ],
+    "end": [
+      3557.1147367986,
+      1229.2082781325742,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DD5",
+    "derived_handle": "10C26",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3557.1147367986,
+      1229.2082781325742,
+      0.0
+    ],
+    "end": [
+      3557.0261321377197,
+      1229.3033053733216,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DD6",
+    "derived_handle": "10C27",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3557.0261321377197,
+      1229.3033053733216,
+      0.0
+    ],
+    "end": [
+      3556.9341371695373,
+      1229.3962152989877,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DD7",
+    "derived_handle": "10C28",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3556.9341371695373,
+      1229.3962152989877,
+      0.0
+    ],
+    "end": [
+      3556.8389497840312,
+      1229.4866858293299,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DD8",
+    "derived_handle": "10C29",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3556.8389497840312,
+      1229.4866858293299,
+      0.0
+    ],
+    "end": [
+      3556.740777410416,
+      1229.5744021733037,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DD9",
+    "derived_handle": "10C2A",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3556.740777410416,
+      1229.5744021733037,
+      0.0
+    ],
+    "end": [
+      3556.6398363973767,
+      1229.6590577696104,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DDA",
+    "derived_handle": "10C2B",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3556.6398363973767,
+      1229.6590577696104,
+      0.0
+    ],
+    "end": [
+      3556.536351366545,
+      1229.740355202789,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DDB",
+    "derived_handle": "10C2C",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3556.536351366545,
+      1229.740355202789,
+      0.0
+    ],
+    "end": [
+      3556.4305545413454,
+      1229.8180070919054,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DDC",
+    "derived_handle": "10C2D",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3556.4305545413454,
+      1229.8180070919054,
+      0.0
+    ],
+    "end": [
+      3556.322685053064,
+      1229.8917369492717,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DDD",
+    "derived_handle": "10C2E",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3556.322685053064,
+      1229.8917369492717,
+      0.0
+    ],
+    "end": [
+      3556.212988226324,
+      1229.9612800066263,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DDE",
+    "derived_handle": "10C2F",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3556.212988226324,
+      1229.9612800066263,
+      0.0
+    ],
+    "end": [
+      3556.10171484601,
+      1230.0263840062767,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DDF",
+    "derived_handle": "10C30",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3556.10171484601,
+      1230.0263840062767,
+      0.0
+    ],
+    "end": [
+      3555.9891204079127,
+      1230.0868099548966,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DE0",
+    "derived_handle": "10C31",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3555.9891204079127,
+      1230.0868099548966,
+      0.0
+    ],
+    "end": [
+      3555.875464355266,
+      1230.142332837614,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DE1",
+    "derived_handle": "10C32",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3555.875464355266,
+      1230.142332837614,
+      0.0
+    ],
+    "end": [
+      3555.761009303528,
+      1230.1927422904396,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DE2",
+    "derived_handle": "10C33",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3555.761009303528,
+      1230.1927422904396,
+      0.0
+    ],
+    "end": [
+      3555.6460202556277,
+      1230.2378432288012,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DE3",
+    "derived_handle": "10C34",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3555.6460202556277,
+      1230.2378432288012,
+      0.0
+    ],
+    "end": [
+      3555.5307638101494,
+      1230.2774564305098,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DE4",
+    "derived_handle": "10C35",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3741.416253195548,
+      1334.747758196667,
+      0.0
+    ],
+    "end": [
+      3741.351640618171,
+      1334.8488163963716,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DE5",
+    "derived_handle": "10C36",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3741.351640618171,
+      1334.8488163963716,
+      0.0
+    ],
+    "end": [
+      3741.2826390644636,
+      1334.9498136258414,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DE6",
+    "derived_handle": "10C37",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3741.2826390644636,
+      1334.9498136258414,
+      0.0
+    ],
+    "end": [
+      3741.209378407883,
+      1335.050400826889,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DE7",
+    "derived_handle": "10C38",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3741.209378407883,
+      1335.050400826889,
+      0.0
+    ],
+    "end": [
+      3741.1320013456175,
+      1335.1502301758926,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DE8",
+    "derived_handle": "10C39",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3741.1320013456175,
+      1335.1502301758926,
+      0.0
+    ],
+    "end": [
+      3741.0506629689307,
+      1335.2489561310367,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DE9",
+    "derived_handle": "10C3A",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3741.0506629689307,
+      1335.2489561310367,
+      0.0
+    ],
+    "end": [
+      3740.9655302961864,
+      1335.3462364727002,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DEA",
+    "derived_handle": "10C3B",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3740.9655302961864,
+      1335.3462364727002,
+      0.0
+    ],
+    "end": [
+      3740.8767817699973,
+      1335.441733333877,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DEB",
+    "derived_handle": "10C3C",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3740.8767817699973,
+      1335.441733333877,
+      0.0
+    ],
+    "end": [
+      3740.7846067199457,
+      1335.5351142174275,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DEC",
+    "derived_handle": "10C3D",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3740.7846067199457,
+      1335.5351142174275,
+      0.0
+    ],
+    "end": [
+      3740.6892047925053,
+      1335.6260529972042,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DED",
+    "derived_handle": "10C3E",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3740.6892047925053,
+      1335.6260529972042,
+      0.0
+    ],
+    "end": [
+      3740.590785349978,
+      1335.7142308999848,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DEE",
+    "derived_handle": "10C3F",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3740.590785349978,
+      1335.7142308999848,
+      0.0
+    ],
+    "end": [
+      3740.4895668400586,
+      1335.7993374652722,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DEF",
+    "derived_handle": "10C40",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3740.4895668400586,
+      1335.7993374652722,
+      0.0
+    ],
+    "end": [
+      3740.38577613818,
+      1335.8810714800356,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DF0",
+    "derived_handle": "10C41",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3740.38577613818,
+      1335.8810714800356,
+      0.0
+    ],
+    "end": [
+      3740.2796478643613,
+      1335.9591418856673,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DF1",
+    "derived_handle": "10C42",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3740.2796478643613,
+      1335.9591418856673,
+      0.0
+    ],
+    "end": [
+      3740.171423676826,
+      1336.0332686543013,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DF2",
+    "derived_handle": "10C43",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3740.171423676826,
+      1336.0332686543013,
+      0.0
+    ],
+    "end": [
+      3740.061351544363,
+      1336.103183631957,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DF3",
+    "derived_handle": "10C44",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3740.061351544363,
+      1336.103183631957,
+      0.0
+    ],
+    "end": [
+      3739.9496849997563,
+      1336.1686313459422,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DF4",
+    "derived_handle": "10C45",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3739.9496849997563,
+      1336.1686313459422,
+      0.0
+    ],
+    "end": [
+      3739.8366823763718,
+      1336.2293697740074,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DF5",
+    "derived_handle": "10C46",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3739.8366823763718,
+      1336.2293697740074,
+      0.0
+    ],
+    "end": [
+      3739.7226060303965,
+      1336.285171073111,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DF6",
+    "derived_handle": "10C47",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3739.7226060303965,
+      1336.285171073111,
+      0.0
+    ],
+    "end": [
+      3739.6077215508885,
+      1336.3358222653942,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DF7",
+    "derived_handle": "10C48",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3739.6077215508885,
+      1336.3358222653942,
+      0.0
+    ],
+    "end": [
+      3739.492296960088,
+      1336.381125879429,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DF8",
+    "derived_handle": "10C49",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3739.492296960088,
+      1336.381125879429,
+      0.0
+    ],
+    "end": [
+      3739.3766019064783,
+      1336.4209005448108,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DF9",
+    "derived_handle": "10C4A",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3924.3392935792817,
+      1441.9396123050817,
+      0.0
+    ],
+    "end": [
+      3924.235198183637,
+      1442.0217834846,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DFA",
+    "derived_handle": "10C4B",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3924.235198183637,
+      1442.0217834846,
+      0.0
+    ],
+    "end": [
+      3924.1287392560575,
+      1442.100273045442,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DFB",
+    "derived_handle": "10C4C",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3924.1287392560575,
+      1442.100273045442,
+      0.0
+    ],
+    "end": [
+      3924.0201609968617,
+      1442.1747973878726,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DFC",
+    "derived_handle": "10C4D",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3924.0201609968617,
+      1442.1747973878726,
+      0.0
+    ],
+    "end": [
+      3923.9097140359836,
+      1442.2450849417598,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DFD",
+    "derived_handle": "10C4E",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3923.9097140359836,
+      1442.2450849417598,
+      0.0
+    ],
+    "end": [
+      3923.797654672581,
+      1442.3108769904686,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DFE",
+    "derived_handle": "10C4F",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3923.797654672581,
+      1442.3108769904686,
+      0.0
+    ],
+    "end": [
+      3923.6842440974924,
+      1442.3719284557515,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5DFF",
+    "derived_handle": "10C50",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3923.6842440974924,
+      1442.3719284557515,
+      0.0
+    ],
+    "end": [
+      3923.56974760082,
+      1442.4280086412398,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E00",
+    "derived_handle": "10C51",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3923.56974760082,
+      1442.4280086412398,
+      0.0
+    ],
+    "end": [
+      3923.4544337671464,
+      1442.478901932363,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E01",
+    "derived_handle": "10C52",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3923.4544337671464,
+      1442.478901932363,
+      0.0
+    ],
+    "end": [
+      3923.338573660655,
+      1442.5244084504493,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E02",
+    "derived_handle": "10C53",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3923.338573660655,
+      1442.5244084504493,
+      0.0
+    ],
+    "end": [
+      3923.222440002804,
+      1442.5643446591198,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E03",
+    "derived_handle": "10C54",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3620.476397484528,
+      1263.9917926947403,
+      0.0
+    ],
+    "end": [
+      3620.449081241306,
+      1264.0714291388847,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E04",
+    "derived_handle": "10C55",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3620.449081241306,
+      1264.0714291388847,
+      0.0
+    ],
+    "end": [
+      3620.4177967650653,
+      1264.1531307464024,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E05",
+    "derived_handle": "10C56",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3620.4177967650653,
+      1264.1531307464024,
+      0.0
+    ],
+    "end": [
+      3620.3825585022673,
+      1264.2366638276167,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E06",
+    "derived_handle": "10C57",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3620.3825585022673,
+      1264.2366638276167,
+      0.0
+    ],
+    "end": [
+      3620.3433904913904,
+      1264.3217902496494,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E07",
+    "derived_handle": "10C58",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3620.3433904913904,
+      1264.3217902496494,
+      0.0
+    ],
+    "end": [
+      3620.3003263046444,
+      1264.408268014107,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E08",
+    "derived_handle": "10C59",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3620.3003263046444,
+      1264.408268014107,
+      0.0
+    ],
+    "end": [
+      3620.2534089664728,
+      1264.4958518441933,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E09",
+    "derived_handle": "10C5A",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3620.2534089664728,
+      1264.4958518441933,
+      0.0
+    ],
+    "end": [
+      3620.202690849233,
+      1264.5842937797663,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E0A",
+    "derived_handle": "10C5B",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3620.202690849233,
+      1264.5842937797663,
+      0.0
+    ],
+    "end": [
+      3620.1482335460914,
+      1264.6733437788748,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E0B",
+    "derived_handle": "10C5C",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3804.3224655528325,
+      1370.1353695834305,
+      0.0
+    ],
+    "end": [
+      3804.2954942646707,
+      1370.2140552887358,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E0C",
+    "derived_handle": "10C5D",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3804.2954942646707,
+      1370.2140552887358,
+      0.0
+    ],
+    "end": [
+      3804.2646475701067,
+      1370.2947604515803,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E0D",
+    "derived_handle": "10C5E",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3804.2646475701067,
+      1370.2947604515803,
+      0.0
+    ],
+    "end": [
+      3804.2299392470936,
+      1370.377259624364,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E0E",
+    "derived_handle": "10C5F",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3804.2299392470936,
+      1370.377259624364,
+      0.0
+    ],
+    "end": [
+      3804.1913922226386,
+      1370.4613231090866,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E0F",
+    "derived_handle": "10C60",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3804.1913922226386,
+      1370.4613231090866,
+      0.0
+    ],
+    "end": [
+      3804.1490385184647,
+      1370.5467175015526,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E10",
+    "derived_handle": "10C61",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3804.1490385184647,
+      1370.5467175015526,
+      0.0
+    ],
+    "end": [
+      3804.102919175147,
+      1370.6332062443655,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E11",
+    "derived_handle": "10C62",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3804.102919175147,
+      1370.6332062443655,
+      0.0
+    ],
+    "end": [
+      3804.0530841548857,
+      1370.7205501873575,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E12",
+    "derived_handle": "10C63",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3804.0530841548857,
+      1370.7205501873575,
+      0.0
+    ],
+    "end": [
+      3803.999592223123,
+      1370.808508154225,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E13",
+    "derived_handle": "10C64",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3620.0533172460646,
+      1264.7141551353284,
+      0.0
+    ],
+    "end": [
+      3619.449032692623,
+      1265.8634337788337,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E14",
+    "derived_handle": "10C65",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3619.449032692623,
+      1265.8634337788337,
+      0.0
+    ],
+    "end": [
+      3618.56646515903,
+      1266.6711355728373,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E15",
+    "derived_handle": "10C66",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3803.9039917405657,
+      1370.8497055634336,
+      0.0
+    ],
+    "end": [
+      3803.299733236295,
+      1372.004118176471,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E16",
+    "derived_handle": "10C67",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3803.299733236295,
+      1372.004118176471,
+      0.0
+    ],
+    "end": [
+      3802.414228366316,
+      1372.8156911504768,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E17",
+    "derived_handle": "10C68",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3558.2323271587074,
+      1228.0551619366731,
+      0.0
+    ],
+    "end": [
+      3558.200025843824,
+      1228.0880734710586,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E18",
+    "derived_handle": "10C69",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3558.200025843824,
+      1228.0880734710586,
+      0.0
+    ],
+    "end": [
+      3558.1665393476073,
+      1228.1216324378431,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E19",
+    "derived_handle": "10C6A",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3558.1665393476073,
+      1228.1216324378431,
+      0.0
+    ],
+    "end": [
+      3558.1318689572486,
+      1228.155801288168,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E1A",
+    "derived_handle": "10C6B",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3558.1318689572486,
+      1228.155801288168,
+      0.0
+    ],
+    "end": [
+      3558.096016817036,
+      1228.1905420316414,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E1B",
+    "derived_handle": "10C6C",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3558.096016817036,
+      1228.1905420316414,
+      0.0
+    ],
+    "end": [
+      3558.0589859267943,
+      1228.2258162638432,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E1C",
+    "derived_handle": "10C6D",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3558.0589859267943,
+      1228.2258162638432,
+      0.0
+    ],
+    "end": [
+      3558.020780139711,
+      1228.261585194139,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E1D",
+    "derived_handle": "10C6E",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3558.020780139711,
+      1228.261585194139,
+      0.0
+    ],
+    "end": [
+      3557.9814041595682,
+      1228.2978096737409,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E1E",
+    "derived_handle": "10C6F",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3557.9814041595682,
+      1228.2978096737409,
+      0.0
+    ],
+    "end": [
+      3557.940863537309,
+      1228.334450224057,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E1F",
+    "derived_handle": "10C70",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3557.940863537309,
+      1228.334450224057,
+      0.0
+    ],
+    "end": [
+      3557.899164667041,
+      1228.3714670652869,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E20",
+    "derived_handle": "10C71",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3557.899164667041,
+      1228.3714670652869,
+      0.0
+    ],
+    "end": [
+      3557.8563147813816,
+      1228.4088201452155,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E21",
+    "derived_handle": "10C72",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3557.8563147813816,
+      1228.4088201452155,
+      0.0
+    ],
+    "end": [
+      3557.812321946255,
+      1228.4464691681785,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E22",
+    "derived_handle": "10C73",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3557.812321946255,
+      1228.4464691681785,
+      0.0
+    ],
+    "end": [
+      3557.7671950550307,
+      1228.4843736242972,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E23",
+    "derived_handle": "10C74",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3557.7671950550307,
+      1228.4843736242972,
+      0.0
+    ],
+    "end": [
+      3557.720943822087,
+      1228.5224928187388,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E24",
+    "derived_handle": "10C75",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3557.720943822087,
+      1228.5224928187388,
+      0.0
+    ],
+    "end": [
+      3557.67357877578,
+      1228.5607859012198,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E25",
+    "derived_handle": "10C76",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3557.67357877578,
+      1228.5607859012198,
+      0.0
+    ],
+    "end": [
+      3557.6251112508303,
+      1228.5992118955676,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E26",
+    "derived_handle": "10C77",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3557.6251112508303,
+      1228.5992118955676,
+      0.0
+    ],
+    "end": [
+      3557.575553380109,
+      1228.6377297293875,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E27",
+    "derived_handle": "10C78",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3742.0753178179725,
+      1334.1969620824232,
+      0.0
+    ],
+    "end": [
+      3742.0433446770585,
+      1334.2295419493241,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E28",
+    "derived_handle": "10C79",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3742.0433446770585,
+      1334.2295419493241,
+      0.0
+    ],
+    "end": [
+      3742.010209879698,
+      1334.2627567580223,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E29",
+    "derived_handle": "10C7A",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3742.010209879698,
+      1334.2627567580223,
+      0.0
+    ],
+    "end": [
+      3741.9759146624915,
+      1334.2965700790724,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E2A",
+    "derived_handle": "10C7B",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3741.9759146624915,
+      1334.2965700790724,
+      0.0
+    ],
+    "end": [
+      3741.9404610854263,
+      1334.3309450583342,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E2B",
+    "derived_handle": "10C7C",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3741.9404610854263,
+      1334.3309450583342,
+      0.0
+    ],
+    "end": [
+      3741.903852030475,
+      1334.3658444431148,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E2C",
+    "derived_handle": "10C7D",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3741.903852030475,
+      1334.3658444431148,
+      0.0
+    ],
+    "end": [
+      3741.866091199507,
+      1334.4012306086247,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E2D",
+    "derived_handle": "10C7E",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3741.866091199507,
+      1334.4012306086247,
+      0.0
+    ],
+    "end": [
+      3741.8271831116745,
+      1334.4370655846515,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E2E",
+    "derived_handle": "10C7F",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3741.8271831116745,
+      1334.4370655846515,
+      0.0
+    ],
+    "end": [
+      3741.7871331002134,
+      1334.473311082515,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E2F",
+    "derived_handle": "10C80",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3741.7871331002134,
+      1334.473311082515,
+      0.0
+    ],
+    "end": [
+      3741.7459473086415,
+      1334.5099285222398,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E30",
+    "derived_handle": "10C81",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3741.7459473086415,
+      1334.5099285222398,
+      0.0
+    ],
+    "end": [
+      3741.703632686422,
+      1334.5468790599207,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E31",
+    "derived_handle": "10C82",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3741.703632686422,
+      1334.5468790599207,
+      0.0
+    ],
+    "end": [
+      3741.6601969840067,
+      1334.584123615289,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E32",
+    "derived_handle": "10C83",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3741.6601969840067,
+      1334.584123615289,
+      0.0
+    ],
+    "end": [
+      3741.6156487473627,
+      1334.621622899455,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E33",
+    "derived_handle": "10C84",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3741.6156487473627,
+      1334.621622899455,
+      0.0
+    ],
+    "end": [
+      3741.5699973118926,
+      1334.65933744277,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E34",
+    "derived_handle": "10C85",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3741.5699973118926,
+      1334.65933744277,
+      0.0
+    ],
+    "end": [
+      3741.5232527957955,
+      1334.6972276228303,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E35",
+    "derived_handle": "10C86",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3741.5232527957955,
+      1334.6972276228303,
+      0.0
+    ],
+    "end": [
+      3741.4754260929312,
+      1334.735253692635,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "5E36",
+    "derived_handle": "10C87",
+    "block": "FP_1_48-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3741.4754260929312,
+      1334.735253692635,
+      0.0
+    ],
+    "end": [
+      3741.4265288650477,
+      1334.7733758087188,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBA5",
+    "derived_handle": "10C88",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.528178573829,
+      1369.8823523912674,
+      0.0
+    ],
+    "end": [
+      4041.543097689895,
+      1370.0097299577221,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBA6",
+    "derived_handle": "10C89",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.543097689895,
+      1370.0097299577221,
+      0.0
+    ],
+    "end": [
+      4041.562104927105,
+      1370.136870002277,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBA7",
+    "derived_handle": "10C8A",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.562104927105,
+      1370.136870002277,
+      0.0
+    ],
+    "end": [
+      4041.5850744136756,
+      1370.2634516642436,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBA8",
+    "derived_handle": "10C8B",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.5850744136756,
+      1370.2634516642436,
+      0.0
+    ],
+    "end": [
+      4041.61186898805,
+      1370.3891556739818,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBA9",
+    "derived_handle": "10C8C",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.61186898805,
+      1370.3891556739818,
+      0.0
+    ],
+    "end": [
+      4041.642340589711,
+      1370.513665262547,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBAA",
+    "derived_handle": "10C8D",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.642340589711,
+      1370.513665262547,
+      0.0
+    ],
+    "end": [
+      4041.676330681047,
+      1370.6366670643197,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBAB",
+    "derived_handle": "10C8E",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.676330681047,
+      1370.6366670643197,
+      0.0
+    ],
+    "end": [
+      4041.7136706991005,
+      1370.7578520098598,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBAC",
+    "derived_handle": "10C8F",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.7136706991005,
+      1370.7578520098598,
+      0.0
+    ],
+    "end": [
+      4041.754182535852,
+      1370.8769162065694,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBAD",
+    "derived_handle": "10C90",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.754182535852,
+      1370.8769162065694,
+      0.0
+    ],
+    "end": [
+      4041.7976790456974,
+      1370.993561804574,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBAE",
+    "derived_handle": "10C91",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.7976790456974,
+      1370.993561804574,
+      0.0
+    ],
+    "end": [
+      4041.843964578689,
+      1371.107497845387,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBAF",
+    "derived_handle": "10C92",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.843964578689,
+      1371.107497845387,
+      0.0
+    ],
+    "end": [
+      4041.8928355380363,
+      1371.2184410909745,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBB0",
+    "derived_handle": "10C93",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.8928355380363,
+      1371.2184410909745,
+      0.0
+    ],
+    "end": [
+      4041.9440809601956,
+      1371.3261168307788,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBB1",
+    "derived_handle": "10C94",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.9440809601956,
+      1371.3261168307788,
+      0.0
+    ],
+    "end": [
+      4041.9974831159607,
+      1371.4302596644484,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBB2",
+    "derived_handle": "10C95",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.9974831159607,
+      1371.4302596644484,
+      0.0
+    ],
+    "end": [
+      4042.0528181309032,
+      1371.5306142580816,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBB3",
+    "derived_handle": "10C96",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4042.0528181309032,
+      1371.5306142580816,
+      0.0
+    ],
+    "end": [
+      4042.109856623203,
+      1371.6269360717413,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBB4",
+    "derived_handle": "10C97",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4042.109856623203,
+      1371.6269360717413,
+      0.0
+    ],
+    "end": [
+      4042.168364357271,
+      1371.7189920562262,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBB5",
+    "derived_handle": "10C98",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4042.168364357271,
+      1371.7189920562262,
+      0.0
+    ],
+    "end": [
+      4042.2281029111596,
+      1371.8065613171252,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBB6",
+    "derived_handle": "10C99",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4042.2281029111596,
+      1371.8065613171252,
+      0.0
+    ],
+    "end": [
+      4042.2888303558934,
+      1371.889435744199,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBB7",
+    "derived_handle": "10C9A",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4042.2888303558934,
+      1371.889435744199,
+      0.0
+    ],
+    "end": [
+      4042.350301944822,
+      1371.967420604366,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBB8",
+    "derived_handle": "10C9B",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4042.350301944822,
+      1371.967420604366,
+      0.0
+    ],
+    "end": [
+      4042.412270810973,
+      1372.0403350965653,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBB9",
+    "derived_handle": "10C9C",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4042.412270810973,
+      1372.0403350965653,
+      0.0
+    ],
+    "end": [
+      4042.4744886704666,
+      1372.108012866923,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBBA",
+    "derived_handle": "10C9D",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.378768705344,
+      1263.745678903516,
+      0.0
+    ],
+    "end": [
+      4225.393922068252,
+      1263.8726226989188,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBBB",
+    "derived_handle": "10C9E",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.393922068252,
+      1263.8726226989188,
+      0.0
+    ],
+    "end": [
+      4225.413128102758,
+      1263.999309124327,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBBC",
+    "derived_handle": "10C9F",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.413128102758,
+      1263.999309124327,
+      0.0
+    ],
+    "end": [
+      4225.436261457616,
+      1264.125420616043,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBBD",
+    "derived_handle": "10CA0",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.436261457616,
+      1264.125420616043,
+      0.0
+    ],
+    "end": [
+      4225.4631856663655,
+      1264.250641237559,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBBE",
+    "derived_handle": "10CA1",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.4631856663655,
+      1264.250641237559,
+      0.0
+    ],
+    "end": [
+      4225.493753533534,
+      1264.3746575737428,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBBF",
+    "derived_handle": "10CA2",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.493753533534,
+      1264.3746575737428,
+      0.0
+    ],
+    "end": [
+      4225.527807551268,
+      1264.4971596178593,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBC0",
+    "derived_handle": "10CA3",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.527807551268,
+      1264.4971596178593,
+      0.0
+    ],
+    "end": [
+      4225.565180345092,
+      1264.6178416489836,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBC1",
+    "derived_handle": "10CA4",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.565180345092,
+      1264.6178416489836,
+      0.0
+    ],
+    "end": [
+      4225.6056951476285,
+      1264.736403097242,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBC2",
+    "derived_handle": "10CA5",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.6056951476285,
+      1264.736403097242,
+      0.0
+    ],
+    "end": [
+      4225.649166298879,
+      1264.8525493944983,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBC3",
+    "derived_handle": "10CA6",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.649166298879,
+      1264.8525493944983,
+      0.0
+    ],
+    "end": [
+      4225.695399771698,
+      1264.9659928080603,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBC4",
+    "derived_handle": "10CA7",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.695399771698,
+      1264.9659928080603,
+      0.0
+    ],
+    "end": [
+      4225.744193720938,
+      1265.0764532550154,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBC5",
+    "derived_handle": "10CA8",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.744193720938,
+      1265.0764532550154,
+      0.0
+    ],
+    "end": [
+      4225.795339054697,
+      1265.1836590949438,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBC6",
+    "derived_handle": "10CA9",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.795339054697,
+      1265.1836590949438,
+      0.0
+    ],
+    "end": [
+      4225.84862002612,
+      1265.2873478987206,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBC7",
+    "derived_handle": "10CAA",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.84862002612,
+      1265.2873478987206,
+      0.0
+    ],
+    "end": [
+      4225.903814843994,
+      1265.3872671912427,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBC8",
+    "derived_handle": "10CAB",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.903814843994,
+      1265.3872671912427,
+      0.0
+    ],
+    "end": [
+      4225.960696300483,
+      1265.4831751659933,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBC9",
+    "derived_handle": "10CAC",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.960696300483,
+      1265.4831751659933,
+      0.0
+    ],
+    "end": [
+      4226.019032414177,
+      1265.5748413694237,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBCA",
+    "derived_handle": "10CAD",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4226.019032414177,
+      1265.5748413694237,
+      0.0
+    ],
+    "end": [
+      4226.078587086632,
+      1265.6620473531734,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBCB",
+    "derived_handle": "10CAE",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4226.078587086632,
+      1265.6620473531734,
+      0.0
+    ],
+    "end": [
+      4226.1391207706165,
+      1265.744587292346,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBCC",
+    "derived_handle": "10CAF",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4226.1391207706165,
+      1265.744587292346,
+      0.0
+    ],
+    "end": [
+      4226.200391148071,
+      1265.8222685680216,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBCD",
+    "derived_handle": "10CB0",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4226.200391148071,
+      1265.8222685680216,
+      0.0
+    ],
+    "end": [
+      4226.2621538159065,
+      1265.8949123124319,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBCE",
+    "derived_handle": "10CB1",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4226.2621538159065,
+      1265.8949123124319,
+      0.0
+    ],
+    "end": [
+      4226.324162977752,
+      1265.962353915185,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBCF",
+    "derived_handle": "10CB2",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4104.070300781164,
+      1332.7636113434917,
+      0.0
+    ],
+    "end": [
+      4104.047767392666,
+      1332.8683214158123,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBD0",
+    "derived_handle": "10CB3",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4104.047767392666,
+      1332.8683214158123,
+      0.0
+    ],
+    "end": [
+      4104.028906733029,
+      1332.974950822064,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBD1",
+    "derived_handle": "10CB4",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4104.028906733029,
+      1332.974950822064,
+      0.0
+    ],
+    "end": [
+      4104.013706428765,
+      1333.0832917528887,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBD2",
+    "derived_handle": "10CB5",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4104.013706428765,
+      1333.0832917528887,
+      0.0
+    ],
+    "end": [
+      4104.002145888246,
+      1333.1931325562487,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBD3",
+    "derived_handle": "10CB6",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4104.002145888246,
+      1333.1931325562487,
+      0.0
+    ],
+    "end": [
+      4103.99419634796,
+      1333.304258212642,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBD4",
+    "derived_handle": "10CB7",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4103.99419634796,
+      1333.304258212642,
+      0.0
+    ],
+    "end": [
+      4103.989820937068,
+      1333.41645081785,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBD5",
+    "derived_handle": "10CB8",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4103.989820937068,
+      1333.41645081785,
+      0.0
+    ],
+    "end": [
+      4103.988974760208,
+      1333.529490072176,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBD6",
+    "derived_handle": "10CB9",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4103.988974760208,
+      1333.529490072176,
+      0.0
+    ],
+    "end": [
+      4103.99160499827,
+      1333.6431537750384,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBD7",
+    "derived_handle": "10CBA",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4103.99160499827,
+      1333.6431537750384,
+      0.0
+    ],
+    "end": [
+      4103.997651026998,
+      1333.7572183238756,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBD8",
+    "derived_handle": "10CBB",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4103.997651026998,
+      1333.7572183238756,
+      0.0
+    ],
+    "end": [
+      4104.007044553101,
+      1333.8714592161357,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBD9",
+    "derived_handle": "10CBC",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4287.920553827849,
+      1226.6176182564093,
+      0.0
+    ],
+    "end": [
+      4287.897867903371,
+      1226.723107976126,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBDA",
+    "derived_handle": "10CBD",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4287.897867903371,
+      1226.723107976126,
+      0.0
+    ],
+    "end": [
+      4287.8789090099035,
+      1226.8305439000612,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBDB",
+    "derived_handle": "10CBE",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4287.8789090099035,
+      1226.8305439000612,
+      0.0
+    ],
+    "end": [
+      4287.86366440507,
+      1226.9397135417166,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBDC",
+    "derived_handle": "10CBF",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4287.86366440507,
+      1226.9397135417166,
+      0.0
+    ],
+    "end": [
+      4287.852112883844,
+      1227.0504004644697,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBDD",
+    "derived_handle": "10CC0",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4287.852112883844,
+      1227.0504004644697,
+      0.0
+    ],
+    "end": [
+      4287.8442248268575,
+      1227.162384774714,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBDE",
+    "derived_handle": "10CC1",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4287.8442248268575,
+      1227.162384774714,
+      0.0
+    ],
+    "end": [
+      4287.839962267889,
+      1227.27544362289,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBDF",
+    "derived_handle": "10CC2",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4287.839962267889,
+      1227.27544362289,
+      0.0
+    ],
+    "end": [
+      4287.83927898036,
+      1227.3893517111803,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBE0",
+    "derived_handle": "10CC3",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4287.83927898036,
+      1227.3893517111803,
+      0.0
+    ],
+    "end": [
+      4287.842120582666,
+      1227.50388180686,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBE1",
+    "derived_handle": "10CC4",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4287.842120582666,
+      1227.50388180686,
+      0.0
+    ],
+    "end": [
+      4287.848424662068,
+      1227.618805260031,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBE2",
+    "derived_handle": "10CC5",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4287.848424662068,
+      1227.618805260031,
+      0.0
+    ],
+    "end": [
+      4287.858120916898,
+      1227.7338925245601,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBE3",
+    "derived_handle": "10CC6",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      3920.796027728052,
+      1441.0488745361133,
+      0.0
+    ],
+    "end": [
+      3921.674885005906,
+      1441.8516965606484,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBE4",
+    "derived_handle": "10CC7",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4104.042206370001,
+      1333.7697225302898,
+      0.0
+    ],
+    "end": [
+      4104.646470717842,
+      1334.9078301528716,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBE5",
+    "derived_handle": "10CC8",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4104.646470717842,
+      1334.9078301528716,
+      0.0
+    ],
+    "end": [
+      4105.522648196145,
+      1335.707140992855,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBE6",
+    "derived_handle": "10CC9",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4287.892694240048,
+      1227.6333607232289,
+      0.0
+    ],
+    "end": [
+      4288.496916998959,
+      1228.7667816687222,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBE7",
+    "derived_handle": "10CCA",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4288.496916998959,
+      1228.7667816687222,
+      0.0
+    ],
+    "end": [
+      4289.370411386375,
+      1229.562585425071,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBE8",
+    "derived_handle": "10CCB",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.874781892573,
+      1368.6722109162083,
+      0.0
+    ],
+    "end": [
+      4041.8446022317726,
+      1368.7395889380691,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBE9",
+    "derived_handle": "10CCC",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.8446022317726,
+      1368.7395889380691,
+      0.0
+    ],
+    "end": [
+      4041.815535951631,
+      1368.8075762349642,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBEA",
+    "derived_handle": "10CCD",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.815535951631,
+      1368.8075762349642,
+      0.0
+    ],
+    "end": [
+      4041.7875819162264,
+      1368.876138638277,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBEB",
+    "derived_handle": "10CCE",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.7875819162264,
+      1368.876138638277,
+      0.0
+    ],
+    "end": [
+      4041.760738233208,
+      1368.945241588281,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBEC",
+    "derived_handle": "10CCF",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.760738233208,
+      1368.945241588281,
+      0.0
+    ],
+    "end": [
+      4041.7350022551027,
+      1369.014850157629,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBED",
+    "derived_handle": "10CD0",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.7350022551027,
+      1369.014850157629,
+      0.0
+    ],
+    "end": [
+      4041.7103705810846,
+      1369.0849290750953,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBEE",
+    "derived_handle": "10CD1",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.7103705810846,
+      1369.0849290750953,
+      0.0
+    ],
+    "end": [
+      4041.686839059331,
+      1369.1554427495971,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBEF",
+    "derived_handle": "10CD2",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.686839059331,
+      1369.1554427495971,
+      0.0
+    ],
+    "end": [
+      4041.66440278979,
+      1369.2263552943666,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBF0",
+    "derived_handle": "10CD3",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.66440278979,
+      1369.2263552943666,
+      0.0
+    ],
+    "end": [
+      4041.643056127563,
+      1369.2976305513666,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBF1",
+    "derived_handle": "10CD4",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.643056127563,
+      1369.2976305513666,
+      0.0
+    ],
+    "end": [
+      4041.6227926867214,
+      1369.369232115905,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBF2",
+    "derived_handle": "10CD5",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.6227926867214,
+      1369.369232115905,
+      0.0
+    ],
+    "end": [
+      4041.603605344642,
+      1369.4411233613412,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBF3",
+    "derived_handle": "10CD6",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.603605344642,
+      1369.4411233613412,
+      0.0
+    ],
+    "end": [
+      4041.585486246868,
+      1369.5132674640442,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBF4",
+    "derived_handle": "10CD7",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.585486246868,
+      1369.5132674640442,
+      0.0
+    ],
+    "end": [
+      4041.5684268124514,
+      1369.5856274284292,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBF5",
+    "derived_handle": "10CD8",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.5684268124514,
+      1369.5856274284292,
+      0.0
+    ],
+    "end": [
+      4041.55241773977,
+      1369.6581661120813,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBF6",
+    "derived_handle": "10CD9",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.55241773977,
+      1369.6581661120813,
+      0.0
+    ],
+    "end": [
+      4041.5374490128715,
+      1369.730846251059,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBF7",
+    "derived_handle": "10CDA",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.5374490128715,
+      1369.730846251059,
+      0.0
+    ],
+    "end": [
+      4041.523509908271,
+      1369.8036304852094,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBF8",
+    "derived_handle": "10CDB",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4041.523509908271,
+      1369.8036304852094,
+      0.0
+    ],
+    "end": [
+      4041.5105890022546,
+      1369.8764813835917,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBF9",
+    "derived_handle": "10CDC",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.7273631363405,
+      1262.5248736439169,
+      0.0
+    ],
+    "end": [
+      4225.696926808815,
+      1262.5928382687034,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBFA",
+    "derived_handle": "10CDD",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.696926808815,
+      1262.5928382687034,
+      0.0
+    ],
+    "end": [
+      4225.6676232346235,
+      1262.6614224740147,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBFB",
+    "derived_handle": "10CDE",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.6676232346235,
+      1262.6614224740147,
+      0.0
+    ],
+    "end": [
+      4225.639451237954,
+      1262.7305911898995,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBFC",
+    "derived_handle": "10CDF",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.639451237954,
+      1262.7305911898995,
+      0.0
+    ],
+    "end": [
+      4225.612408860037,
+      1262.800308941963,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBFD",
+    "derived_handle": "10CE0",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.612408860037,
+      1262.800308941963,
+      0.0
+    ],
+    "end": [
+      4225.586493360502,
+      1262.8705398759269,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBFE",
+    "derived_handle": "10CE1",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.586493360502,
+      1262.8705398759269,
+      0.0
+    ],
+    "end": [
+      4225.561701219242,
+      1262.941247782425,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FBFF",
+    "derived_handle": "10CE2",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.561701219242,
+      1262.941247782425,
+      0.0
+    ],
+    "end": [
+      4225.538028138885,
+      1263.0123961220643,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FC00",
+    "derived_handle": "10CE3",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.538028138885,
+      1263.0123961220643,
+      0.0
+    ],
+    "end": [
+      4225.515469047749,
+      1263.0839480507036,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FC01",
+    "derived_handle": "10CE4",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.515469047749,
+      1263.0839480507036,
+      0.0
+    ],
+    "end": [
+      4225.49401810336,
+      1263.155866444953,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FC02",
+    "derived_handle": "10CE5",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.49401810336,
+      1263.155866444953,
+      0.0
+    ],
+    "end": [
+      4225.473668696487,
+      1263.2281139278452,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FC03",
+    "derived_handle": "10CE6",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.473668696487,
+      1263.2281139278452,
+      0.0
+    ],
+    "end": [
+      4225.454413455728,
+      1263.3006528947242,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FC04",
+    "derived_handle": "10CE7",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.454413455728,
+      1263.3006528947242,
+      0.0
+    ],
+    "end": [
+      4225.4362442525735,
+      1263.373445539235,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FC05",
+    "derived_handle": "10CE8",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.4362442525735,
+      1263.373445539235,
+      0.0
+    ],
+    "end": [
+      4225.419152207102,
+      1263.4464538795082,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FC06",
+    "derived_handle": "10CE9",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.419152207102,
+      1263.4464538795082,
+      0.0
+    ],
+    "end": [
+      4225.403127694037,
+      1263.5196397844172,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FC07",
+    "derived_handle": "10CEA",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.403127694037,
+      1263.5196397844172,
+      0.0
+    ],
+    "end": [
+      4225.388160349477,
+      1263.592964999991,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FC08",
+    "derived_handle": "10CEB",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.388160349477,
+      1263.592964999991,
+      0.0
+    ],
+    "end": [
+      4225.37423907803,
+      1263.6663911758458,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "15-Вид-1.dwg",
+    "original_handle": "FC09",
+    "derived_handle": "10CEC",
+    "block": "FP_1_66-3D Срез 1-го этажа",
+    "layer": "Q-CASE",
+    "start": [
+      4225.37423907803,
+      1263.6663911758458,
+      0.0
+    ],
+    "end": [
+      4225.361352060504,
+      1263.7398798917561,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/15-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "8167",
+    "derived_handle": "17D24",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.4353667951737,
+      -977.8892354242323,
+      0.0
+    ],
+    "end": [
+      266.49161672613633,
+      -977.7568682959959,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "8168",
+    "derived_handle": "17D25",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.49161672613633,
+      -977.7568682959959,
+      0.0
+    ],
+    "end": [
+      266.5509875751309,
+      -977.6276738710933,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "8169",
+    "derived_handle": "17D26",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.5481794895323,
+      -980.008479251047,
+      0.0
+    ],
+    "end": [
+      266.528335780658,
+      -979.9240646449426,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "816A",
+    "derived_handle": "17D27",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.528335780658,
+      -979.9240646449426,
+      0.0
+    ],
+    "end": [
+      266.50986976886225,
+      -979.8392487428363,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "816B",
+    "derived_handle": "17D28",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.50986976886225,
+      -979.8392487428363,
+      0.0
+    ],
+    "end": [
+      266.4927717437284,
+      -979.754079928913,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "816C",
+    "derived_handle": "17D29",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.4927717437284,
+      -979.754079928913,
+      0.0
+    ],
+    "end": [
+      266.47703099882364,
+      -979.6686068443133,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "816D",
+    "derived_handle": "17D2A",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.47703099882364,
+      -979.6686068443133,
+      0.0
+    ],
+    "end": [
+      266.46263583952157,
+      -979.582878351709,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "816E",
+    "derived_handle": "17D2B",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.46263583952157,
+      -979.582878351709,
+      0.0
+    ],
+    "end": [
+      266.44957359148833,
+      -979.4969434997182,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "816F",
+    "derived_handle": "17D2C",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.44957359148833,
+      -979.4969434997182,
+      0.0
+    ],
+    "end": [
+      266.4378306099283,
+      -979.4108514872254,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "8170",
+    "derived_handle": "17D2D",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.4378306099283,
+      -979.4108514872254,
+      0.0
+    ],
+    "end": [
+      266.42739228951285,
+      -979.3246516275262,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "8171",
+    "derived_handle": "17D2E",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.42739228951285,
+      -979.3246516275262,
+      0.0
+    ],
+    "end": [
+      266.41824307501605,
+      -979.2383933124406,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "8172",
+    "derived_handle": "17D2F",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.41824307501605,
+      -979.2383933124406,
+      0.0
+    ],
+    "end": [
+      266.41036647263445,
+      -979.1521259763485,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "8173",
+    "derived_handle": "17D30",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.41036647263445,
+      -979.1521259763485,
+      0.0
+    ],
+    "end": [
+      266.4037450620018,
+      -979.0658990602097,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "8174",
+    "derived_handle": "17D31",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.4037450620018,
+      -979.0658990602097,
+      0.0
+    ],
+    "end": [
+      266.3983605088791,
+      -978.9797619755357,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "8175",
+    "derived_handle": "17D32",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.3983605088791,
+      -978.9797619755357,
+      0.0
+    ],
+    "end": [
+      266.3941935784758,
+      -978.8937640684408,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "8176",
+    "derived_handle": "17D33",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.3941935784758,
+      -978.8937640684408,
+      0.0
+    ],
+    "end": [
+      266.3912241494918,
+      -978.8079545837169,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "8177",
+    "derived_handle": "17D34",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.3912241494918,
+      -978.8079545837169,
+      0.0
+    ],
+    "end": [
+      266.3894312287451,
+      -978.7223826289526,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "8178",
+    "derived_handle": "17D35",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.3894312287451,
+      -978.7223826289526,
+      0.0
+    ],
+    "end": [
+      266.3887929664511,
+      -978.6370971388084,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "8179",
+    "derived_handle": "17D36",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.3887929664511,
+      -978.6370971388084,
+      0.0
+    ],
+    "end": [
+      266.3892866721581,
+      -978.5521468393686,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "817A",
+    "derived_handle": "17D37",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.3892866721581,
+      -978.5521468393686,
+      0.0
+    ],
+    "end": [
+      266.39088883123316,
+      -978.4675802126725,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "817B",
+    "derived_handle": "17D38",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.39088883123316,
+      -978.4675802126725,
+      0.0
+    ],
+    "end": [
+      266.3935751220024,
+      -978.3834454614215,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "817C",
+    "derived_handle": "17D39",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.3935751220024,
+      -978.3834454614215,
+      0.0
+    ],
+    "end": [
+      266.39732043346913,
+      -978.2997904738635,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "817D",
+    "derived_handle": "17D3A",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.39732043346913,
+      -978.2997904738635,
+      0.0
+    ],
+    "end": [
+      266.4020988835677,
+      -978.2166627889521,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "817E",
+    "derived_handle": "17D3B",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.4020988835677,
+      -978.2166627889521,
+      0.0
+    ],
+    "end": [
+      266.40788383804085,
+      -978.1341095617174,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "817F",
+    "derived_handle": "17D3C",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.40788383804085,
+      -978.1341095617174,
+      0.0
+    ],
+    "end": [
+      266.41464792979986,
+      -978.0521775289354,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "8180",
+    "derived_handle": "17D3D",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.41464792979986,
+      -978.0521775289354,
+      0.0
+    ],
+    "end": [
+      266.422363078872,
+      -977.9709129751035,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "30-Вид-1.dwg",
+    "original_handle": "8181",
+    "derived_handle": "17D3E",
+    "block": "FP_1_131-32_ 3D представление армирующего пояса",
+    "layer": "A-DETL-THIN",
+    "start": [
+      266.422363078872,
+      -977.9709129751035,
+      0.0
+    ],
+    "end": [
+      266.4310005128346,
+      -977.890361698746,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/30-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "36-Вид-1.dwg",
+    "original_handle": "4FC3",
+    "derived_handle": "6F40",
+    "block": "FP_1_146-3D Стропильная система",
+    "layer": "A-DETL-THIN",
+    "start": [
+      184.35035620467838,
+      -933.0859512041463,
+      0.0
+    ],
+    "end": [
+      184.32727798803583,
+      -932.9584482435099,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/36-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "36-Вид-1.dwg",
+    "original_handle": "4FC4",
+    "derived_handle": "6F41",
+    "block": "FP_1_146-3D Стропильная система",
+    "layer": "A-DETL-THIN",
+    "start": [
+      184.32727798803583,
+      -932.9584482435099,
+      0.0
+    ],
+    "end": [
+      184.30897296166725,
+      -932.8284626255679,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/36-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "36-Вид-1.dwg",
+    "original_handle": "4FC5",
+    "derived_handle": "6F42",
+    "block": "FP_1_146-3D Стропильная система",
+    "layer": "A-DETL-THIN",
+    "start": [
+      184.30897296166725,
+      -932.8284626255679,
+      0.0
+    ],
+    "end": [
+      184.29542356615502,
+      -932.6962769640169,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/36-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "36-Вид-1.dwg",
+    "original_handle": "4FC6",
+    "derived_handle": "6F43",
+    "block": "FP_1_146-3D Стропильная система",
+    "layer": "A-DETL-THIN",
+    "start": [
+      184.29542356615502,
+      -932.6962769640169,
+      0.0
+    ],
+    "end": [
+      184.2866005836481,
+      -932.5621792659753,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/36-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "36-Вид-1.dwg",
+    "original_handle": "4FC7",
+    "derived_handle": "6F44",
+    "block": "FP_1_146-3D Стропильная система",
+    "layer": "A-DETL-THIN",
+    "start": [
+      184.2866005836481,
+      -932.5621792659753,
+      0.0
+    ],
+    "end": [
+      184.28246320946099,
+      -932.4264622259099,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/36-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "36-Вид-1.dwg",
+    "original_handle": "4FC8",
+    "derived_handle": "6F45",
+    "block": "FP_1_146-3D Стропильная система",
+    "layer": "A-DETL-THIN",
+    "start": [
+      184.28246320946099,
+      -932.4264622259099,
+      0.0
+    ],
+    "end": [
+      184.2829591521438,
+      -932.289422508126,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/36-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "36-Вид-1.dwg",
+    "original_handle": "4FC9",
+    "derived_handle": "6F46",
+    "block": "FP_1_146-3D Стропильная система",
+    "layer": "A-DETL-THIN",
+    "start": [
+      184.2829591521438,
+      -932.289422508126,
+      0.0
+    ],
+    "end": [
+      184.28802476164873,
+      -932.1513600194651,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/36-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "36-Вид-1.dwg",
+    "original_handle": "4FCA",
+    "derived_handle": "6F47",
+    "block": "FP_1_146-3D Стропильная система",
+    "layer": "A-DETL-THIN",
+    "start": [
+      184.28802476164873,
+      -932.1513600194651,
+      0.0
+    ],
+    "end": [
+      184.29758518537992,
+      -932.0125771741041,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/36-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "36-Вид-1.dwg",
+    "original_handle": "4FCB",
+    "derived_handle": "6F48",
+    "block": "FP_1_146-3D Стропильная система",
+    "layer": "A-DETL-THIN",
+    "start": [
+      184.29758518537992,
+      -932.0125771741041,
+      0.0
+    ],
+    "end": [
+      184.31155455168897,
+      -931.8733781521613,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/36-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "36-Вид-1.dwg",
+    "original_handle": "4FCC",
+    "derived_handle": "6F49",
+    "block": "FP_1_146-3D Стропильная система",
+    "layer": "A-DETL-THIN",
+    "start": [
+      184.31155455168897,
+      -931.8733781521613,
+      0.0
+    ],
+    "end": [
+      184.32983618038722,
+      -931.734068154031,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/36-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "36-Вид-1.dwg",
+    "original_handle": "4FCD",
+    "derived_handle": "6F4A",
+    "block": "FP_1_146-3D Стропильная система",
+    "layer": "A-DETL-THIN",
+    "start": [
+      184.32983618038722,
+      -931.734068154031,
+      0.0
+    ],
+    "end": [
+      184.35232281977127,
+      -931.5949526521554,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/36-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "36-Вид-1.dwg",
+    "original_handle": "4FCE",
+    "derived_handle": "6F4B",
+    "block": "FP_1_146-3D Стропильная система",
+    "layer": "A-DETL-THIN",
+    "start": [
+      184.35232281977127,
+      -931.5949526521554,
+      0.0
+    ],
+    "end": [
+      184.3788969095337,
+      -931.4563366421706,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/36-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "36-Вид-1.dwg",
+    "original_handle": "4FCF",
+    "derived_handle": "6F4C",
+    "block": "FP_1_146-3D Стропильная система",
+    "layer": "A-DETL-THIN",
+    "start": [
+      184.3788969095337,
+      -931.4563366421706,
+      0.0
+    ],
+    "end": [
+      184.40943086897647,
+      -931.3185238952069,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/36-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "36-Вид-1.dwg",
+    "original_handle": "4FD0",
+    "derived_handle": "6F4D",
+    "block": "FP_1_146-3D Стропильная система",
+    "layer": "A-DETL-THIN",
+    "start": [
+      184.40943086897647,
+      -931.3185238952069,
+      0.0
+    ],
+    "end": [
+      184.44378740976364,
+      -931.1818162131977,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/36-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "36-Вид-1.dwg",
+    "original_handle": "4FD1",
+    "derived_handle": "6F4E",
+    "block": "FP_1_146-3D Стропильная система",
+    "layer": "A-DETL-THIN",
+    "start": [
+      184.44378740976364,
+      -931.1818162131977,
+      0.0
+    ],
+    "end": [
+      184.4818198724942,
+      -931.0465126889962,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/36-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "36-Вид-1.dwg",
+    "original_handle": "4FD2",
+    "derived_handle": "6F4F",
+    "block": "FP_1_146-3D Стропильная система",
+    "layer": "A-DETL-THIN",
+    "start": [
+      184.4818198724942,
+      -931.0465126889962,
+      0.0
+    ],
+    "end": [
+      184.52337258623524,
+      -930.9129089731683,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/36-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "36-Вид-1.dwg",
+    "original_handle": "4FD3",
+    "derived_handle": "6F50",
+    "block": "FP_1_146-3D Стропильная система",
+    "layer": "A-DETL-THIN",
+    "start": [
+      184.52337258623524,
+      -930.9129089731683,
+      0.0
+    ],
+    "end": [
+      184.56828125014252,
+      -930.7812965491872,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/36-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "36-Вид-1.dwg",
+    "original_handle": "4FD4",
+    "derived_handle": "6F51",
+    "block": "FP_1_146-3D Стропильная система",
+    "layer": "A-DETL-THIN",
+    "start": [
+      184.56828125014252,
+      -930.7812965491872,
+      0.0
+    ],
+    "end": [
+      184.6163733362496,
+      -930.6519620188728,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/36-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  },
+  {
+    "source": "36-Вид-1.dwg",
+    "original_handle": "4FD5",
+    "derived_handle": "6F52",
+    "block": "FP_1_146-3D Стропильная система",
+    "layer": "A-DETL-THIN",
+    "start": [
+      184.61840847646954,
+      -930.6740869742238,
+      0.0
+    ],
+    "end": [
+      185.85337957788627,
+      -929.4516924598295,
+      0.0
+    ],
+    "source_json": "/Users/user/personal/house-vileya/extracted/36-Вид-1.json",
+    "limitation": "Geometry and graphic attributes recovered; original application EED not re-created."
+  }
+]

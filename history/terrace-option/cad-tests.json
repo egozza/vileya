@@ -1,0 +1,299 @@
+{
+  "warning": "ПРЕДВАРИТЕЛЬНО — НЕ ДЛЯ МОНТАЖА",
+  "passed": 109,
+  "checks": [
+    "source 21(300, 3750)",
+    "source 21(8900, 3500)",
+    "source 21(5900, 5850)",
+    "source 21(3300, -2850)",
+    "source 21(2450, 10700)",
+    "middle porch source edge (4725, 10700)",
+    "middle porch source edge (4475, 10450)",
+    "middle porch source edge (4725, 10450)",
+    "middle porch source edge (4475, 10450)",
+    "4 original terrace columns",
+    "3 original porch columns",
+    "wall span chain",
+    "main row width",
+    "terrace row width",
+    "terrace span/bearings",
+    "porch span/bearings",
+    "opposed ends gap",
+    "stair5.52",
+    "catalogue1190 I-A1",
+    "bounds I-A1",
+    "panel collisions I-A1",
+    "all holes including bearings I-A1",
+    "catalogue1190 I-A2",
+    "bounds I-A2",
+    "panel collisions I-A2",
+    "all holes including bearings I-A2",
+    "catalogue1190 I-C2",
+    "bounds I-C2",
+    "panel collisions I-C2",
+    "all holes including bearings I-C2",
+    "catalogue1190 I-A3",
+    "bounds I-A3",
+    "panel collisions I-A3",
+    "all holes including bearings I-A3",
+    "catalogue1190 I-C3",
+    "bounds I-C3",
+    "panel collisions I-C3",
+    "all holes including bearings I-C3",
+    "catalogue1190 I-A4",
+    "bounds I-A4",
+    "panel collisions I-A4",
+    "all holes including bearings I-A4",
+    "catalogue1190 I-C4",
+    "bounds I-C4",
+    "panel collisions I-C4",
+    "all holes including bearings I-C4",
+    "catalogue1190 I-A5",
+    "bounds I-A5",
+    "panel collisions I-A5",
+    "all holes including bearings I-A5",
+    "catalogue1190 I-C5",
+    "bounds I-C5",
+    "panel collisions I-C5",
+    "all holes including bearings I-C5",
+    "catalogue1190 I-B1",
+    "bounds I-B1",
+    "panel collisions I-B1",
+    "all holes including bearings I-B1",
+    "catalogue1190 T-P1",
+    "bounds T-P1",
+    "panel collisions T-P1",
+    "full width beam bearing T-P1T-BO",
+    "full width beam bearing T-P1T-BI",
+    "catalogue1190 T-P2",
+    "bounds T-P2",
+    "panel collisions T-P2",
+    "full width beam bearing T-P2T-BO",
+    "full width beam bearing T-P2T-BI",
+    "catalogue1190 T-P3",
+    "bounds T-P3",
+    "panel collisions T-P3",
+    "full width beam bearing T-P3T-BO",
+    "full width beam bearing T-P3T-BI",
+    "catalogue1190 T-P4",
+    "bounds T-P4",
+    "panel collisions T-P4",
+    "full width beam bearing T-P4T-BO",
+    "full width beam bearing T-P4T-BI",
+    "catalogue1190 T-P5",
+    "bounds T-P5",
+    "panel collisions T-P5",
+    "full width beam bearing T-P5T-BO",
+    "full width beam bearing T-P5T-BI",
+    "catalogue1190 T-P6",
+    "bounds T-P6",
+    "panel collisions T-P6",
+    "full width beam bearing T-P6T-BO",
+    "full width beam bearing T-P6T-BI",
+    "catalogue1190 K-P1",
+    "bounds K-P1",
+    "panel collisions K-P1",
+    "full width beam bearing K-P1K-BL",
+    "full width beam bearing K-P1K-BR",
+    "area sum inside",
+    "area sum terrace",
+    "area sum porch",
+    "reaction equilibrium [1.025, 3.425, 5.775, 8.175]",
+    "reaction moment equilibrium [1.025, 3.425, 5.775, 8.175]",
+    "reaction equilibrium [1.025, 3.425, 5.775, 8.175]",
+    "reaction moment equilibrium [1.025, 3.425, 5.775, 8.175]",
+    "terrace two beams total roof load",
+    "reaction equilibrium [9.575, 10.575]",
+    "reaction moment equilibrium [9.575, 10.575]",
+    "known beam/H3 conflict explicitly found",
+    "DXF read R2010",
+    "DXF units mm",
+    "audit errors",
+    "audit fixes",
+    "original files preserved"
+  ],
+  "audit_errors": [],
+  "audit_fixes": [],
+  "dxf_version": "AC1024",
+  "units": 4,
+  "modelspace_entities": 728,
+  "entities": {
+    "LINE": 210,
+    "LWPOLYLINE": 378,
+    "MTEXT": 105,
+    "CIRCLE": 23,
+    "DIMENSION": 12
+  },
+  "layers": {
+    "EXIST_WALL": 99,
+    "EXIST_FOUNDATION": 13,
+    "EXIST_COLUMNS": 8,
+    "NOTES": 57,
+    "PROPOSED_COLUMNS": 32,
+    "PROPOSED_FOUNDATION": 6,
+    "SUPPORT_BEAMS": 23,
+    "OPENINGS": 7,
+    "PANELS_INSIDE": 71,
+    "PANELS_OUTSIDE": 51,
+    "INFILL": 317,
+    "ROOF_DRAIN_GUARD": 7,
+    "SOURCE_L2": 3,
+    "PROPOSED_DOORS": 6,
+    "AXES": 13,
+    "DIMENSIONS": 12,
+    "SECTIONS": 3
+  },
+  "panels": 17,
+  "original_columns": 7,
+  "proposed_extra_columns": 6,
+  "areas": {
+    "inside": {
+      "panels": 10,
+      "area_total_m2": 86.02,
+      "panels_m2": 39.746,
+      "residual_belts_beams_joints_infill_m2": 40.1603,
+      "openings_m2": 6.1137
+    },
+    "terrace": {
+      "panels": 6,
+      "area_total_m2": 22.015,
+      "panels_m2": 19.8492,
+      "residual_belts_beams_joints_infill_m2": 2.1658,
+      "openings_m2": 0.0
+    },
+    "porch": {
+      "panels": 1,
+      "area_total_m2": 5.375,
+      "panels_m2": 4.8552,
+      "residual_belts_beams_joints_infill_m2": 0.5198,
+      "openings_m2": 0.0
+    }
+  },
+  "reactions": {
+    "warning": "UNIT SENSITIVITY, not code loads, no section capacity approval. Beam selfweight, guard loads, wind, drifting snow, differential settlement excluded.",
+    "terrace_outer": {
+      "nodes_m": [
+        1.025,
+        3.425,
+        5.775,
+        8.175
+      ],
+      "reactions_kN_per_kPa": [
+        1.9937412553267042,
+        3.5600428355823874,
+        3.5600428355823857,
+        1.9937412553267047
+      ],
+      "spans": [
+        {
+          "span_m": 2.4,
+          "Ra_kN": 1.9937412553267042,
+          "Rb_kN": 1.796341131036932,
+          "Mpositive_kNm": 1.0748809463125286,
+          "Medge_left_kNm": -0.01172674005681816,
+          "Medge_right_kNm": -0.0
+        },
+        {
+          "span_m": 2.3500000000000005,
+          "Ra_kN": 1.7637017045454557,
+          "Rb_kN": 1.763701704545454,
+          "Mpositive_kNm": 1.0361747514204558,
+          "Medge_left_kNm": -0.0,
+          "Medge_right_kNm": -0.0
+        },
+        {
+          "span_m": 2.4000000000000004,
+          "Ra_kN": 1.796341131036932,
+          "Rb_kN": 1.9937412553267047,
+          "Mpositive_kNm": 1.074880946312529,
+          "Medge_left_kNm": -0.0,
+          "Medge_right_kNm": -0.011726740056818181
+        }
+      ],
+      "sum_kN_per_kPa": 11.107568181818182
+    },
+    "terrace_inner": {
+      "nodes_m": [
+        1.025,
+        3.425,
+        5.775,
+        8.175
+      ],
+      "reactions_kN_per_kPa": [
+        1.9578179894649617,
+        3.495897919625949,
+        3.495897919625947,
+        1.9578179894649625
+      ],
+      "spans": [
+        {
+          "span_m": 2.4,
+          "Ra_kN": 1.9578179894649617,
+          "Rb_kN": 1.763974624171402,
+          "Mpositive_kNm": 1.0555137220546449,
+          "Medge_left_kNm": -0.011515447443181798,
+          "Medge_right_kNm": -0.0
+        },
+        {
+          "span_m": 2.3500000000000005,
+          "Ra_kN": 1.7319232954545467,
+          "Rb_kN": 1.7319232954545454,
+          "Mpositive_kNm": 1.0175049360795465,
+          "Medge_left_kNm": -0.0,
+          "Medge_right_kNm": -0.0
+        },
+        {
+          "span_m": 2.4000000000000004,
+          "Ra_kN": 1.763974624171402,
+          "Rb_kN": 1.9578179894649625,
+          "Mpositive_kNm": 1.0555137220546458,
+          "Medge_left_kNm": -0.0,
+          "Medge_right_kNm": -0.01151544744318182
+        }
+      ],
+      "sum_kN_per_kPa": 10.90743181818182
+    },
+    "porch_each_side_beam": {
+      "nodes_m": [
+        9.575,
+        10.575
+      ],
+      "reactions_kN_per_kPa": [
+        1.34375,
+        1.34375
+      ],
+      "spans": [
+        {
+          "span_m": 1.0,
+          "Ra_kN": 1.34375,
+          "Rb_kN": 1.34375,
+          "Mpositive_kNm": 0.25195312499999994,
+          "Medge_left_kNm": -0.016796875,
+          "Medge_right_kNm": -0.016796875
+        }
+      ],
+      "sum_kN_per_kPa": 2.6875
+    },
+    "illustrative_q10": {
+      "terrace_outer": [
+        19.9374,
+        35.6004,
+        35.6004,
+        19.9374
+      ],
+      "terrace_inner": [
+        19.5782,
+        34.959,
+        34.959,
+        19.5782
+      ],
+      "porch_each_side_beam": [
+        13.4375,
+        13.4375
+      ]
+    }
+  },
+  "unchanged_original_files": 576,
+  "changed_original_files": [],
+  "rendered_from": "ezdxf.readfile(cad-layout.dxf) -> Frontend -> PyMuPdfBackend -> PDF -> PNG"
+}

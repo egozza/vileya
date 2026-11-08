@@ -1,0 +1,817 @@
+{
+  "checks": {
+    "38_original_ids": true,
+    "units_mm": true,
+    "R2010_or_newer": true,
+    "audit_zero_errors": true,
+    "audit_zero_fixes": true,
+    "no_external_dwg_blocks": true,
+    "source_hashes_unchanged": true,
+    "all_auxiliary_assets_copied": true,
+    "xref_edges_resolved": true,
+    "all_embedded_counts_match": true,
+    "all_blocks_exist": true,
+    "all_image_paths_exist": true,
+    "all_38_layouts_nonempty_with_matching_models": true,
+    "all_38_previews_exist": true,
+    "dwg_to_dxf_no_entity_type_count_deficits": true
+  },
+  "passed": 15,
+  "total": 15,
+  "audit": {
+    "errors": [],
+    "fixes": []
+  },
+  "original_sheets": [
+    {
+      "id": "0t",
+      "layout_entities": 73,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -25.2676878186196,
+          3145.361967750047,
+          0.0
+        ],
+        [
+          -8.519185258260267,
+          3154.735438889049,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "1",
+      "layout_entities": 413,
+      "model_entities": 0,
+      "viewports": 1,
+      "bounds": null,
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "2",
+      "layout_entities": 825,
+      "model_entities": 0,
+      "viewports": 1,
+      "bounds": null,
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "3",
+      "layout_entities": 956,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -4011.62735669267,
+          -6165.32007257053,
+          -0.0
+        ],
+        [
+          5388.372643307359,
+          9434.679927429492,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "4",
+      "layout_entities": 379,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -5379.163130151554,
+          -6165.32007257053,
+          -0.0
+        ],
+        [
+          6708.287684439085,
+          9434.679927429492,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "5",
+      "layout_entities": 367,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -5269.837586080764,
+          -5960.702465244551,
+          -0.0
+        ],
+        [
+          6559.913512863739,
+          9380.062320103496,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "6",
+      "layout_entities": 241,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -11980.36380879434,
+          -1024.8369709771428,
+          -0.0
+        ],
+        [
+          13464.466511658811,
+          8880.913200576237,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "7",
+      "layout_entities": 241,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -13464.46651165887,
+          -1024.836970977143,
+          0.0
+        ],
+        [
+          11939.647959357251,
+          8880.913200576237,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "8",
+      "layout_entities": 248,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -11978.28219484913,
+          -1024.836970977143,
+          -0.0
+        ],
+        [
+          13281.444524302797,
+          8880.913200576237,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "9",
+      "layout_entities": 248,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -13726.15715615464,
+          -1024.836970977141,
+          0.0
+        ],
+        [
+          10353.28219484913,
+          8880.913200576237,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "10",
+      "layout_entities": 169,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -9525.525794192665,
+          -2306.6233037330776,
+          -0.0
+        ],
+        [
+          10673.337046702909,
+          9536.201939126036,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "11",
+      "layout_entities": 169,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -13281.44452430277,
+          -2306.6233037330776,
+          0.0
+        ],
+        [
+          9382.209106849023,
+          9536.201939126036,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "12",
+      "layout_entities": 183,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -5399.644273046208,
+          -6261.269023647395,
+          -0.0
+        ],
+        [
+          6719.551690683387,
+          9756.438508866117,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "13",
+      "layout_entities": 54,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          13.37951963609129,
+          1745.757995209555,
+          0.0
+        ],
+        [
+          35.70202834374915,
+          1758.033734480625,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "14",
+      "layout_entities": 54,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -76.78543796585001,
+          1746.059105483271,
+          0.0
+        ],
+        [
+          -56.97216801768506,
+          1759.065702503522,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "15",
+      "layout_entities": 53,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -35499.6159017035,
+          -23235.39264230663,
+          0.0
+        ],
+        [
+          36412.07256508699,
+          21853.96994664179,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "16",
+      "layout_entities": 53,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -35499.61590170351,
+          -23319.03373027965,
+          0.0
+        ],
+        [
+          36412.07256508698,
+          24121.07980062419,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "17",
+      "layout_entities": 230,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -4499.324970925131,
+          -6165.32007257053,
+          0.0
+        ],
+        [
+          5778.728657439129,
+          9434.679927429492,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "18",
+      "layout_entities": 261,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -4011.627356692671,
+          -6165.32007257053,
+          0.0
+        ],
+        [
+          5388.372643307355,
+          9434.679927429492,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "19",
+      "layout_entities": 64,
+      "model_entities": 5,
+      "viewports": 5,
+      "bounds": [
+        [
+          1857.511606335385,
+          1389.2146982847812,
+          0.0
+        ],
+        [
+          11021.57451425722,
+          3992.244016167639,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "20",
+      "layout_entities": 114,
+      "model_entities": 4,
+      "viewports": 4,
+      "bounds": [
+        [
+          -4488.305205102879,
+          -5747.687127912622,
+          0.0
+        ],
+        [
+          13226.238000163186,
+          44077.68747479255,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "21",
+      "layout_entities": 139,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -6270.846912273179,
+          -6230.733973082113,
+          -0.0
+        ],
+        [
+          7428.076969470927,
+          10108.58333717668,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "22",
+      "layout_entities": 139,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -6270.846912273179,
+          -6230.733973082113,
+          -0.0
+        ],
+        [
+          7428.076969470927,
+          10108.58333717668,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "23",
+      "layout_entities": 249,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -10942.67139618976,
+          -1391.839586831995,
+          -0.0
+        ],
+        [
+          13464.466511658815,
+          6792.651901805939,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "24",
+      "layout_entities": 249,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -13464.46651165887,
+          -1391.839586831995,
+          0.0
+        ],
+        [
+          10942.671396190115,
+          6792.651901805939,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "25",
+      "layout_entities": 256,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -11978.28219484913,
+          -1391.839586831997,
+          -0.0
+        ],
+        [
+          13281.444524302797,
+          6792.651901805939,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "26",
+      "layout_entities": 256,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -13281.44452430275,
+          -1391.839586831997,
+          0.0
+        ],
+        [
+          11511.21830671749,
+          6792.651901805939,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "27",
+      "layout_entities": 238,
+      "model_entities": 10,
+      "viewports": 10,
+      "bounds": [
+        [
+          2835.38848806105,
+          2780.0377804479385,
+          0.0
+        ],
+        [
+          14849.773303922448,
+          3938.542968936777,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "28",
+      "layout_entities": 118,
+      "model_entities": 3,
+      "viewports": 3,
+      "bounds": [
+        [
+          -4491.70012914118,
+          -5265.320072570552,
+          0.0
+        ],
+        [
+          36297.31398219291,
+          44077.68747479255,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "29",
+      "layout_entities": 49,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -4523.090601706595,
+          -6165.32007257053,
+          0.0
+        ],
+        [
+          5779.510067386575,
+          9434.679927429492,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "30",
+      "layout_entities": 53,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -9137.978106398294,
+          -5489.431961794663,
+          0.0
+        ],
+        [
+          5675.908959459916,
+          8574.721644685444,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "31",
+      "layout_entities": 190,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -5227.900117061985,
+          -6165.32007257053,
+          0.0
+        ],
+        [
+          6554.509777213623,
+          9434.679927429492,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "32",
+      "layout_entities": 138,
+      "model_entities": 2,
+      "viewports": 2,
+      "bounds": [
+        [
+          -1771.874735188769,
+          -337.7369709771415,
+          0.0
+        ],
+        [
+          14751.79926185418,
+          8254.999999999996,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "33",
+      "layout_entities": 124,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -4661.627356692662,
+          -6165.32007257053,
+          0.0
+        ],
+        [
+          6038.372643307359,
+          9434.679927429492,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "34",
+      "layout_entities": 54,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -9137.978106398297,
+          -5489.431961794658,
+          0.0
+        ],
+        [
+          6595.147775002452,
+          9391.218225613175,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "35",
+      "layout_entities": 297,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -5227.900117061985,
+          -6165.32007257053,
+          0.0
+        ],
+        [
+          6554.509777213623,
+          9620.190157738687,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "36",
+      "layout_entities": 52,
+      "model_entities": 1,
+      "viewports": 1,
+      "bounds": [
+        [
+          -10057.2169219408,
+          -5489.431961794661,
+          0.0
+        ],
+        [
+          6595.147775002456,
+          9391.476114223273,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    },
+    {
+      "id": "37",
+      "layout_entities": 92,
+      "model_entities": 3,
+      "viewports": 3,
+      "bounds": [
+        [
+          1532.391492547296,
+          1269.6220205892391,
+          0.0
+        ],
+        [
+          10194.704797433753,
+          4612.777727941527,
+          0.0
+        ]
+      ],
+      "layout_ok": true,
+      "preview_ok": true
+    }
+  ],
+  "dwg_to_dxf_deficits": [],
+  "embedded_edges": 57,
+  "source_counts": {
+    ".dwg": 95,
+    ".pcp": 38,
+    ".png": 1,
+    ".jpg": 2
+  },
+  "source_dwg_count": 95,
+  "dxf_bytes": 262192989,
+  "dxf_sha256": "8b590bb7642eca4bd1ec6e753d4076989ed1cbb37b8a07c64388c3b85133910a",
+  "entity_types": {
+    "TABLE": 9,
+    "VPORT": 1,
+    "LTYPE": 48,
+    "LAYER": 1069,
+    "STYLE": 410,
+    "APPID": 4,
+    "DIMSTYLE": 59,
+    "BLOCK_RECORD": 9182,
+    "INSERT": 11976,
+    "SEQEND": 23871,
+    "MTEXT": 14142,
+    "BLOCK": 9182,
+    "ENDBLK": 9182,
+    "VIEWPORT": 98,
+    "IMAGE": 3,
+    "HATCH": 16314,
+    "LINE": 377465,
+    "POLYLINE": 11895,
+    "VERTEX": 91249,
+    "SPLINE": 33321,
+    "ARC": 60684,
+    "ELLIPSE": 12791,
+    "LWPOLYLINE": 8467,
+    "CIRCLE": 541,
+    "DIMENSION": 979,
+    "POINT": 72,
+    "SOLID": 2,
+    "DICTIONARY": 13,
+    "ACDBDICTIONARYWDFLT": 1,
+    "ACDBPLACEHOLDER": 1,
+    "LAYOUT": 41,
+    "MATERIAL": 3,
+    "MLINESTYLE": 1,
+    "MLEADERSTYLE": 1,
+    "DICTIONARYVAR": 2,
+    "IMAGEDEF_REACTOR": 3,
+    "IMAGEDEF": 3,
+    "RASTERVARIABLES": 1
+  },
+  "proposed_entities": 730
+}

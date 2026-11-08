@@ -1,0 +1,28 @@
+{
+  "warning": "ПРЕДВАРИТЕЛЬНО — НЕ ДЛЯ МОНТАЖА",
+  "passed": 18,
+  "tests": [
+    "UDL reaction analytic",
+    "UDL moment analytic",
+    "UDL deflection analytic",
+    "linear load scale",
+    "stiffness changes displacement not reactions",
+    "continuous beam analytic 3 support reactions",
+    "partial patch analytical reactions",
+    "delta independently reconstructed",
+    "CSV delta independent sum",
+    "CSV cases exact count",
+    "CSV columns exact count",
+    "every pressure uses LOCAL 300x250 not entire strip",
+    "no dilution into other foundations",
+    "no lower slab removal",
+    "all old content hashes unchanged",
+    "report warning present",
+    "critical drawing discrepancy disclosed",
+    "no mandatory roof9 snow-plus-people"
+  ],
+  "cases": 56,
+  "column_case_rows": 192,
+  "load_ledger_rows": 23,
+  "unchanged_originals": 579
+}

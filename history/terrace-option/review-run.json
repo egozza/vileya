@@ -1,0 +1,129 @@
+{
+  "checks": 224,
+  "counts": {
+    "interfloor": 10,
+    "terrace": 6,
+    "porch": 1
+  },
+  "areas": {
+    "interfloor": 39.746,
+    "terrace": 20.563200000000002,
+    "porch": 4.9742
+  },
+  "rest_ULS": {
+    "q_terrace_kPa": 9.422288349127452,
+    "q_porch_kPa": 9.348644499153252,
+    "terrace_inner_beam": {
+      "R_left_kN": 49.07424759925886,
+      "R_right_kN": 49.074247599258875,
+      "M_positive_kNm": 87.1067894886845,
+      "M_negative_kNm": -0.0027492575686949294,
+      "load_kN": 98.14849519851774
+    },
+    "terrace_outer_spans": [
+      {
+        "R_left_kN": 16.26705792428193,
+        "R_right_kN": 15.868708321855847,
+        "M_positive_kNm": 9.559210577239273,
+        "M_negative_kNm": -0.0026779805205114863,
+        "load_kN": 32.13576624613778
+      },
+      {
+        "R_left_kN": 15.666186044992166,
+        "R_right_kN": 15.666186044992166,
+        "M_positive_kNm": 9.16471883632042,
+        "M_negative_kNm": 0.0,
+        "load_kN": 31.332372089984332
+      },
+      {
+        "R_left_kN": 15.868708321855859,
+        "R_right_kN": 16.267057924281925,
+        "M_positive_kNm": 9.559210577239286,
+        "M_negative_kNm": -0.0026779805205006113,
+        "load_kN": 32.135766246137784
+      }
+    ],
+    "terrace_original_column_reactions_kN": [
+      16.26705792428193,
+      31.534894366848015,
+      31.534894366848025,
+      16.267057924281925
+    ],
+    "porch_side_beams": [
+      {
+        "R_left_kN": 11.718437313582827,
+        "R_right_kN": 11.474303202883148,
+        "M_positive_kNm": 2.058127645791173,
+        "M_negative_kNm": -0.15226326494528614,
+        "load_kN": 23.192740516465975
+      },
+      {
+        "R_left_kN": 11.777323933249082,
+        "R_right_kN": 11.531963017973023,
+        "M_positive_kNm": 2.0684699957700245,
+        "M_negative_kNm": -0.15302840698018721,
+        "load_kN": 23.309286951222106
+      }
+    ],
+    "porch_original_center_column_added_reaction_kN": 0,
+    "notes": "Panel+roof-layer+one variable source ONLY; excludes beam/column/self-weight of parapets, edge infill, wind, point loads and foundations. Not final sizing."
+  },
+  "drift_ULS": {
+    "q_terrace_kPa": 15.87228834912745,
+    "q_porch_kPa": 15.79864449915325,
+    "terrace_inner_beam": {
+      "R_left_kN": 82.66788061989674,
+      "R_right_kN": 82.66788061989676,
+      "M_positive_kNm": 146.73548810031673,
+      "M_negative_kNm": -0.0046312538165640404,
+      "load_kN": 165.3357612397935
+    },
+    "terrace_outer_spans": [
+      {
+        "R_left_kN": 27.402624967433894,
+        "R_right_kN": 26.73158630684646,
+        "M_positive_kNm": 16.102940289024524,
+        "M_negative_kNm": -0.004511184272856705,
+        "load_kN": 54.134211274280354
+      },
+      {
+        "R_left_kN": 26.39042799621167,
+        "R_right_kN": 26.39042799621167,
+        "M_positive_kNm": 15.438400377783829,
+        "M_negative_kNm": -5.329070518200751e-15,
+        "load_kN": 52.78085599242334
+      },
+      {
+        "R_left_kN": 26.73158630684647,
+        "R_right_kN": 27.40262496743389,
+        "M_positive_kNm": 16.10294028902453,
+        "M_negative_kNm": -0.004511184272859126,
+        "load_kN": 54.13421127428036
+      }
+    ],
+    "terrace_original_column_reactions_kN": [
+      27.402624967433894,
+      53.12201430305813,
+      53.12201430305814,
+      27.40262496743389
+    ],
+    "porch_side_beams": [
+      {
+        "R_left_kN": 19.80345120831967,
+        "R_right_kN": 19.390879308146282,
+        "M_positive_kNm": 3.478111400286857,
+        "M_negative_kNm": -0.2573157203024289,
+        "load_kN": 39.19433051646595
+      },
+      {
+        "R_left_kN": 19.90296603851225,
+        "R_right_kN": 19.48832091270985,
+        "M_positive_kNm": 3.495589347021971,
+        "M_negative_kNm": -0.25860876412304434,
+        "load_kN": 39.3912869512221
+      }
+    ],
+    "porch_original_center_column_added_reaction_kN": 0,
+    "notes": "Panel+roof-layer+one variable source ONLY; excludes beam/column/self-weight of parapets, edge infill, wind, point loads and foundations. Not final sizing."
+  }
+}

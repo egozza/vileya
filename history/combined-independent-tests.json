@@ -1,0 +1,20 @@
+{
+  "passed": 11,
+  "tests": [
+    "Element cantilever tip load displacement PL^3/3EI",
+    "Element cantilever tip load rotation PL^2/2EI",
+    "Independent transverse quadrature axial load",
+    "Independent transverse quadrature zero first moment",
+    "Independent 100000-fibre section force balance",
+    "Independent 100000-fibre section moment resistance",
+    "Every 0.50 to0.25 moment change under0.20kNm",
+    "Every 0.50 to0.25 pressure change under0.02kPa",
+    "Every case compression-only contact fraction bounded",
+    "All raw 1m slab contacts force equilibrium",
+    "Original428 project files unchanged"
+  ],
+  "original_file_count": 428,
+  "independent_section_M_kNm": 61.070171269629135,
+  "independent_section_N_N": 3.0805240385234356e-06,
+  "notes": "Numerical tests do not validate unknown load paths or site properties."
+}
