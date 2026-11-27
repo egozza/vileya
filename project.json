@@ -1,7 +1,8 @@
 {
   "name": "Вилея",
   "project_code": "20-181Nh",
-  "private": true,
+  "private": false,
+  "repository": "https://github.com/egozza/vileya",
   "units": "mm",
   "snapshot_date": "2026-11-08",
   "source_dwg_count": 95,
